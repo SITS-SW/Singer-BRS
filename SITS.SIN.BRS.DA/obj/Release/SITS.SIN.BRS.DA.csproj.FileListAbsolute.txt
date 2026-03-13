@@ -1,0 +1,278 @@
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+D:\Development\SINGER4\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+D:\Development\SINGER4\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojAssemblyReference.cache
+D:\Development\SINGER4\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CoreCompileInputs.cache
+D:\Development\SINGER4\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CopyComplete
+D:\Development\SINGER4\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+D:\Development\SINGER4\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\For Debug\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojAssemblyReference.cache
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CoreCompileInputs.cache
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CopyComplete
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojAssemblyReference.cache
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CoreCompileInputs.cache
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CopyComplete
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojAssemblyReference.cache
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CoreCompileInputs.cache
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CopyComplete
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojAssemblyReference.cache
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CoreCompileInputs.cache
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CopyComplete
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Lasaru\Singer-BRS 2025-03-17 v2\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.AssemblyReference.cache
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CoreCompileInputs.cache
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csproj.CopyComplete
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Lasaru\BRS-Final-VERSION-04-07\Singer-BRS-LATEST\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll.config
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.DA.pdb
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\EntityFramework.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\Oracle.ManagedDataAccess.EntityFramework.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\EntityFramework.xml
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\bin\Release\EntityFramework.SqlServer.xml
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.csprojResolveAssemblyReference.cache
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.DA\obj\Release\SITS.SIN.BRS.DA.pdb

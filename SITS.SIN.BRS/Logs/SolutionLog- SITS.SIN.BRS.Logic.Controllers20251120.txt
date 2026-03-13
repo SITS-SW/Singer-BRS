@@ -1,0 +1,15 @@
+Source :SITS.SIN.BRS.BL
+Module:UserAllocationCtrlLogic
+Method:SaveUserRoleAllocate
+Message :Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+StackTrace :   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at System.Data.Entity.Internal.LazyInternalContext.SaveChanges()
+   at System.Data.Entity.DbContext.SaveChanges()
+   at SITS.SIN.BRS.BL.Controller.UserAllocationCtrlLogic.SaveUserRoleAllocate(List`1 AddedUserList, String CurrentUser, String CurrentLocation) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\UserAllocationCtrlLogic.cs:line 180
+Inner Ex : Ex:System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at System.Data.Entity.Internal.LazyInternalContext.SaveChanges()
+   at System.Data.Entity.DbContext.SaveChanges()
+   at SITS.SIN.BRS.BL.Controller.UserAllocationCtrlLogic.SaveUserRoleAllocate(List`1 AddedUserList, String CurrentUser, String CurrentLocation) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\UserAllocationCtrlLogic.cs:line 180
+DateTime: 20/11/2025 9:22:45 AM
+-------------------------------------------------------------------------------------

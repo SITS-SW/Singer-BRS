@@ -1,0 +1,106 @@
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:directBookingIfs
+Message :JWTOK
+DateTime: 22/01/2026 1:31:01 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:directBookingIfs
+Message :JWTOK
+DateTime: 22/01/2026 2:05:20 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2420,
+  "company": "SSL",
+  "transType": "CP",
+  "transactionDate": "2026-01-01T00:00:00",
+  "payment_date": "2025-01-03T00:00:00",
+  "brsReferenceNo": "705626113",
+  "identity": "DMN4050",
+  "documentType": "CHECK",
+  "checkNo": "705626113",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": 86350.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 86350.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01COM01",
+  "invoiceSeries": "CD",
+  "invoiceNo": "405403247",
+  "installmentId": "1",
+  "newItem": "",
+  "payTerm": "",
+  "codeA": null,
+  "codeB": "",
+  "codeC": "",
+  "text": "tt",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 22/01/2026 2:08:48 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2420,"company":"SSL","transType":"CP","transactionDate":"2026-01-01T00:00:00","brsReferenceNo":"705626113","identity":"DMN4050","documentType":"CHECK","checkNo":"705626113","voucherType":"","voucherNo":null,"amountInTransCurr":86350,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":86350,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"","urReason":"","cashAccount":"HAA01COM01","invoiceSeries":"CD","invoiceNo":"405403247","installmentId":1,"newItem":"","payTerm":"","codeA":null,"codeB":"","text":"tt","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":null}}
+DateTime: 22/01/2026 2:09:01 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2421,
+  "company": "SSL",
+  "transType": "CP",
+  "transactionDate": "2026-01-01T00:00:00",
+  "payment_date": "2025-01-03T00:00:00",
+  "brsReferenceNo": "705626113",
+  "identity": "DMN4050",
+  "documentType": "CHECK",
+  "checkNo": "705626113",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": -13350.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": -13350.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01COM01",
+  "invoiceSeries": "SCJ",
+  "invoiceNo": "DSI/NUBIA/V60/DES/PP/05",
+  "installmentId": "1",
+  "newItem": "",
+  "payTerm": "",
+  "codeA": null,
+  "codeB": "",
+  "codeC": "",
+  "text": "tt",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 22/01/2026 2:09:18 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2421,"company":"SSL","transType":"CP","transactionDate":"2026-01-01T00:00:00","brsReferenceNo":"705626113","identity":"DMN4050","documentType":"CHECK","checkNo":"705626113","voucherType":"","voucherNo":null,"amountInTransCurr":-13350,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":-13350,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"","urReason":"","cashAccount":"HAA01COM01","invoiceSeries":"SCJ","invoiceNo":"DSI/NUBIA/V60/DES/PP/05","installmentId":1,"newItem":"","payTerm":"","codeA":null,"codeB":"","text":"tt","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":null}}
+DateTime: 22/01/2026 2:09:22 PM
+-------------------------------------------------------------------------------------

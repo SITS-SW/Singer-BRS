@@ -1,0 +1,1 @@
+﻿var app = angular.module('BRSApp', ['ngRoute', 'datatables', 'ngMessages', 'cp.ngConfirm', 'ngAnimate', 'ngTouch', 'ui.grid', 'ui.grid.selection', 'ui.grid.exporter', '720kb.datepicker','webcam']);

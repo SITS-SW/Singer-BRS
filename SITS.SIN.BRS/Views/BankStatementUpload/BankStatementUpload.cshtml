@@ -1,0 +1,91 @@
+﻿
+@{
+    ViewBag.Title = "Bank Statement Upload";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    //Layout = null;
+
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Bank Statement Upload</strong></h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" name="BankStatementUploadForm" role="form" ng-controller="BankStatementUploadCtrl" data-ng-init="init()">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank Account</label>
+                <div class="col-sm-4">
+                    <select name="SelectBank" ng-model="SelectedBank" ng-options="(x.NAME+' - '+x.GLCODE) for x in listbankAccount track by x.ID" ng-change="BankChange(SelectedBank.ID)" class="form-control">
+                        <option value="">-- Select Bank --</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">RSL_Period</label>
+                <div class="col-sm-4">
+                    <select name="SelectRSLPeriod" ng-model="SelectedRSLPeriod" ng-options="(x.STARTDATE.slice(6,-2) | date:'yyyy-MM-dd'+' - '+(x.ENDDATE.slice(6,-2) | date:'yyyy-MM-dd')) for x in listRSL track by x.ID" class="form-control">
+                        <option value="">-- Select RSL Period --</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="col-sm-2 control-label">Bank Balance</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="RunningBalance" ng-model="RunningBalance" class="form-control" id="RunningBalance" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" ng-show="!BankStatementUploadForm.RunningBalance.$valid">Please enter valid amount</span>
+                </div>
+                <label class="col-sm-2 control-label">Current Bank Statement Date</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input type="text" ng-model="UploadDate" name="UploadDate" id="UploadDate" readonly="readonly" placeholder="YYYY-MM-DD">
+                    </datepicker>
+                </div>
+            </div>
+           
+            <div class="form-group">
+                <label class="col-sm-2 control-label">File Upload</label>
+                <div class="col-sm-4">
+                    <input type="file" id="dataFile" name="upload" />
+                </div>
+                <div class="col-sm-2">
+                </div>
+                <div class="col-sm-4">
+                </div>
+
+            </div>
+            <div class="form-group">
+                <div class="col-sm-1">
+                    <input type="submit" value="Upload" ng-disabled="submitted" class="btn btn-blue-2" ng-click="ValidatAndUploadBS()" />
+                </div>
+                <div class="col-sm-1">
+                    <input type="submit" value="Clear" ng-disabled="submitted" class="btn btn-blue-2" ng-click="ClearForm()" />
+                </div>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="submitted">Data Uploading in progress.Please Wait....</span>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label class="col-sm-2 control-label" ng-show="visibleBalance">Last Statement Upload Date</label>
+                <div class="col-sm-4">
+                    <input type="text"  ng-model="LastStmtUploadDate.slice(6,-2) | date:'yyyy-MM-dd'" ng-show="visibleBalance" class="form-control" id="LastStmtUploadDate"  >
+                </div>
+                <label class="col-sm-2 control-label" ng-show="visibleBalance">Closing Balance</label>
+                <div class="col-sm-4">
+                    <input type="text"  ng-model="OpeningBal" class="form-control" ng-show="visibleBalance" id="OpeningBal" >
+                </div>
+
+            </div>
+            <div class="clearfix">&nbsp;</div>
+            <div class="clearfix">&nbsp;</div>
+            <div class="clearfix">&nbsp;</div>
+            <div class="clearfix">&nbsp;</div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/BankStatementUpload/BankStatementUploadCtrl.js"></script>

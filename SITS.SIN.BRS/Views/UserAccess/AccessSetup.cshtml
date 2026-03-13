@@ -1,0 +1,79 @@
+﻿
+@{
+    ViewBag.Title = "AccessSetup";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>User Access Set-up</strong> </h2>
+        <div class="additional-btn">
+          
+        </div>
+    </div>
+    <form class="form-horizontal" ng-controller="UserAccessCtrl" name="UserAccessForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">System :</label>
+                <div class="col-sm-4">
+                    <select name="SelectedRole" ng-model="SelectedSystem" ng-options="(x.NAME) for x in listSystems track by x.ID" ng-change="SystemChange()" class="form-control">
+                        <option value="">-- Select System --</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label"> User Role :</label>
+                <div class="col-sm-4">
+                    <select name="SelectUser" ng-model="SelectedUserRole" ng-options="x.ROLENAME for x in UserRoleList track by x.ID" class="form-control" ng-change="GetSystemModuleByRole(SelectedUserRole.ID)" required>
+                        <option value="">-- User Role --</option>
+                    </select>
+                </div>
+            </div>
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Module List</div>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table id="ContactPersonsTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>Module</th>
+                                        <th>Description</th>
+                                    </tr>
+                                </thead>
+                                <tfoot>
+                                    <tr>
+                                        <th></th>
+                                        <th>Module</th>
+                                        <th>Description</th>
+                                    </tr>
+                                </tfoot>
+                                <tbody>
+                                    <tr ng-repeat="x in SystemModuleList">
+                                        <td><input type="checkbox" ng-true-value="1" ng-false-value="0" ng-model="x.ISACTIVE " /></td>
+                                        <td>{{x.MODULENAME}}</td>
+                                        <td>{{x.NOTE}}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidatAndSaveUserAccess()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+
+
+            </div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/UserAccess/UserAccessCtrl.js"></script>

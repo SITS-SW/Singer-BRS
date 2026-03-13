@@ -1,0 +1,63 @@
+﻿
+@{
+    ViewBag.Title = "TestMethod";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/Scripts/jquery-3.3.1.js"></script>
+<script type="text/javascript">
+    $(function () {
+        $(".wrapper1").scroll(function () {
+            $(".wrapper2")
+                .scrollLeft($(".wrapper1").scrollLeft());
+        });
+        $(".wrapper2").scroll(function () {
+            $(".wrapper1")
+                .scrollLeft($(".wrapper2").scrollLeft());
+        });
+    });
+
+</script>
+
+<style type="text/css">
+    .wrapper1, .wrapper2 {
+        width: 300px;
+        border: none 0px RED;
+        overflow-x: scroll;
+        overflow-y:hidden;
+    }
+
+    .wrapper1 {
+        height: 20px;
+    }
+
+    .wrapper2 {
+        height: 200px;
+    }
+
+    .div1 {
+        width: 1000px;
+        height: 20px;
+    }
+
+    .div2 {
+        width: 1000px;
+        height: 200px;
+        background-color: #88FF88;
+        overflow: auto;
+    }
+</style>
+
+<h2>TestMethod</h2>
+
+<form class="form-horizontal" style="padding-top:5px" name="TestControl" ng-controller="TestCtrl" data-ng-init="init()">
+    <div class="wrapper1">
+        <div class="div1">
+        </div>
+    </div>
+    <div class="wrapper2">
+        <div class="div2">
+            aaaa bbbb cccc dddd aaaa bbbb cccc dddd aaaa bbbb cccc dddd aaaa bbbb cccc dddd aaaa bbbb cccc dddd aaaa bbbb cccc dddd aaaa bbbb cccc dddd
+        </div>
+    </div>
+</form>
+<script src="~/Scripts/Component/TestCtrl.js"></script>

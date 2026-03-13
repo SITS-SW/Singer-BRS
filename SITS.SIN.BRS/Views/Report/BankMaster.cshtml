@@ -1,0 +1,44 @@
+﻿@using ReportViewerForMvc
+@{
+    ViewBag.Title = "Bank master report";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Bank Master Report</strong></h2>
+    </div>
+
+    <div class="form-horizontal" ng-controller="report" name="" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+                                      
+                    <div class="form-group">
+                        <div class="col-sm-12">
+                            @Html.ReportViewer(ViewBag.ReportViewer as Microsoft.Reporting.WebForms.ReportViewer)
+                        </div>
+                    </div>
+                </div>
+         
+
+        </div>
+    </div>
+
+</div>
+
+<script src="~/Scripts/Component/Report/Report.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

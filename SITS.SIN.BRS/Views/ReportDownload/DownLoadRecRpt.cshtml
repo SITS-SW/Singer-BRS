@@ -1,0 +1,65 @@
+﻿
+@{
+    ViewBag.Title = "DownLoadRecRpt";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Bank Rec Report Download</strong></h2>
+    </div>
+
+    <div class="form-horizontal" ng-controller="RepordDloadCtrl" name=""  role="form">
+        <div class="widget-content padding">
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Year :</label>
+                <div class="col-sm-4">
+
+                    <select ng-model="SelectedYear" name="year" ng-options="x.Value for x in YearList track by x.Value" class="form-control">
+                        <option value="">--Select Year--</option>
+
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Month :</label>
+                <div class="col-sm-4">
+
+                    <select ng-model="SelectedMonth" name="month" ng-options="x.Name for x in MonthList track by x.Value" class="form-control">
+                        <option value="">--Select Month--</option>
+
+                    </select>
+                </div>
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                <div class="col-sm-4">
+                    <select ng-model="SelectedBank" id="bank" name="bank" ng-options="x.NAME + ' - ' + x.GLCODE for x in listbankAccount track by x.ID" class="form-control" required>
+                        <option value="" selected="selected">-- Select Bank --</option>
+                    </select>
+                </div>
+                <div class="col-sm-4 pull-right">
+
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidateNdloadRpt()" ng-disabled="Submitted">Get Report</a>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label"></label>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="Submitted">Data Retrieving. Please Wait....</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="~/Scripts/Component/ReportDownload/RepordDloadCtrl.js"></script>

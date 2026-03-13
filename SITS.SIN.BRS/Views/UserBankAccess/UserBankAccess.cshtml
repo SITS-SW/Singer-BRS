@@ -1,0 +1,87 @@
+﻿
+@{
+    ViewBag.Title = "UserBankAccess";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>User Bank Access Control</strong></h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" name="UserBankAccessForm" role="form" ng-controller="UserBankAccessCtrl" data-ng-init="init()">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">User Name</label>
+                <div class="col-sm-4">
+                    <select name="SelectBank" ng-model="SelectedUser" ng-options="(x.UID) for x in listUserList track by x.UID" class="form-control" ng-change="GetBankAccesDetByUser(SelectedUser.UID)">
+                        <option value="">-- Select User --</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Bank Account</label>
+                <div class="col-sm-4">
+                    <select name="SelectBank" ng-model="SelectedBank" ng-options="(x.NAME+' - '+x.GLCODE) for x in listbankAccount track by x.ID" class="form-control">
+                        <option value="">-- Select Bank --</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="col-sm-11"></div>
+                <div class="col-sm-1">
+                    <input type="submit" value="Add" ng-disabled="submitted" class="btn btn-blue-2" ng-click="ValidateAndAddLdapUserList()" />
+                </div>
+               
+
+            </div>
+
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Ldap User List</div>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table id="LdapUserTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>User</th>
+                                        <th>Bank</th>
+                                    </tr>
+                                </thead>
+                                <tfoot>
+                                    <tr>
+                                        <th></th>
+                                        <th>User</th>
+                                        <th>Bank</th>
+                                    </tr>
+                                </tfoot>
+                                <tbody>
+                                    <tr ng-repeat="x in AddedLdapUserList">
+                                        <td><a href="" ng-click="RemoveUserBankAccess($index)">Remove</a></td>
+                                        <td>{{x.NAME}}</td>
+                                        <td>{{x.BANKNAME}}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-10"></div>
+                <div class="col-sm-1">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidatAndSaveUserBankAccess()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+            </div>
+            <div class="clearfix">&nbsp;</div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/UserBankAccess/UserBankAccessCtrl.js"></script>

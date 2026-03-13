@@ -1,0 +1,32 @@
+﻿
+@{
+    ViewBag.Title = "BankChangeEdit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Bank Change Edit</strong> </h2>
+    </div>
+    <form class="form-horizontal" ng-controller="BankChangeEditCtrl" name="BankChangeEditForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Status Number :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="CompanyNameTextBox" ng-model="StatusNumber" class="form-control" id="input-text">
+                </div>
+               
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ProcessBankChange()" ng-disabled="Submitted">Save</a>
+                </div>
+            </div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/BankChangeEditCtrl.js"></script>

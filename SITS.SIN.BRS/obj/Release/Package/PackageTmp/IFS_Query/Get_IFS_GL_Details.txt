@@ -1,0 +1,5 @@
+﻿SELECT i.S4 Cash_Book,i.S1 From_Date,i.S2 To_Date,i.S3 Transaction_Type,i.S9 Voucher_No,i.S10 Voucher_Type,i.S11 Series_ID,i.S6 Document_Type,REPLACE(i.S5,'#','') Document_N0,i.N1 Amount,i.D1 Transaction_Date,i.S12 Customer_ID,i.s13 Site_ID,i.s14 Site_Name,
+i.S15 Referance, i.s16 Remarks,i.s7 Bank_ID,i.s8 Branch_ID FROM INFO_SERVICES_RPV i  
+WHERE i.S6 LIKE (CASE WHEN ('@PAYMENT_MODE' = 'ALL') THEN ('%')  else (TO_CHAR('@PAYMENT_MODE')) END)AND 
+i.S4 LIKE (CASE WHEN ('@GL_ACC_ID' = 'ALL') THEN ('%')  else (TO_CHAR('@GL_ACC_ID')) END)
+AND TO_DATE(I.D1) >=TO_DATE('@FROM_DATE','MM/DD/YYYY')AND TO_DATE(I.D1) <= TO_DATE('@TO_DATE','MM/DD/YYYY')

@@ -1,0 +1,80 @@
+﻿
+@{
+    ViewBag.Title = "BankBin";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Bank Bin Master</strong> </h2>
+    </div>
+    <form class="form-horizontal" ng-controller="BankBinCtrl" name="BankBinMasterForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank : <label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <select name="selectbank" ng-model="SelectedAccount" ng-options="(x.NAME+' - '+x.GLCODE) for x in ActiveBankList track by x.ID" class="form-control" ng-change="BankChange()" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+
+                <label for="input-text" class="col-sm-2 control-label">Bank Bin : <label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <input type="text" name="bankCodeTextBox" ng-model="BIN" class="form-control" id="input-text">
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="AddBankBin()" ng-disabled="Submitted">Add</a>
+                </div>
+            </div>
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Bank Bin List</div>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table id="ContactPersonsTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Bank Bin</th>
+                                        <th>Status</th>
+                                        <th>Created Date</th>
+                                        <th>Modified Date</th>
+                                        <th>Select</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                               
+                                <tbody>
+                                    <tr ng-repeat="x in BankBinList">
+                                        <td>{{ x.BIN}}</td>
+                                        <td>{{x.ISACTIVE === 1 ? "Active" : "Inactive"}}</td>
+                                        <td>{{x.CREATEDDATETIME.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.MODIFIEDDATETIME.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+                                        <td> <a ng-show="x.ID ==0" href="" ng-click="SelectBin($index)">Select</a></td>
+                                        <td><a ng-show="x.ID ==0" href="" ng-click="RemoveBin($index)">Remove</a> <a ng-show="(x.ID !=0 && x.ISACTIVE == 1)" href="" ng-click="RemoveBin($index)">Inactive</a> </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidateSaveBankBinMaster()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </form>
+</div>
+<script src="~/Scripts/Component/BankBin/BankBinCtrl.js"></script>

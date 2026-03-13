@@ -1,0 +1,12 @@
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 02/01/2026 9:41:05 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 02/01/2026 9:45:35 AM
+-------------------------------------------------------------------------------------

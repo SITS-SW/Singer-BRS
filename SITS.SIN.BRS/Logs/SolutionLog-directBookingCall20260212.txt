@@ -1,0 +1,259 @@
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:directBookingIfs
+Message :JWTOK
+DateTime: 12/02/2026 10:59:38 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2680,
+  "company": "SSL",
+  "transType": "CP",
+  "transactionDate": "2026-02-04T00:00:00",
+  "paymentDate": "2025-02-03T00:00:00",
+  "brsReferenceNo": "72782621",
+  "identity": "122",
+  "documentType": "CHECK",
+  "checkNo": "72782621",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": 9825.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 9825.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01SAM01",
+  "invoiceSeries": "2333",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "TRUE",
+  "payTerm": "44",
+  "codeA": null,
+  "codeB": "",
+  "codeC": "",
+  "text": "4444",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 12/02/2026 10:59:38 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2680,"company":"SSL","transType":"CP","transactionDate":"2026-02-04T00:00:00","brsReferenceNo":"72782621","identity":"122","documentType":"CHECK","checkNo":"72782621","voucherType":"","voucherNo":null,"amountInTransCurr":9825,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":9825,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"","urReason":"","cashAccount":"HAA01SAM01","invoiceSeries":"2333","invoiceNo":"","installmentId":null,"newItem":"TRUE","payTerm":"44","codeA":null,"codeB":"","text":"4444","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":"2025-02-03T00:00:00"}}
+DateTime: 12/02/2026 10:59:40 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:directBookingIfs
+Message :JWTOK
+DateTime: 12/02/2026 2:03:59 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2681,
+  "company": "SSL",
+  "transType": "SP",
+  "transactionDate": "2026-02-05T00:00:00",
+  "paymentDate": "2025-02-03T00:00:00",
+  "brsReferenceNo": "72782622",
+  "identity": "111",
+  "documentType": "CHECK",
+  "checkNo": "72782622",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": 9825.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 9825.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01SAM01",
+  "invoiceSeries": "111",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "TRUE",
+  "payTerm": "4",
+  "codeA": null,
+  "codeB": "",
+  "codeC": "",
+  "text": "",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 12/02/2026 2:03:59 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2681,"company":"SSL","transType":"SP","transactionDate":"2026-02-05T00:00:00","brsReferenceNo":"72782622","identity":"111","documentType":"CHECK","checkNo":"72782622","voucherType":"","voucherNo":null,"amountInTransCurr":9825,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":9825,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"","urReason":"","cashAccount":"HAA01SAM01","invoiceSeries":"111","invoiceNo":"","installmentId":null,"newItem":"TRUE","payTerm":"4","codeA":null,"codeB":"","text":"","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":"2025-02-03T00:00:00"}}
+DateTime: 12/02/2026 2:04:00 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:directBookingIfs
+Message :JWTOK
+DateTime: 12/02/2026 2:47:49 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2682,
+  "company": "SSL",
+  "transType": "CP",
+  "transactionDate": "2026-02-04T00:00:00",
+  "paymentDate": "2025-02-03T00:00:00",
+  "brsReferenceNo": "72782623",
+  "identity": "rrr",
+  "documentType": "CHECK",
+  "checkNo": "72782623",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": 2000.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 2000.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01SAM01",
+  "invoiceSeries": "rr",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "TRUE",
+  "payTerm": "ee",
+  "codeA": null,
+  "codeB": "",
+  "codeC": "",
+  "text": "",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 12/02/2026 2:47:49 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2682,"company":"SSL","transType":"CP","transactionDate":"2026-02-04T00:00:00","brsReferenceNo":"72782623","identity":"rrr","documentType":"CHECK","checkNo":"72782623","voucherType":"","voucherNo":null,"amountInTransCurr":2000,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":2000,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"","urReason":"","cashAccount":"HAA01SAM01","invoiceSeries":"rr","invoiceNo":"","installmentId":null,"newItem":"TRUE","payTerm":"ee","codeA":null,"codeB":"","text":"","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":"2025-02-03T00:00:00"}}
+DateTime: 12/02/2026 2:47:50 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2683,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2026-02-04T00:00:00",
+  "paymentDate": "2025-02-03T00:00:00",
+  "brsReferenceNo": "72782623",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": "",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": 3512.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 3512.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01SAM01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": null,
+  "codeB": "tt",
+  "codeC": "ttt",
+  "text": "",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 12/02/2026 2:47:50 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2683,"company":"SSL","transType":"DC","transactionDate":"2026-02-04T00:00:00","brsReferenceNo":"72782623","identity":"","documentType":"CHECK","checkNo":"","voucherType":"","voucherNo":null,"amountInTransCurr":3512,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":3512,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"ttt","urReason":"","cashAccount":"HAA01SAM01","invoiceSeries":"","invoiceNo":"","installmentId":null,"newItem":"","payTerm":"","codeA":null,"codeB":"tt","text":"","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":"2025-02-03T00:00:00"}}
+DateTime: 12/02/2026 2:47:50 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:directBookingIfs
+Message :JWTOK
+DateTime: 12/02/2026 3:35:08 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingRequest
+Method:directBookingIfs
+Message :{
+  "transactionsId": 2684,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2026-02-05T00:00:00",
+  "paymentDate": "2025-02-03T00:00:00",
+  "brsReferenceNo": "72782624",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": "",
+  "voucherType": "",
+  "voucherNo": null,
+  "amountInTransCurr": 1965.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 1965.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": "",
+  "cashAccount": "HAA01SAM01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": "222",
+  "codeB": "22",
+  "codeC": "22",
+  "text": "eeetttftt",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": "0",
+  "ErrorMessage": ""
+}
+DateTime: 12/02/2026 3:35:09 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:directBookingResponse
+Method:directBookingIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":2684,"company":"SSL","transType":"DC","transactionDate":"2026-02-05T00:00:00","brsReferenceNo":"72782624","identity":"","documentType":"CHECK","checkNo":"","voucherType":"","voucherNo":null,"amountInTransCurr":1965,"currencyRate":1,"currencyCode":"LKR","amountInAccCurr":1965,"bcdSequenceNo":"","bankId":null,"bankSlipNo":null,"codeC":"22","urReason":"","cashAccount":"HAA01SAM01","invoiceSeries":"","invoiceNo":"","installmentId":null,"newItem":"","payTerm":"","codeA":222,"codeB":"22","text":"eeetttftt","userId":"admin","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":"","paymentDate":"2025-02-03T00:00:00"}}
+DateTime: 12/02/2026 3:35:10 PM
+-------------------------------------------------------------------------------------

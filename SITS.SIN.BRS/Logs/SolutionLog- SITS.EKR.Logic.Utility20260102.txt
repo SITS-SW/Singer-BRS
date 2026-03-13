@@ -1,0 +1,54 @@
+Source :SITS.SIN.BRS.BL
+Module:Common
+Method:GetEmployeeTypeValidateUserProfile
+Message :Object reference not set to an instance of an object.
+StackTrace :   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+Inner Ex : Ex:System.NullReferenceException: Object reference not set to an instance of an object.
+   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+DateTime: 02/01/2026 9:42:45 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS.BL
+Module:Common
+Method:GetEmployeeTypeValidateUserProfile
+Message :Object reference not set to an instance of an object.
+StackTrace :   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+Inner Ex : Ex:System.NullReferenceException: Object reference not set to an instance of an object.
+   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+DateTime: 02/01/2026 9:43:36 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS.BL
+Module:Common
+Method:GetEmployeeTypeValidateUserProfile
+Message :Object reference not set to an instance of an object.
+StackTrace :   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+Inner Ex : Ex:System.NullReferenceException: Object reference not set to an instance of an object.
+   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+DateTime: 02/01/2026 9:46:19 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS.BL
+Module:Common
+Method:GetEmployeeTypeValidateUserProfile
+Message :Object reference not set to an instance of an object.
+StackTrace :   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+Inner Ex : Ex:System.NullReferenceException: Object reference not set to an instance of an object.
+   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+DateTime: 02/01/2026 9:46:46 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS.BL
+Module:Common
+Method:GetEmployeeTypeValidateUserProfile
+Message :Object reference not set to an instance of an object.
+StackTrace :   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+Inner Ex : Ex:System.NullReferenceException: Object reference not set to an instance of an object.
+   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+DateTime: 02/01/2026 10:07:57 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS.BL
+Module:Common
+Method:GetEmployeeTypeValidateUserProfile
+Message :Object reference not set to an instance of an object.
+StackTrace :   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+Inner Ex : Ex:System.NullReferenceException: Object reference not set to an instance of an object.
+   at SITS.SIN.BRS.BL.Controller.AuthenticationCRTLLogic.GetEmployeeTypeValidateUserProfile(String module, String EmployeeType) in E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.BL\Controller\AuthenticationCRTLLogic.cs:line 110
+DateTime: 02/01/2026 12:46:46 PM
+-------------------------------------------------------------------------------------

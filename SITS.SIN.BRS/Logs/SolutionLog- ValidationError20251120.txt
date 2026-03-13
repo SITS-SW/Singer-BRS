@@ -1,0 +1,16 @@
+Source :SITS.SIN.BRS.BL
+Module:UserAllocationCtrlLogic
+Method:SaveUserRoleAllocate
+Message :Entity: TBL_BRANCHUSERALLOCATION, Property: WORK_CLASS, Error: The field WORK_CLASS must be a string or array type with a maximum length of '10'.
+StackTrace :
+Inner Ex : Ex:System.Exception: Entity: TBL_BRANCHUSERALLOCATION, Property: WORK_CLASS, Error: The field WORK_CLASS must be a string or array type with a maximum length of '10'.
+DateTime: 20/11/2025 9:22:39 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS.BL
+Module:UserAllocationCtrlLogic
+Method:SaveUserRoleAllocate
+Message :Entity: TBL_BRANCHUSERALLOCATION, Property: WORK_CLASS, Error: The field WORK_CLASS must be a string or array type with a maximum length of '10'.
+StackTrace :
+Inner Ex : Ex:System.Exception: Entity: TBL_BRANCHUSERALLOCATION, Property: WORK_CLASS, Error: The field WORK_CLASS must be a string or array type with a maximum length of '10'.
+DateTime: 20/11/2025 9:22:45 AM
+-------------------------------------------------------------------------------------

@@ -1,0 +1,26 @@
+﻿
+.LoginFooter{position: absolute !important;left: 47% !important;}
+.LoginFooterLine2{position: absolute !important;left: 32% !important;}
+
+.logo h1 img {height: 75% !important;}
+.CuzHeaderNavbar-right{background-color: #880E4F !important;}
+.CuzHeaderNavbar-left{background-color: #EFEBE9 !important;}
+.profile-text{font-size:14px !important;}
+.btn-defaultCuz {background-color: #ffffff !important;border-color: #880e4f !important;color: #fff;}
+.loadingCuz{width: 64px;height: 64px;position: relative;left: 35%;bottom: 10px;}
+
+/* Smartphones (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+}
+
+/* iPads (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+}
+
+/* Desktops and laptops ----------- */
+@media only screen and (min-width : 1224px) {
+
+    .algVal{position: relative !important; right: 6% !important;}
+    .abc{font-size: 12px !important;font-family: monospace !important;}
+
+}

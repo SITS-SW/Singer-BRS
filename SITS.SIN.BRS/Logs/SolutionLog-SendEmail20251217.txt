@@ -1,0 +1,6 @@
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 17/12/2025 10:59:57 AM
+-------------------------------------------------------------------------------------

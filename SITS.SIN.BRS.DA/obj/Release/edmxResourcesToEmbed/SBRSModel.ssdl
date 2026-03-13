@@ -1,0 +1,2787 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Model.Store" Provider="Oracle.ManagedDataAccess.Client" ProviderManifestToken="11.2" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="TBL_APIREQUESTRECORDS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="COMPANY" Type="varchar2" MaxLength="50" />
+    <Property Name="TRANSTYPE" Type="varchar2" MaxLength="10" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="BRSREFERENCENO" Type="varchar2" MaxLength="50" />
+    <Property Name="DOCUMENTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="AMOUNTINTRANSCURR" Type="number" Precision="38" Scale="0" />
+    <Property Name="CURRENCYRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CURRENCYCODE" Type="varchar2" MaxLength="10" />
+    <Property Name="AMOUNTINACCCURR" Type="number" Precision="38" Scale="0" />
+    <Property Name="USERID" Type="varchar2" MaxLength="50" />
+    <Property Name="STATUS" Type="varchar2" MaxLength="20" />
+    <Property Name="MESSAGE" Type="varchar2" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="TBL_APPEVENTLOG">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="EVENT" Type="varchar2" MaxLength="200" />
+    <Property Name="DESCRIPTION" Type="varchar2" MaxLength="2000" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="100" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="TBL_APPROVER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="APPROVERID" Type="varchar2" MaxLength="150" />
+    <Property Name="APPROVERLOCATION" Type="varchar2" MaxLength="150" />
+    <Property Name="APPROVERLEVEL" Type="varchar2" MaxLength="150" />
+    <Property Name="APPROVERTYPE" Type="varchar2" MaxLength="150" />
+    <Property Name="DESCRIPTION" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_AREAMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="AREACODE" Type="varchar2" MaxLength="50" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CHANELID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AMID" Type="varchar2" MaxLength="150" />
+    <Property Name="AMCONTACT1" Type="varchar2" MaxLength="20" />
+    <Property Name="AMCONTACT2" Type="varchar2" MaxLength="20" />
+    <Property Name="AMEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="AMNAME" Type="varchar2" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="TBL_AUTOPROCESSDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="PROCESSTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="STATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="START_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="END_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="RECORDCOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BALANCETALLY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="YEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="MONTH" Type="number" Precision="38" Scale="0" />
+    <Property Name="BALANCEAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BANKBINMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BIN" Type="varchar2" MaxLength="150" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BANKCONTACTPERSON">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="EMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="TELEPHONENO" Type="varchar2" MaxLength="50" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BANKINFREEMONDET">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="INFREEMONTHS" Type="number" Precision="38" Scale="0" />
+    <Property Name="SPOCRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="SMOTCRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="SPOTCRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="SHOCRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="SHOTCRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="SMOCRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="STARTDAT" Type="date" />
+    <Property Name="ENDDATE" Type="date" />
+  </EntityType>
+  <EntityType Name="TBL_BANKMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="GLCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="SHORTNAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="ACCOUNTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="BRANCH" Type="varchar2" MaxLength="150" />
+    <Property Name="ADDRESS" Type="varchar2" MaxLength="500" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="BANKSHORTCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="ISHPACC" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BANKMERCHANTSTATEMENT">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKSTATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MARCHANTSTATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="100" />
+    <Property Name="BSTRANSACTIONDDATE" Type="date" />
+    <Property Name="BSREMARK" Type="varchar2" MaxLength="500" />
+    <Property Name="BSAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="MSPOSTDATE" Type="date" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="100" />
+    <Property Name="MSNOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="MSAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="DRCRTYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONMATCHEDDATE" Type="date" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BANKMERCHANTSTMT_HISTORY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMERCHSTMTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKSTATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MARCHANTSTATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="100" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BSTRANSACTIONDDATE" Type="date" />
+    <Property Name="BSREMARK" Type="varchar2" MaxLength="500" />
+    <Property Name="BSAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="MSPOSTDATE" Type="date" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="100" />
+    <Property Name="MSNOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="MSAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="DRCRTYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="TRANSACTIONMATCHDATE" Type="date" />
+  </EntityType>
+  <EntityType Name="TBL_BANKSLIPMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="STARTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="ENDNO" Type="varchar2" MaxLength="50" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="SITEMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BATCHENTRYDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BATCHENTRYMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHNO" Type="varchar2" MaxLength="150" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="REFERENCEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="REFBATCHID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RECID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MSID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BSID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NEWSTATUS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BATCHENTRYMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BATCHTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHNO" Type="varchar2" MaxLength="150" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="MATCHEDDATE" Type="timestamp" Precision="6" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="FROMDATE" Type="date" />
+    <Property Name="TODATE" Type="date" />
+    <Property Name="REFERENCEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="REFBATCHID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RECID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MSID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BSID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NEWSTATUS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BMS_AREA">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CHANNEL_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AREA_CODE" Type="varchar2" MaxLength="20" />
+    <Property Name="AREA_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIED_LOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BMS_BRANCH">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CHANNEL_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AREA_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DISTRICT_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BRANCH_CODE" Type="varchar2" MaxLength="20" />
+    <Property Name="BRANCH_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="ADDRESS" Type="varchar2" MaxLength="200" />
+    <Property Name="TELEPHONE_NO1" Type="varchar2" MaxLength="20" />
+    <Property Name="TELEPHONE_NO2" Type="varchar2" MaxLength="20" />
+    <Property Name="EMAIL_ADDRESS" Type="varchar2" MaxLength="50" />
+    <Property Name="BRANCH_MGR_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="REMARKS" Type="varchar2" MaxLength="500" />
+    <Property Name="IS_CHECK_ACCEPTANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="COMPANY_ID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BMS_CHANNEL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CHANNEL_CODE" Type="varchar2" MaxLength="20" />
+    <Property Name="CHANNEL_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIED_LOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BMS_COMPANY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="COMPANY_CODE" Type="varchar2" MaxLength="20" />
+    <Property Name="COMPANY_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIED_LOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BMS_DISTRICT">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CHANNEL_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AREA_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DISTRICT_CODE" Type="varchar2" MaxLength="20" />
+    <Property Name="DISTRICT_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISHP" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISHPBAL" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISIFSSEND" Type="number" Precision="38" Scale="0" />
+    <Property Name="HPBOOKINGID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CUSTOMERID" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BOOKINGBALLANCE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BALANCEAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="OPENINGAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="REFID" Type="number" Precision="38" Scale="0" />
+    <Property Name="INVOICETYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="PAYMENTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="CUSTOMERID" Type="varchar2" MaxLength="100" />
+    <Property Name="INVOICEID" Type="varchar2" MaxLength="100" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BOOKINGREF">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="INVOICENO" Type="varchar2" MaxLength="150" />
+    <Property Name="SITEID" Type="varchar2" MaxLength="150" />
+    <Property Name="IDENTITY" Type="varchar2" MaxLength="150" />
+    <Property Name="INVOICESERIES" Type="varchar2" MaxLength="150" />
+    <Property Name="INVOICEDATE" Type="date" />
+    <Property Name="OPENAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="INSTALMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TYPE" Type="varchar2" MaxLength="150" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BOOKINGID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BRANCHUSERALLOCATION">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="USER_ID" Type="varchar2" MaxLength="20" />
+    <Property Name="USER_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="PASSWORD" Type="number" Precision="38" Scale="0" />
+    <Property Name="WORK_CLASS" Type="varchar2" MaxLength="10" />
+    <Property Name="BRANCH_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISALLOCATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="REMARK" Type="varchar2" MaxLength="100" />
+    <Property Name="DISTRICT_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AREA_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CHANNEL_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="COMPANY_ID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BRSYSTEMS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_BRUSERS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="USERID" Type="varchar2" MaxLength="150" />
+    <Property Name="FIRSTNAME" Type="varchar2" MaxLength="150" />
+    <Property Name="LASTNAME" Type="varchar2" MaxLength="150" />
+    <Property Name="EMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="DEPARTMENT" Type="varchar2" MaxLength="150" />
+    <Property Name="IFSUSERNAME" Type="varchar2" MaxLength="150" />
+    <Property Name="CONTACTNO" Type="varchar2" MaxLength="150" />
+    <Property Name="DESIGNATION" Type="varchar2" MaxLength="150" />
+    <Property Name="BRANCHCODE" Type="varchar2" MaxLength="150" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="EXPIRATIONDATE" Type="timestamp" Precision="6" />
+  </EntityType>
+  <EntityType Name="TBL_BS_OPENNINGBALANCE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="OPENNINGBALANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="BANKNAME" Type="varchar2" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TBL_BSUPLOAD_SUMMERY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANK_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="GL_ACCOUNT_CODE" Type="varchar2" MaxLength="50" />
+    <Property Name="UPLOAD_DATE" Type="date" />
+    <Property Name="BALANCE_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_BSUPLOADDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="number" Precision="38" Scale="0" />
+    <Property Name="UPLOADDATE" Type="date" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="BRANCH" Type="varchar2" MaxLength="50" />
+    <Property Name="DESCRIPTION" Type="varchar2" MaxLength="500" />
+    <Property Name="DEBITAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREDITAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="RUNNINGBALANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="REMARKS01" Type="varchar2" MaxLength="500" />
+    <Property Name="REMARKS02" Type="varchar2" MaxLength="500" />
+    <Property Name="REMARKS03" Type="varchar2" MaxLength="500" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="MERCHANTMATCHSTATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="DR_CR_TYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="SITE_ID" Type="varchar2" MaxLength="50" />
+    <Property Name="BMSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCUPLOADDETAILID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+    <Property Name="APPROVEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="SETOFFID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NEWDOCNO" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_CASHBOOK_BALANCE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="YEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="MONTH" Type="number" Precision="38" Scale="0" />
+    <Property Name="TOTALAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="LASTRSLFROMDATE" Type="date" />
+    <Property Name="LASTRSLTODATE" Type="date" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_CASHBOOK_DETAILS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CASHBOOK_SUMM_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RESULT_KEY" Type="varchar2" MaxLength="100" />
+    <Property Name="CASH_BOOK_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="FROM_DATE" Type="varchar2" MaxLength="100" />
+    <Property Name="TO_DATE" Type="varchar2" MaxLength="100" />
+    <Property Name="TRANSACTION_TYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="VOUCHER_NO" Type="varchar2" MaxLength="100" />
+    <Property Name="VOUCHER_TYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="SERIES_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="DOCUMENT_TYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="100" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTION_DATE" Type="date" />
+    <Property Name="CUSTOMER_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="SITE_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="SITE_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="REFERENCE" Type="varchar2" MaxLength="100" />
+    <Property Name="REMARKS" Type="varchar2" MaxLength="500" />
+    <Property Name="BANK_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="BRANCH_ID" Type="varchar2" MaxLength="100" />
+    <Property Name="CREATED_BY" Type="varchar2" MaxLength="100" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="100" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREDITCARD_NUMBER" Type="varchar2" MaxLength="100" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+    <Property Name="APPROVEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="SETOFFID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_CASHBOOK_SUMMERY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="RSL_PERIOD_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ACCOUNT_ID" Type="varchar2" MaxLength="50" />
+    <Property Name="TOTAL_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="BALANCE_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="FROM_DATE" Type="date" />
+    <Property Name="TO_DATE" Type="date" />
+    <Property Name="TOTAL_NO_OF_REC" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANK_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="GLBALANCEAMOUNT" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_CBSYNCALL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="GLCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="BANKCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_CCSUPLOADDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="FROMDATE" Type="date" />
+    <Property Name="TODATE" Type="date" />
+    <Property Name="POSTDATE" Type="date" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="50" />
+    <Property Name="BRANCH" Type="varchar2" MaxLength="150" />
+    <Property Name="DESCRIPTION" Type="varchar2" MaxLength="200" />
+    <Property Name="DEBITAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREDITAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="REMARK1" Type="varchar2" MaxLength="600" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="REMARK2" Type="varchar2" MaxLength="600" />
+    <Property Name="DR_CR_TYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="RUNNING_BALANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="BMSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="MCCSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+    <Property Name="APPROVEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="SETOFFID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_CCUPLOAD_SUMMERY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANK_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="GL_ACCOUNT_CODE" Type="varchar2" MaxLength="50" />
+    <Property Name="UPLOAD_DATE" Type="date" />
+    <Property Name="BALANCE_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_CHANNEL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CHANNEL_CODE" Type="varchar2" MaxLength="20" />
+    <Property Name="CHANNEL_NAME" Type="varchar2" MaxLength="100" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIED_USER" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIED_LOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="BMDCONTACT1" Type="varchar2" MaxLength="20" />
+    <Property Name="BMDCONTACT2" Type="varchar2" MaxLength="20" />
+    <Property Name="BMDEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="BMDNAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="TBL_COMPANYMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BRN" Type="varchar2" MaxLength="50" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="ADDRESS" Type="varchar2" MaxLength="500" />
+    <Property Name="EMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="TELEPHONENO" Type="varchar2" MaxLength="20" />
+    <Property Name="CODE" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_DEPOSIT_CONFIRM">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="TRANSACTIONDATE" Type="timestamp" Precision="6" />
+    <Property Name="BANKID" Type="varchar2" MaxLength="20" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="REFERENCE" Type="varchar2" MaxLength="100" />
+    <Property Name="ATTACHMENTURL" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="APPROVALSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="APPROVALREMARK" Type="varchar2" MaxLength="100" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BRANCHCODE" Type="varchar2" MaxLength="100" />
+    <Property Name="DOCTYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="REFID" Type="varchar2" MaxLength="100" />
+    <Property Name="REQUESTDATE" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="20" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="PAYMENTMODE" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_DISTRICTMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="DISTRICTCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CHANELID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AREAID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DMNAME" Type="varchar2" MaxLength="150" />
+    <Property Name="DMEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="DMCONTACT1" Type="varchar2" MaxLength="20" />
+    <Property Name="DMCONTACT2" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_DNRCCDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="YEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="MONTH" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="SITECODE" Type="varchar2" MaxLength="50" />
+    <Property Name="SITENAME" Type="varchar2" MaxLength="50" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="VOUCHERNO" Type="varchar2" MaxLength="50" />
+    <Property Name="CARDNUMBER" Type="varchar2" MaxLength="50" />
+    <Property Name="BANKNAME" Type="varchar2" MaxLength="50" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="REPORTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="AUTHCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="RECID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RECSTATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="PAYMENTMODE" Type="varchar2" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TBL_DNRDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="YEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="MONTH" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="SITECODE" Type="varchar2" MaxLength="50" />
+    <Property Name="SITENAME" Type="varchar2" MaxLength="50" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="VOUCHERNO" Type="varchar2" MaxLength="50" />
+    <Property Name="BANKNAME" Type="varchar2" MaxLength="50" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="REPORTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="RECID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RECSTATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="PAYMENTMODE" Type="varchar2" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TBL_ENFORCEMATCHDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="FROMDATE" Type="date" />
+    <Property Name="TODATE" Type="date" />
+    <Property Name="CHANGEAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="REMARK" Type="varchar2" MaxLength="600" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="MATCHEDTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="PAYMENTMODE" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_FINANCESITE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="SITECODE" Type="varchar2" MaxLength="50" />
+    <Property Name="SITENAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_HOLIDAYMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="DATE" Type="date" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_HPBAL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BOOKINGID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="POINO" Type="varchar2" MaxLength="50" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISCLEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="HPBOOKINGID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CUSTOMERID" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_HPBOOKING">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTTYPE" Type="varchar2" MaxLength="20" />
+    <Property Name="POINO" Type="varchar2" MaxLength="50" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISIFSSEND" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="TBL_INTERESTMONTHS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="MONTHS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_MERCHANTCCSTATEMENT">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="CCUPLOADDETAILID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="POSTDATE" Type="date" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="50" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="DR_CR_TYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONMATCHEDDATE" Type="date" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="REMARK1" Type="varchar2" MaxLength="600" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="RESERVEDBY" Type="varchar2" MaxLength="20" />
+    <Property Name="RESSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_MERCHANTIDMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="150" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="BANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MACHINETYPEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="COMMISSIONRATE" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="SITEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISINSFREE" Type="number" Precision="38" Scale="0" />
+    <Property Name="INSFREEMONTHS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_MERCHANTMACHINETYPE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="TYPENAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_MODULEACCESS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="SYSTEMMODULEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="USERROLEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_MSUPLOAD_SUMMERY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANK_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="GL_ACCOUNT_CODE" Type="varchar2" MaxLength="50" />
+    <Property Name="UPLOAD_DATE" Type="date" />
+    <Property Name="BALANCE_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATED_DATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATED_LOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_MSUPLOADDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="FROMDATE" Type="date" />
+    <Property Name="TODATE" Type="date" />
+    <Property Name="POSTDATE" Type="date" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="50" />
+    <Property Name="BRANCH" Type="varchar2" MaxLength="50" />
+    <Property Name="CARDNUMBER" Type="varchar2" MaxLength="50" />
+    <Property Name="AUTHCODE" Type="varchar2" MaxLength="15" />
+    <Property Name="CARDSUFFIX" Type="varchar2" MaxLength="10" />
+    <Property Name="EXPCODE" Type="varchar2" MaxLength="30" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="GROSSAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="COMMISIONAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="NETAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHNO" Type="varchar2" MaxLength="50" />
+    <Property Name="REMARKS" Type="varchar2" MaxLength="500" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREDITCARDMATCHSTATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="SITEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MCCSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCUPLOADDTLID" Type="number" Precision="38" Scale="0" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+    <Property Name="APPROVEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="SETOFFID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_PASSWORD_CONFIG">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="MINLENGTH" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="MAXLENGTH" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="REQUIREUPPERCASE" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="REQUIRELOWERCASE" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="REQUIRENUMBERS" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="REQUIRESYMBOLS" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="PASSWORD_EXPIRY_WARNING_DAYS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_PASSWORDHISTORY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="USERID" Type="varchar2" MaxLength="20" Nullable="false" />
+    <Property Name="HASHEDPASSWORD" Type="varchar2" MaxLength="256" Nullable="false" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="EXPIREDDATETIME" Type="timestamp" Precision="6" />
+  </EntityType>
+  <EntityType Name="TBL_PAYMENTMODE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="SHORTNAME" Type="varchar2" MaxLength="50" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_PHYSICALYEARMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="STARTDATE" Type="date" />
+    <Property Name="ENDDATE" Type="date" />
+    <Property Name="STATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLBANKCHANGE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="RECONCILEGLDETAILID" Type="number" Precision="38" Scale="0" />
+    <Property Name="PREVBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CURRENTBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="ACCOUNTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="BATCHID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHREFID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BSMSID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NEWSTATUS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="RECONCILEGLSUMMARYID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="100" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="MATCHEDSTATUS" Type="varchar2" MaxLength="100" />
+    <Property Name="UNDERREMITANCESTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="REASONID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONPAYMENTMODE" Type="number" Precision="38" Scale="0" />
+    <Property Name="MNUALPUNCHSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCOFFLINESTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ACCOUNTTYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="ISSUEDCHEQUESTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="HEADOFFICEDEPOSITSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="TRANSACTIONMATCHEDDATE" Type="date" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="100" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="100" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="100" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="100" />
+    <Property Name="SITEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="STATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTTYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="EMAIL_STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="RESERVEDBY" Type="varchar2" MaxLength="100" />
+    <Property Name="RESSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRS_FRZ_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="FIN_FRZ_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="VOUCHERNO" Type="varchar2" MaxLength="100" />
+    <Property Name="CASHBOOKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISDELETE" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLHISTORY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="RECONCILEGLDETAILID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="100" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="MATCHEDSTATUS" Type="varchar2" MaxLength="100" />
+    <Property Name="UNDERREMITANCESTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="REASONID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONPAYMENTMODE" Type="varchar2" MaxLength="100" />
+    <Property Name="MANUALPUNCHSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCOFFLINESTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ACCOUNTTYPE" Type="varchar2" MaxLength="100" />
+    <Property Name="ISSUEDCHEQUESTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="HEADOFFICEDEPOSITSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="100" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="100" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="100" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="100" />
+    <Property Name="STATUSNUMBER" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="DOCUMENTTYPE" Type="varchar2" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLSUMMARY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="number" Precision="38" Scale="0" />
+    <Property Name="PAYMENTMODEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKBALANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="RECONCILATIONDATE" Type="date" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLVALUECHANGE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="RECONCILEGLDETAILID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="BATCHID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BATCHREFID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CCID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NEWSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BSMSID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_RECSUMMERYDATA">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="YEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="MONTH" Type="number" Precision="38" Scale="0" />
+    <Property Name="LE_BAL" Type="number" Precision="38" Scale="0" />
+    <Property Name="URAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="URCCAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="CNPAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="PLUSTOTAL" Type="number" Precision="38" Scale="0" />
+    <Property Name="DNRAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="DNRCCAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="UPAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="MINUSTOTAL" Type="number" Precision="38" Scale="0" />
+    <Property Name="LESSMINADDPLUSBALANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKBALANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="DIFFERENCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="INTER_BANK_ADJ_BANK" Type="number" Precision="38" Scale="0" />
+    <Property Name="INTER_BANK_ADJ_CASHBOOK" Type="number" Precision="38" Scale="0" />
+    <Property Name="COMMISIONAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="VALUECHANGTOT" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="APPROVEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="APPROVEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="APPROVEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_RETURNCHEQUEDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="RCSUMMERYID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CHANNEL" Type="varchar2" MaxLength="150" />
+    <Property Name="AREA" Type="varchar2" MaxLength="150" />
+    <Property Name="DISTRICT" Type="varchar2" MaxLength="150" />
+    <Property Name="SITE" Type="varchar2" MaxLength="150" />
+    <Property Name="SITE_DESC" Type="varchar2" MaxLength="150" />
+    <Property Name="IDENTITY" Type="varchar2" MaxLength="150" />
+    <Property Name="IDENTITY_NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="INVOICE_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="OPEN_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="INVOICE_NO" Type="varchar2" MaxLength="150" />
+    <Property Name="VOUCHER_NO" Type="varchar2" MaxLength="150" />
+    <Property Name="CHEQUE_NO" Type="varchar2" MaxLength="150" />
+    <Property Name="RSL_PERIOD" Type="varchar2" MaxLength="150" />
+    <Property Name="RSL_REFERENCE" Type="varchar2" MaxLength="150" />
+    <Property Name="REMARKS" Type="varchar2" MaxLength="500" />
+    <Property Name="PAY_TERM_DATE" Type="date" />
+    <Property Name="MIXED_PAYMENT_DATE" Type="date" />
+    <Property Name="PDRB_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="PDRI_AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="VOUCHER_DATE" Type="date" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_RETURNCHEQUESUMMERY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_RSLPERIODMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="PHYSICALYEARID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STARTDATE" Type="date" />
+    <Property Name="ENDDATE" Type="date" />
+    <Property Name="STATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="RSLPERIODID" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_SERIALSEQUENCE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="TYPE" Type="varchar2" MaxLength="20" />
+    <Property Name="PREFIX" Type="varchar2" MaxLength="50" />
+    <Property Name="SEQUENCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CURMONTH" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_SITEMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="SITECODE" Type="varchar2" MaxLength="50" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="AREAID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DISTRICTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="BRANCHMEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="DISTRICTMEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="AREAMEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CHANELID" Type="number" Precision="38" Scale="0" />
+    <Property Name="COMPANYID" Type="number" Precision="38" Scale="0" />
+    <Property Name="MANAGERID" Type="varchar2" MaxLength="150" />
+    <Property Name="ADDRESS" Type="varchar2" MaxLength="200" />
+    <Property Name="TELEPHONE1" Type="varchar2" MaxLength="20" />
+    <Property Name="TELEPHONE2" Type="varchar2" MaxLength="20" />
+    <Property Name="ISCHECKACCEPTANCE" Type="number" Precision="38" Scale="0" />
+    <Property Name="BDMEMAIL" Type="varchar2" MaxLength="150" />
+    <Property Name="BDMID" Type="varchar2" MaxLength="150" />
+    <Property Name="AMID" Type="varchar2" MaxLength="150" />
+    <Property Name="DMID" Type="varchar2" MaxLength="150" />
+    <Property Name="BDMCONTACT1" Type="varchar2" MaxLength="20" />
+    <Property Name="BDMCONTACT2" Type="varchar2" MaxLength="20" />
+    <Property Name="AMCONTACT1" Type="varchar2" MaxLength="20" />
+    <Property Name="AMCONTACT2" Type="varchar2" MaxLength="20" />
+    <Property Name="DMCONTACT1" Type="varchar2" MaxLength="20" />
+    <Property Name="DMCONTACT2" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_STATUSMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="STATUSNUMBER" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUSCODE" Type="varchar2" MaxLength="20" />
+    <Property Name="DESCRIPTION" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_SYSTEMFREEZINGDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="REC_DETAIL_ID" Type="number" Precision="38" Scale="0" />
+    <Property Name="FREEZETYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="FREEZEDATE" Type="date" />
+    <Property Name="DEPARTMENT" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_SYSTEMMODULE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="MODULENAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="SYSTEMID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_TRANSACTIONBOOKING">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="BANKID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="REMARK" Type="varchar2" MaxLength="500" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="POINO" Type="varchar2" MaxLength="50" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="DR_CR_TYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATEMENTTYPE" Type="varchar2" MaxLength="20" />
+    <Property Name="ISHP" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISHPBAL" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISIFSSEND" Type="number" Precision="38" Scale="0" />
+    <Property Name="HPBOOKINGID" Type="number" Precision="38" Scale="0" />
+    <Property Name="CUSTOMERID" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_TRANSREMAPPROVAL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="number" Precision="38" Scale="0" />
+    <Property Name="SOURCE" Type="varchar2" MaxLength="150" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="150" />
+    <Property Name="VOUCHERNO" Type="varchar2" MaxLength="150" />
+    <Property Name="REMOVALNOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="APPROVALSTATUS" Type="varchar2" MaxLength="150" />
+    <Property Name="APPROVEDBY" Type="varchar2" MaxLength="150" />
+    <Property Name="APPROVEDLOCATION" Type="varchar2" MaxLength="150" />
+    <Property Name="APPROVALNOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="APPROVEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_UNDERREMITANCEREASON">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="REASONID" Type="varchar2" MaxLength="50" />
+    <Property Name="REASON" Type="varchar2" MaxLength="500" />
+    <Property Name="ISEMAIL" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_URCCDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="YEAR" Type="number" Precision="38" Scale="0" />
+    <Property Name="MONTH" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="SITECODE" Type="varchar2" MaxLength="50" />
+    <Property Name="SITENAME" Type="varchar2" MaxLength="50" />
+    <Property Name="DOCUMENTNO" Type="varchar2" MaxLength="50" />
+    <Property Name="VOUCHERNO" Type="varchar2" MaxLength="50" />
+    <Property Name="CARDNUMBER" Type="varchar2" MaxLength="50" />
+    <Property Name="MERCHANTID" Type="varchar2" MaxLength="50" />
+    <Property Name="MERCHANTNAME" Type="varchar2" MaxLength="50" />
+    <Property Name="BANKNAME" Type="varchar2" MaxLength="50" />
+    <Property Name="AUTHCODE" Type="varchar2" MaxLength="50" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="REPORTTYPE" Type="varchar2" MaxLength="50" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="RECID" Type="number" Precision="38" Scale="0" />
+    <Property Name="RECSTATUS" Type="varchar2" MaxLength="50" />
+    <Property Name="PAYMENTMODE" Type="varchar2" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TBL_USERBANKACCESS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="NAME" Type="varchar2" MaxLength="150" />
+    <Property Name="DEPARTMENT" Type="varchar2" MaxLength="150" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="TBL_USERROLE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="ROLENAME" Type="varchar2" MaxLength="150" />
+    <Property Name="NOTE" Type="varchar2" MaxLength="500" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="SYSTEMID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_USERROLEACCESS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="USERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="ROLEID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="number" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="CREATEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="varchar2" MaxLength="20" />
+    <Property Name="MODIFIEDBY" Type="varchar2" MaxLength="50" />
+    <Property Name="MODIFIEDDATETIME" Type="timestamp" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="varchar2" MaxLength="20" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6047: The Entity Framework provider in use reported the primary key column SNO on table VIEW_EF_MM to be nullable. Entity Framework does not allow nullable primary keys, therefore it will assume the column is not nullable and any null values stored in this column may cause errors at runtime.-->
+  <EntityType Name="VIEW_EF_MM">
+    <Key>
+      <PropertyRef Name="SNO" />
+    </Key>
+    <Property Name="SNO" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6047: The Entity Framework provider in use reported the primary key column SNO on table VIEW_EFMMDIST to be nullable. Entity Framework does not allow nullable primary keys, therefore it will assume the column is not nullable and any null values stored in this column may cause errors at runtime.-->
+  <EntityType Name="VIEW_EFMMDIST">
+    <Key>
+      <PropertyRef Name="SNO" />
+    </Key>
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="SNO" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'DEVBRS.VIEW_MATCH_BS_EF' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="VIEW_MATCH_BS_EF">
+    <Key>
+      <PropertyRef Name="BSID" />
+    </Key>
+    <Property Name="BSID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+    <Property Name="DEBITAMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="DR_CR_TYPE" Type="number" Precision="38" Scale="0" />
+    <Property Name="BMSTATUS" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'DEVBRS.VIEW_MATCH_MS_EF' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="VIEW_MATCH_MS_EF">
+    <Key>
+      <PropertyRef Name="MSID" />
+    </Key>
+    <Property Name="MSID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="POSTDATE" Type="date" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="MCCSTATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="BANKMASTERID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'DEVBRS.VIEW_MATCH_REC_EF' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="VIEW_MATCH_REC_EF">
+    <Key>
+      <PropertyRef Name="RECID" />
+    </Key>
+    <Property Name="RECID" Type="number" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="AMOUNT" Type="number" Precision="38" Scale="0" />
+    <Property Name="EFMATCHDETID" Type="number" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONPAYMENTMODE" Type="number" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONDATE" Type="date" />
+    <Property Name="TRANSACTIONBANKID" Type="number" Precision="38" Scale="0" />
+  </EntityType>
+  <Association Name="FK_BS_SUMMERY_BANK_SUMMERY">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BSUPLOAD_SUMMERY" Type="Self.TBL_BSUPLOAD_SUMMERY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BSUPLOAD_SUMMERY">
+        <PropertyRef Name="BANK_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CASHBOOK_DTL">
+    <End Role="TBL_CASHBOOK_SUMMERY" Type="Self.TBL_CASHBOOK_SUMMERY" Multiplicity="0..1" />
+    <End Role="TBL_CASHBOOK_DETAILS" Type="Self.TBL_CASHBOOK_DETAILS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_CASHBOOK_SUMMERY">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_CASHBOOK_DETAILS">
+        <PropertyRef Name="CASHBOOK_SUMM_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_AREAMASTER_FK1">
+    <End Role="TBL_CHANNEL" Type="Self.TBL_CHANNEL" Multiplicity="0..1" />
+    <End Role="TBL_AREAMASTER" Type="Self.TBL_AREAMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_CHANNEL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_AREAMASTER">
+        <PropertyRef Name="CHANELID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BALANCETALLY_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BALANCETALLY" Type="Self.TBL_BALANCETALLY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BALANCETALLY">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKBINMASTER_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKBINMASTER" Type="Self.TBL_BANKBINMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKBINMASTER">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKCONTACTPERSON_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKCONTACTPERSON" Type="Self.TBL_BANKCONTACTPERSON" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKCONTACTPERSON">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKINFREEMONDET_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKINFREEMONDET" Type="Self.TBL_BANKINFREEMONDET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKINFREEMONDET">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKMERCHANTSTMT_HIST_FK1">
+    <End Role="TBL_BANKMERCHANTSTATEMENT" Type="Self.TBL_BANKMERCHANTSTATEMENT" Multiplicity="0..1" />
+    <End Role="TBL_BANKMERCHANTSTMT_HISTORY" Type="Self.TBL_BANKMERCHANTSTMT_HISTORY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMERCHANTSTATEMENT">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKMERCHANTSTMT_HISTORY">
+        <PropertyRef Name="BANKMERCHSTMTID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKSLIPMASTER_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKSLIPMASTER" Type="Self.TBL_BANKSLIPMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKSLIPMASTER">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKSLIPMASTER_FK2">
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKSLIPMASTER" Type="Self.TBL_BANKSLIPMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_SITEMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKSLIPMASTER">
+        <PropertyRef Name="SITEMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BATCHENTRYDETAIL_FK1">
+    <End Role="TBL_BATCHENTRYMASTER" Type="Self.TBL_BATCHENTRYMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BATCHENTRYDETAIL" Type="Self.TBL_BATCHENTRYDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BATCHENTRYMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BATCHENTRYDETAIL">
+        <PropertyRef Name="BATCHENTRYMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_AREA_FK1">
+    <End Role="TBL_BMS_CHANNEL" Type="Self.TBL_BMS_CHANNEL" Multiplicity="0..1" />
+    <End Role="TBL_BMS_AREA" Type="Self.TBL_BMS_AREA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_CHANNEL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_AREA">
+        <PropertyRef Name="CHANNEL_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_BRANCH_FK1">
+    <End Role="TBL_BMS_CHANNEL" Type="Self.TBL_BMS_CHANNEL" Multiplicity="0..1" />
+    <End Role="TBL_BMS_BRANCH" Type="Self.TBL_BMS_BRANCH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_CHANNEL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_BRANCH">
+        <PropertyRef Name="CHANNEL_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_BRANCH_FK2">
+    <End Role="TBL_BMS_AREA" Type="Self.TBL_BMS_AREA" Multiplicity="0..1" />
+    <End Role="TBL_BMS_BRANCH" Type="Self.TBL_BMS_BRANCH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_AREA">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_BRANCH">
+        <PropertyRef Name="AREA_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_BRANCH_FK3">
+    <End Role="TBL_BMS_DISTRICT" Type="Self.TBL_BMS_DISTRICT" Multiplicity="0..1" />
+    <End Role="TBL_BMS_BRANCH" Type="Self.TBL_BMS_BRANCH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_DISTRICT">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_BRANCH">
+        <PropertyRef Name="DISTRICT_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_BRANCH_FK4">
+    <End Role="TBL_BMS_COMPANY" Type="Self.TBL_BMS_COMPANY" Multiplicity="0..1" />
+    <End Role="TBL_BMS_BRANCH" Type="Self.TBL_BMS_BRANCH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_COMPANY">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_BRANCH">
+        <PropertyRef Name="COMPANY_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_DISTRICT_FK1">
+    <End Role="TBL_BMS_CHANNEL" Type="Self.TBL_BMS_CHANNEL" Multiplicity="0..1" />
+    <End Role="TBL_BMS_DISTRICT" Type="Self.TBL_BMS_DISTRICT" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_CHANNEL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_DISTRICT">
+        <PropertyRef Name="CHANNEL_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BMS_DISTRICT_FK2">
+    <End Role="TBL_BMS_AREA" Type="Self.TBL_BMS_AREA" Multiplicity="0..1" />
+    <End Role="TBL_BMS_DISTRICT" Type="Self.TBL_BMS_DISTRICT" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BMS_AREA">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BMS_DISTRICT">
+        <PropertyRef Name="AREA_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BS_OPENNINGBALANCE_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BS_OPENNINGBALANCE" Type="Self.TBL_BS_OPENNINGBALANCE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BS_OPENNINGBALANCE">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BSUPLOADDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BSUPLOADDETAIL" Type="Self.TBL_BSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BSUPLOADDETAIL">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BSUPLOADDETAIL_FK2">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BSUPLOADDETAIL" Type="Self.TBL_BSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BSUPLOADDETAIL">
+        <PropertyRef Name="RSLPERIODID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_CASHBOOK_BALANCE_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_CASHBOOK_BALANCE" Type="Self.TBL_CASHBOOK_BALANCE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_CASHBOOK_BALANCE">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_CASHBOOK_SUMMERY_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_CASHBOOK_SUMMERY" Type="Self.TBL_CASHBOOK_SUMMERY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_CASHBOOK_SUMMERY">
+        <PropertyRef Name="BANK_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_CASHBOOK_SUMMERY_FK2">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_CASHBOOK_SUMMERY" Type="Self.TBL_CASHBOOK_SUMMERY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_CASHBOOK_SUMMERY">
+        <PropertyRef Name="RSL_PERIOD_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_CCSUPLOADDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_CCSUPLOADDETAIL" Type="Self.TBL_CCSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_CCSUPLOADDETAIL">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_DISTRICTMASTER_FK1">
+    <End Role="TBL_CHANNEL" Type="Self.TBL_CHANNEL" Multiplicity="0..1" />
+    <End Role="TBL_DISTRICTMASTER" Type="Self.TBL_DISTRICTMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_CHANNEL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_DISTRICTMASTER">
+        <PropertyRef Name="CHANELID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_DISTRICTMASTER_FK2">
+    <End Role="TBL_AREAMASTER" Type="Self.TBL_AREAMASTER" Multiplicity="0..1" />
+    <End Role="TBL_DISTRICTMASTER" Type="Self.TBL_DISTRICTMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_AREAMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_DISTRICTMASTER">
+        <PropertyRef Name="AREAID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_HPBAL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_HPBAL" Type="Self.TBL_HPBAL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_HPBAL">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_HPBAL_FK2">
+    <End Role="TBL_TRANSACTIONBOOKING" Type="Self.TBL_TRANSACTIONBOOKING" Multiplicity="0..1" />
+    <End Role="TBL_HPBAL" Type="Self.TBL_HPBAL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_TRANSACTIONBOOKING">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_HPBAL">
+        <PropertyRef Name="BOOKINGID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_HPBOOKING_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_HPBOOKING" Type="Self.TBL_HPBOOKING" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_HPBOOKING">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MERCHANTCCSTATEMENT_FK1">
+    <End Role="TBL_CCSUPLOADDETAIL" Type="Self.TBL_CCSUPLOADDETAIL" Multiplicity="0..1" />
+    <End Role="TBL_MERCHANTCCSTATEMENT" Type="Self.TBL_MERCHANTCCSTATEMENT" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_CCSUPLOADDETAIL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MERCHANTCCSTATEMENT">
+        <PropertyRef Name="CCUPLOADDETAILID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MERCHANTCCSTATEMENT_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_MERCHANTCCSTATEMENT" Type="Self.TBL_MERCHANTCCSTATEMENT" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MERCHANTCCSTATEMENT">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MERCHANTIDMASTER_FK1">
+    <End Role="TBL_MERCHANTMACHINETYPE" Type="Self.TBL_MERCHANTMACHINETYPE" Multiplicity="0..1" />
+    <End Role="TBL_MERCHANTIDMASTER" Type="Self.TBL_MERCHANTIDMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_MERCHANTMACHINETYPE">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MERCHANTIDMASTER">
+        <PropertyRef Name="MACHINETYPEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MERCHANTIDMASTER_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_MERCHANTIDMASTER" Type="Self.TBL_MERCHANTIDMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MERCHANTIDMASTER">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MERCHANTIDMASTER_FK3">
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="0..1" />
+    <End Role="TBL_MERCHANTIDMASTER" Type="Self.TBL_MERCHANTIDMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_SITEMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MERCHANTIDMASTER">
+        <PropertyRef Name="SITEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MODULEACCESS_FK1">
+    <End Role="TBL_USERROLE" Type="Self.TBL_USERROLE" Multiplicity="0..1" />
+    <End Role="TBL_MODULEACCESS" Type="Self.TBL_MODULEACCESS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_USERROLE">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MODULEACCESS">
+        <PropertyRef Name="USERROLEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MODULEACCESS_FK2">
+    <End Role="TBL_SYSTEMMODULE" Type="Self.TBL_SYSTEMMODULE" Multiplicity="0..1" />
+    <End Role="TBL_MODULEACCESS" Type="Self.TBL_MODULEACCESS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_SYSTEMMODULE">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MODULEACCESS">
+        <PropertyRef Name="SYSTEMMODULEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MSUPLOAD_SUMMERY_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_MSUPLOAD_SUMMERY" Type="Self.TBL_MSUPLOAD_SUMMERY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MSUPLOAD_SUMMERY">
+        <PropertyRef Name="BANK_ID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MSUPLOADDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_MSUPLOADDETAIL" Type="Self.TBL_MSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MSUPLOADDETAIL">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLBANKCHANGE_FK1">
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLBANKCHANGE" Type="Self.TBL_RECONCILEGLBANKCHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLBANKCHANGE">
+        <PropertyRef Name="RECONCILEGLDETAILID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLBANKCHANGE_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLBANKCHANGE" Type="Self.TBL_RECONCILEGLBANKCHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLBANKCHANGE">
+        <PropertyRef Name="PREVBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLBANKCHANGE_FK3">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLBANKCHANGE" Type="Self.TBL_RECONCILEGLBANKCHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLBANKCHANGE">
+        <PropertyRef Name="CURRENTBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLDETAIL_FK1">
+    <End Role="TBL_RECONCILEGLSUMMARY" Type="Self.TBL_RECONCILEGLSUMMARY" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLSUMMARY">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="RECONCILEGLSUMMARYID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLDETAIL_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="TRANSACTIONBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLDETAIL_FK3">
+    <End Role="TBL_CASHBOOK_DETAILS" Type="Self.TBL_CASHBOOK_DETAILS" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_CASHBOOK_DETAILS">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="CASHBOOKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLDETAIL_FK4">
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_SITEMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="SITEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLHISTORY_FK1">
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLHISTORY" Type="Self.TBL_RECONCILEGLHISTORY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLHISTORY">
+        <PropertyRef Name="RECONCILEGLDETAILID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLHISTORY_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLHISTORY" Type="Self.TBL_RECONCILEGLHISTORY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLHISTORY">
+        <PropertyRef Name="TRANSACTIONBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLSUMMARY_FK2">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLSUMMARY" Type="Self.TBL_RECONCILEGLSUMMARY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLSUMMARY">
+        <PropertyRef Name="RSLPERIODID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLVALUECHANG_FK1">
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="1" />
+    <End Role="TBL_RECONCILEGLVALUECHANGE" Type="Self.TBL_RECONCILEGLVALUECHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLVALUECHANGE">
+        <PropertyRef Name="RECONCILEGLDETAILID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RSLPERIODMASTER_FK1">
+    <End Role="TBL_PHYSICALYEARMASTER" Type="Self.TBL_PHYSICALYEARMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_PHYSICALYEARMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="PHYSICALYEARID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SITEMASTER_FK1">
+    <End Role="TBL_AREAMASTER" Type="Self.TBL_AREAMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_AREAMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SITEMASTER">
+        <PropertyRef Name="AREAID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SITEMASTER_FK2">
+    <End Role="TBL_DISTRICTMASTER" Type="Self.TBL_DISTRICTMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_DISTRICTMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SITEMASTER">
+        <PropertyRef Name="DISTRICTID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SITEMASTER_FK3">
+    <End Role="TBL_COMPANYMASTER" Type="Self.TBL_COMPANYMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_COMPANYMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SITEMASTER">
+        <PropertyRef Name="COMPANYID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SITEMASTER_FK4">
+    <End Role="TBL_CHANNEL" Type="Self.TBL_CHANNEL" Multiplicity="0..1" />
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_CHANNEL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SITEMASTER">
+        <PropertyRef Name="CHANELID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_TRANSACTIONBOOKING_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_TRANSACTIONBOOKING" Type="Self.TBL_TRANSACTIONBOOKING" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_TRANSACTIONBOOKING">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_USERBANKACCESS_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_USERBANKACCESS" Type="Self.TBL_USERBANKACCESS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_USERBANKACCESS">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_USERROLE_FK1">
+    <End Role="TBL_BRSYSTEMS" Type="Self.TBL_BRSYSTEMS" Multiplicity="0..1" />
+    <End Role="TBL_USERROLE" Type="Self.TBL_USERROLE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BRSYSTEMS">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_USERROLE">
+        <PropertyRef Name="SYSTEMID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_USERROLEACCESS_FK1">
+    <End Role="TBL_BRUSERS" Type="Self.TBL_BRUSERS" Multiplicity="0..1" />
+    <End Role="TBL_USERROLEACCESS" Type="Self.TBL_USERROLEACCESS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BRUSERS">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_USERROLEACCESS">
+        <PropertyRef Name="USERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_USERROLEACCESS_FK2">
+    <End Role="TBL_USERROLE" Type="Self.TBL_USERROLE" Multiplicity="0..1" />
+    <End Role="TBL_USERROLEACCESS" Type="Self.TBL_USERROLEACCESS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_USERROLE">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_USERROLEACCESS">
+        <PropertyRef Name="ROLEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="ModelStoreContainer">
+    <EntitySet Name="TBL_APIREQUESTRECORDS" EntityType="Self.TBL_APIREQUESTRECORDS" store:Type="Tables" />
+    <EntitySet Name="TBL_APPEVENTLOG" EntityType="Self.TBL_APPEVENTLOG" store:Type="Tables" />
+    <EntitySet Name="TBL_APPROVER" EntityType="Self.TBL_APPROVER" store:Type="Tables" />
+    <EntitySet Name="TBL_AREAMASTER" EntityType="Self.TBL_AREAMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_AUTOPROCESSDETAIL" EntityType="Self.TBL_AUTOPROCESSDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_BALANCETALLY" EntityType="Self.TBL_BALANCETALLY" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKBINMASTER" EntityType="Self.TBL_BANKBINMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKCONTACTPERSON" EntityType="Self.TBL_BANKCONTACTPERSON" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKINFREEMONDET" EntityType="Self.TBL_BANKINFREEMONDET" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKMASTER" EntityType="Self.TBL_BANKMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKMERCHANTSTATEMENT" EntityType="Self.TBL_BANKMERCHANTSTATEMENT" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKMERCHANTSTMT_HISTORY" EntityType="Self.TBL_BANKMERCHANTSTMT_HISTORY" store:Type="Tables" />
+    <EntitySet Name="TBL_BANKSLIPMASTER" EntityType="Self.TBL_BANKSLIPMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_BATCHENTRYDETAIL" EntityType="Self.TBL_BATCHENTRYDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_BATCHENTRYMASTER" EntityType="Self.TBL_BATCHENTRYMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_BMS_AREA" EntityType="Self.TBL_BMS_AREA" store:Type="Tables" />
+    <EntitySet Name="TBL_BMS_BRANCH" EntityType="Self.TBL_BMS_BRANCH" store:Type="Tables" />
+    <EntitySet Name="TBL_BMS_CHANNEL" EntityType="Self.TBL_BMS_CHANNEL" store:Type="Tables" />
+    <EntitySet Name="TBL_BMS_COMPANY" EntityType="Self.TBL_BMS_COMPANY" store:Type="Tables" />
+    <EntitySet Name="TBL_BMS_DISTRICT" EntityType="Self.TBL_BMS_DISTRICT" store:Type="Tables" />
+    <EntitySet Name="TBL_BOOKINGBALLANCE" EntityType="Self.TBL_BOOKINGBALLANCE" store:Type="Tables" />
+    <EntitySet Name="TBL_BOOKINGREF" EntityType="Self.TBL_BOOKINGREF" store:Type="Tables" />
+    <EntitySet Name="TBL_BRANCHUSERALLOCATION" EntityType="Self.TBL_BRANCHUSERALLOCATION" store:Type="Tables" />
+    <EntitySet Name="TBL_BRSYSTEMS" EntityType="Self.TBL_BRSYSTEMS" store:Type="Tables" />
+    <EntitySet Name="TBL_BRUSERS" EntityType="Self.TBL_BRUSERS" store:Type="Tables" />
+    <EntitySet Name="TBL_BS_OPENNINGBALANCE" EntityType="Self.TBL_BS_OPENNINGBALANCE" store:Type="Tables" />
+    <EntitySet Name="TBL_BSUPLOAD_SUMMERY" EntityType="Self.TBL_BSUPLOAD_SUMMERY" store:Type="Tables" />
+    <EntitySet Name="TBL_BSUPLOADDETAIL" EntityType="Self.TBL_BSUPLOADDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_CASHBOOK_BALANCE" EntityType="Self.TBL_CASHBOOK_BALANCE" store:Type="Tables" />
+    <EntitySet Name="TBL_CASHBOOK_DETAILS" EntityType="Self.TBL_CASHBOOK_DETAILS" store:Type="Tables" />
+    <EntitySet Name="TBL_CASHBOOK_SUMMERY" EntityType="Self.TBL_CASHBOOK_SUMMERY" store:Type="Tables" />
+    <EntitySet Name="TBL_CBSYNCALL" EntityType="Self.TBL_CBSYNCALL" store:Type="Tables" />
+    <EntitySet Name="TBL_CCSUPLOADDETAIL" EntityType="Self.TBL_CCSUPLOADDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_CCUPLOAD_SUMMERY" EntityType="Self.TBL_CCUPLOAD_SUMMERY" store:Type="Tables" />
+    <EntitySet Name="TBL_CHANNEL" EntityType="Self.TBL_CHANNEL" store:Type="Tables" />
+    <EntitySet Name="TBL_COMPANYMASTER" EntityType="Self.TBL_COMPANYMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_DEPOSIT_CONFIRM" EntityType="Self.TBL_DEPOSIT_CONFIRM" store:Type="Tables" />
+    <EntitySet Name="TBL_DISTRICTMASTER" EntityType="Self.TBL_DISTRICTMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_DNRCCDETAIL" EntityType="Self.TBL_DNRCCDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_DNRDETAIL" EntityType="Self.TBL_DNRDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_ENFORCEMATCHDETAIL" EntityType="Self.TBL_ENFORCEMATCHDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_FINANCESITE" EntityType="Self.TBL_FINANCESITE" store:Type="Tables" />
+    <EntitySet Name="TBL_HOLIDAYMASTER" EntityType="Self.TBL_HOLIDAYMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_HPBAL" EntityType="Self.TBL_HPBAL" store:Type="Tables" />
+    <EntitySet Name="TBL_HPBOOKING" EntityType="Self.TBL_HPBOOKING" store:Type="Tables" />
+    <EntitySet Name="TBL_INTERESTMONTHS" EntityType="Self.TBL_INTERESTMONTHS" store:Type="Tables" />
+    <EntitySet Name="TBL_MERCHANTCCSTATEMENT" EntityType="Self.TBL_MERCHANTCCSTATEMENT" store:Type="Tables" />
+    <EntitySet Name="TBL_MERCHANTIDMASTER" EntityType="Self.TBL_MERCHANTIDMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_MERCHANTMACHINETYPE" EntityType="Self.TBL_MERCHANTMACHINETYPE" store:Type="Tables" />
+    <EntitySet Name="TBL_MODULEACCESS" EntityType="Self.TBL_MODULEACCESS" store:Type="Tables" />
+    <EntitySet Name="TBL_MSUPLOAD_SUMMERY" EntityType="Self.TBL_MSUPLOAD_SUMMERY" store:Type="Tables" />
+    <EntitySet Name="TBL_MSUPLOADDETAIL" EntityType="Self.TBL_MSUPLOADDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_PASSWORD_CONFIG" EntityType="Self.TBL_PASSWORD_CONFIG" store:Type="Tables" />
+    <EntitySet Name="TBL_PASSWORDHISTORY" EntityType="Self.TBL_PASSWORDHISTORY" store:Type="Tables" />
+    <EntitySet Name="TBL_PAYMENTMODE" EntityType="Self.TBL_PAYMENTMODE" store:Type="Tables" />
+    <EntitySet Name="TBL_PHYSICALYEARMASTER" EntityType="Self.TBL_PHYSICALYEARMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_RECONCILEGLBANKCHANGE" EntityType="Self.TBL_RECONCILEGLBANKCHANGE" store:Type="Tables" />
+    <EntitySet Name="TBL_RECONCILEGLDETAIL" EntityType="Self.TBL_RECONCILEGLDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_RECONCILEGLHISTORY" EntityType="Self.TBL_RECONCILEGLHISTORY" store:Type="Tables" />
+    <EntitySet Name="TBL_RECONCILEGLSUMMARY" EntityType="Self.TBL_RECONCILEGLSUMMARY" store:Type="Tables" />
+    <EntitySet Name="TBL_RECONCILEGLVALUECHANGE" EntityType="Self.TBL_RECONCILEGLVALUECHANGE" store:Type="Tables" />
+    <EntitySet Name="TBL_RECSUMMERYDATA" EntityType="Self.TBL_RECSUMMERYDATA" store:Type="Tables" />
+    <EntitySet Name="TBL_RETURNCHEQUEDETAIL" EntityType="Self.TBL_RETURNCHEQUEDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_RETURNCHEQUESUMMERY" EntityType="Self.TBL_RETURNCHEQUESUMMERY" store:Type="Tables" />
+    <EntitySet Name="TBL_RSLPERIODMASTER" EntityType="Self.TBL_RSLPERIODMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_SERIALSEQUENCE" EntityType="Self.TBL_SERIALSEQUENCE" store:Type="Tables" />
+    <EntitySet Name="TBL_SITEMASTER" EntityType="Self.TBL_SITEMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_STATUSMASTER" EntityType="Self.TBL_STATUSMASTER" store:Type="Tables" />
+    <EntitySet Name="TBL_SYSTEMFREEZINGDETAIL" EntityType="Self.TBL_SYSTEMFREEZINGDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_SYSTEMMODULE" EntityType="Self.TBL_SYSTEMMODULE" store:Type="Tables" />
+    <EntitySet Name="TBL_TRANSACTIONBOOKING" EntityType="Self.TBL_TRANSACTIONBOOKING" store:Type="Tables" />
+    <EntitySet Name="TBL_TRANSREMAPPROVAL" EntityType="Self.TBL_TRANSREMAPPROVAL" store:Type="Tables" />
+    <EntitySet Name="TBL_UNDERREMITANCEREASON" EntityType="Self.TBL_UNDERREMITANCEREASON" store:Type="Tables" />
+    <EntitySet Name="TBL_URCCDETAIL" EntityType="Self.TBL_URCCDETAIL" store:Type="Tables" />
+    <EntitySet Name="TBL_USERBANKACCESS" EntityType="Self.TBL_USERBANKACCESS" store:Type="Tables" />
+    <EntitySet Name="TBL_USERROLE" EntityType="Self.TBL_USERROLE" store:Type="Tables" />
+    <EntitySet Name="TBL_USERROLEACCESS" EntityType="Self.TBL_USERROLEACCESS" store:Type="Tables" />
+    <EntitySet Name="VIEW_EF_MM" EntityType="Self.VIEW_EF_MM" store:Type="Views" />
+    <EntitySet Name="VIEW_EFMMDIST" EntityType="Self.VIEW_EFMMDIST" store:Type="Views" />
+    <EntitySet Name="VIEW_MATCH_BS_EF" EntityType="Self.VIEW_MATCH_BS_EF" store:Type="Views">
+      <DefiningQuery>SELECT 
+"VIEW_MATCH_BS_EF"."BSID" AS "BSID", 
+"VIEW_MATCH_BS_EF"."EFMATCHDETID" AS "EFMATCHDETID", 
+"VIEW_MATCH_BS_EF"."TRANSACTIONDATE" AS "TRANSACTIONDATE", 
+"VIEW_MATCH_BS_EF"."STATUS" AS "STATUS", 
+"VIEW_MATCH_BS_EF"."BANKMASTERID" AS "BANKMASTERID", 
+"VIEW_MATCH_BS_EF"."DEBITAMOUNT" AS "DEBITAMOUNT", 
+"VIEW_MATCH_BS_EF"."AMOUNT" AS "AMOUNT", 
+"VIEW_MATCH_BS_EF"."DR_CR_TYPE" AS "DR_CR_TYPE", 
+"VIEW_MATCH_BS_EF"."BMSTATUS" AS "BMSTATUS"
+FROM "DEVBRS"."VIEW_MATCH_BS_EF" "VIEW_MATCH_BS_EF"</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="VIEW_MATCH_MS_EF" EntityType="Self.VIEW_MATCH_MS_EF" store:Type="Views">
+      <DefiningQuery>SELECT 
+"VIEW_MATCH_MS_EF"."MSID" AS "MSID", 
+"VIEW_MATCH_MS_EF"."EFMATCHDETID" AS "EFMATCHDETID", 
+"VIEW_MATCH_MS_EF"."TRANSACTIONDATE" AS "TRANSACTIONDATE", 
+"VIEW_MATCH_MS_EF"."POSTDATE" AS "POSTDATE", 
+"VIEW_MATCH_MS_EF"."AMOUNT" AS "AMOUNT", 
+"VIEW_MATCH_MS_EF"."STATUS" AS "STATUS", 
+"VIEW_MATCH_MS_EF"."MCCSTATUS" AS "MCCSTATUS", 
+"VIEW_MATCH_MS_EF"."BANKMASTERID" AS "BANKMASTERID"
+FROM "DEVBRS"."VIEW_MATCH_MS_EF" "VIEW_MATCH_MS_EF"</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="VIEW_MATCH_REC_EF" EntityType="Self.VIEW_MATCH_REC_EF" store:Type="Views">
+      <DefiningQuery>SELECT 
+"VIEW_MATCH_REC_EF"."RECID" AS "RECID", 
+"VIEW_MATCH_REC_EF"."AMOUNT" AS "AMOUNT", 
+"VIEW_MATCH_REC_EF"."EFMATCHDETID" AS "EFMATCHDETID", 
+"VIEW_MATCH_REC_EF"."STATUS" AS "STATUS", 
+"VIEW_MATCH_REC_EF"."TRANSACTIONPAYMENTMODE" AS "TRANSACTIONPAYMENTMODE", 
+"VIEW_MATCH_REC_EF"."TRANSACTIONDATE" AS "TRANSACTIONDATE", 
+"VIEW_MATCH_REC_EF"."TRANSACTIONBANKID" AS "TRANSACTIONBANKID"
+FROM "DEVBRS"."VIEW_MATCH_REC_EF" "VIEW_MATCH_REC_EF"</DefiningQuery>
+    </EntitySet>
+    <AssociationSet Name="FK_BS_SUMMERY_BANK_SUMMERY" Association="Self.FK_BS_SUMMERY_BANK_SUMMERY">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BSUPLOAD_SUMMERY" EntitySet="TBL_BSUPLOAD_SUMMERY" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CASHBOOK_DTL" Association="Self.FK_CASHBOOK_DTL">
+      <End Role="TBL_CASHBOOK_SUMMERY" EntitySet="TBL_CASHBOOK_SUMMERY" />
+      <End Role="TBL_CASHBOOK_DETAILS" EntitySet="TBL_CASHBOOK_DETAILS" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_AREAMASTER_FK1" Association="Self.TBL_AREAMASTER_FK1">
+      <End Role="TBL_CHANNEL" EntitySet="TBL_CHANNEL" />
+      <End Role="TBL_AREAMASTER" EntitySet="TBL_AREAMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BALANCETALLY_FK1" Association="Self.TBL_BALANCETALLY_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BALANCETALLY" EntitySet="TBL_BALANCETALLY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKBINMASTER_FK1" Association="Self.TBL_BANKBINMASTER_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BANKBINMASTER" EntitySet="TBL_BANKBINMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKCONTACTPERSON_FK1" Association="Self.TBL_BANKCONTACTPERSON_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BANKCONTACTPERSON" EntitySet="TBL_BANKCONTACTPERSON" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKINFREEMONDET_FK1" Association="Self.TBL_BANKINFREEMONDET_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BANKINFREEMONDET" EntitySet="TBL_BANKINFREEMONDET" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKMERCHANTSTMT_HIST_FK1" Association="Self.TBL_BANKMERCHANTSTMT_HIST_FK1">
+      <End Role="TBL_BANKMERCHANTSTATEMENT" EntitySet="TBL_BANKMERCHANTSTATEMENT" />
+      <End Role="TBL_BANKMERCHANTSTMT_HISTORY" EntitySet="TBL_BANKMERCHANTSTMT_HISTORY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKSLIPMASTER_FK1" Association="Self.TBL_BANKSLIPMASTER_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BANKSLIPMASTER" EntitySet="TBL_BANKSLIPMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKSLIPMASTER_FK2" Association="Self.TBL_BANKSLIPMASTER_FK2">
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+      <End Role="TBL_BANKSLIPMASTER" EntitySet="TBL_BANKSLIPMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BATCHENTRYDETAIL_FK1" Association="Self.TBL_BATCHENTRYDETAIL_FK1">
+      <End Role="TBL_BATCHENTRYMASTER" EntitySet="TBL_BATCHENTRYMASTER" />
+      <End Role="TBL_BATCHENTRYDETAIL" EntitySet="TBL_BATCHENTRYDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_AREA_FK1" Association="Self.TBL_BMS_AREA_FK1">
+      <End Role="TBL_BMS_CHANNEL" EntitySet="TBL_BMS_CHANNEL" />
+      <End Role="TBL_BMS_AREA" EntitySet="TBL_BMS_AREA" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_BRANCH_FK1" Association="Self.TBL_BMS_BRANCH_FK1">
+      <End Role="TBL_BMS_CHANNEL" EntitySet="TBL_BMS_CHANNEL" />
+      <End Role="TBL_BMS_BRANCH" EntitySet="TBL_BMS_BRANCH" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_BRANCH_FK2" Association="Self.TBL_BMS_BRANCH_FK2">
+      <End Role="TBL_BMS_AREA" EntitySet="TBL_BMS_AREA" />
+      <End Role="TBL_BMS_BRANCH" EntitySet="TBL_BMS_BRANCH" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_BRANCH_FK3" Association="Self.TBL_BMS_BRANCH_FK3">
+      <End Role="TBL_BMS_DISTRICT" EntitySet="TBL_BMS_DISTRICT" />
+      <End Role="TBL_BMS_BRANCH" EntitySet="TBL_BMS_BRANCH" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_BRANCH_FK4" Association="Self.TBL_BMS_BRANCH_FK4">
+      <End Role="TBL_BMS_COMPANY" EntitySet="TBL_BMS_COMPANY" />
+      <End Role="TBL_BMS_BRANCH" EntitySet="TBL_BMS_BRANCH" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_DISTRICT_FK1" Association="Self.TBL_BMS_DISTRICT_FK1">
+      <End Role="TBL_BMS_CHANNEL" EntitySet="TBL_BMS_CHANNEL" />
+      <End Role="TBL_BMS_DISTRICT" EntitySet="TBL_BMS_DISTRICT" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BMS_DISTRICT_FK2" Association="Self.TBL_BMS_DISTRICT_FK2">
+      <End Role="TBL_BMS_AREA" EntitySet="TBL_BMS_AREA" />
+      <End Role="TBL_BMS_DISTRICT" EntitySet="TBL_BMS_DISTRICT" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BS_OPENNINGBALANCE_FK1" Association="Self.TBL_BS_OPENNINGBALANCE_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BS_OPENNINGBALANCE" EntitySet="TBL_BS_OPENNINGBALANCE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BSUPLOADDETAIL_FK1" Association="Self.TBL_BSUPLOADDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BSUPLOADDETAIL" EntitySet="TBL_BSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BSUPLOADDETAIL_FK2" Association="Self.TBL_BSUPLOADDETAIL_FK2">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_BSUPLOADDETAIL" EntitySet="TBL_BSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_CASHBOOK_BALANCE_FK1" Association="Self.TBL_CASHBOOK_BALANCE_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_CASHBOOK_BALANCE" EntitySet="TBL_CASHBOOK_BALANCE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_CASHBOOK_SUMMERY_FK1" Association="Self.TBL_CASHBOOK_SUMMERY_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_CASHBOOK_SUMMERY" EntitySet="TBL_CASHBOOK_SUMMERY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_CASHBOOK_SUMMERY_FK2" Association="Self.TBL_CASHBOOK_SUMMERY_FK2">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_CASHBOOK_SUMMERY" EntitySet="TBL_CASHBOOK_SUMMERY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_CCSUPLOADDETAIL_FK1" Association="Self.TBL_CCSUPLOADDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_CCSUPLOADDETAIL" EntitySet="TBL_CCSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_DISTRICTMASTER_FK1" Association="Self.TBL_DISTRICTMASTER_FK1">
+      <End Role="TBL_CHANNEL" EntitySet="TBL_CHANNEL" />
+      <End Role="TBL_DISTRICTMASTER" EntitySet="TBL_DISTRICTMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_DISTRICTMASTER_FK2" Association="Self.TBL_DISTRICTMASTER_FK2">
+      <End Role="TBL_AREAMASTER" EntitySet="TBL_AREAMASTER" />
+      <End Role="TBL_DISTRICTMASTER" EntitySet="TBL_DISTRICTMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_HPBAL_FK1" Association="Self.TBL_HPBAL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_HPBAL" EntitySet="TBL_HPBAL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_HPBAL_FK2" Association="Self.TBL_HPBAL_FK2">
+      <End Role="TBL_TRANSACTIONBOOKING" EntitySet="TBL_TRANSACTIONBOOKING" />
+      <End Role="TBL_HPBAL" EntitySet="TBL_HPBAL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_HPBOOKING_FK1" Association="Self.TBL_HPBOOKING_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_HPBOOKING" EntitySet="TBL_HPBOOKING" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MERCHANTCCSTATEMENT_FK1" Association="Self.TBL_MERCHANTCCSTATEMENT_FK1">
+      <End Role="TBL_CCSUPLOADDETAIL" EntitySet="TBL_CCSUPLOADDETAIL" />
+      <End Role="TBL_MERCHANTCCSTATEMENT" EntitySet="TBL_MERCHANTCCSTATEMENT" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MERCHANTCCSTATEMENT_FK2" Association="Self.TBL_MERCHANTCCSTATEMENT_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_MERCHANTCCSTATEMENT" EntitySet="TBL_MERCHANTCCSTATEMENT" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MERCHANTIDMASTER_FK1" Association="Self.TBL_MERCHANTIDMASTER_FK1">
+      <End Role="TBL_MERCHANTMACHINETYPE" EntitySet="TBL_MERCHANTMACHINETYPE" />
+      <End Role="TBL_MERCHANTIDMASTER" EntitySet="TBL_MERCHANTIDMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MERCHANTIDMASTER_FK2" Association="Self.TBL_MERCHANTIDMASTER_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_MERCHANTIDMASTER" EntitySet="TBL_MERCHANTIDMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MERCHANTIDMASTER_FK3" Association="Self.TBL_MERCHANTIDMASTER_FK3">
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+      <End Role="TBL_MERCHANTIDMASTER" EntitySet="TBL_MERCHANTIDMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MODULEACCESS_FK1" Association="Self.TBL_MODULEACCESS_FK1">
+      <End Role="TBL_USERROLE" EntitySet="TBL_USERROLE" />
+      <End Role="TBL_MODULEACCESS" EntitySet="TBL_MODULEACCESS" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MODULEACCESS_FK2" Association="Self.TBL_MODULEACCESS_FK2">
+      <End Role="TBL_SYSTEMMODULE" EntitySet="TBL_SYSTEMMODULE" />
+      <End Role="TBL_MODULEACCESS" EntitySet="TBL_MODULEACCESS" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MSUPLOAD_SUMMERY_FK1" Association="Self.TBL_MSUPLOAD_SUMMERY_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_MSUPLOAD_SUMMERY" EntitySet="TBL_MSUPLOAD_SUMMERY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MSUPLOADDETAIL_FK1" Association="Self.TBL_MSUPLOADDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_MSUPLOADDETAIL" EntitySet="TBL_MSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLBANKCHANGE_FK1" Association="Self.TBL_RECONCILEGLBANKCHANGE_FK1">
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+      <End Role="TBL_RECONCILEGLBANKCHANGE" EntitySet="TBL_RECONCILEGLBANKCHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLBANKCHANGE_FK2" Association="Self.TBL_RECONCILEGLBANKCHANGE_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLBANKCHANGE" EntitySet="TBL_RECONCILEGLBANKCHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLBANKCHANGE_FK3" Association="Self.TBL_RECONCILEGLBANKCHANGE_FK3">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLBANKCHANGE" EntitySet="TBL_RECONCILEGLBANKCHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLDETAIL_FK1" Association="Self.TBL_RECONCILEGLDETAIL_FK1">
+      <End Role="TBL_RECONCILEGLSUMMARY" EntitySet="TBL_RECONCILEGLSUMMARY" />
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLDETAIL_FK2" Association="Self.TBL_RECONCILEGLDETAIL_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLDETAIL_FK3" Association="Self.TBL_RECONCILEGLDETAIL_FK3">
+      <End Role="TBL_CASHBOOK_DETAILS" EntitySet="TBL_CASHBOOK_DETAILS" />
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLDETAIL_FK4" Association="Self.TBL_RECONCILEGLDETAIL_FK4">
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLHISTORY_FK1" Association="Self.TBL_RECONCILEGLHISTORY_FK1">
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+      <End Role="TBL_RECONCILEGLHISTORY" EntitySet="TBL_RECONCILEGLHISTORY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLHISTORY_FK2" Association="Self.TBL_RECONCILEGLHISTORY_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLHISTORY" EntitySet="TBL_RECONCILEGLHISTORY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLSUMMARY_FK2" Association="Self.TBL_RECONCILEGLSUMMARY_FK2">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_RECONCILEGLSUMMARY" EntitySet="TBL_RECONCILEGLSUMMARY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLVALUECHANG_FK1" Association="Self.TBL_RECONCILEGLVALUECHANG_FK1">
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+      <End Role="TBL_RECONCILEGLVALUECHANGE" EntitySet="TBL_RECONCILEGLVALUECHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RSLPERIODMASTER_FK1" Association="Self.TBL_RSLPERIODMASTER_FK1">
+      <End Role="TBL_PHYSICALYEARMASTER" EntitySet="TBL_PHYSICALYEARMASTER" />
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SITEMASTER_FK1" Association="Self.TBL_SITEMASTER_FK1">
+      <End Role="TBL_AREAMASTER" EntitySet="TBL_AREAMASTER" />
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SITEMASTER_FK2" Association="Self.TBL_SITEMASTER_FK2">
+      <End Role="TBL_DISTRICTMASTER" EntitySet="TBL_DISTRICTMASTER" />
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SITEMASTER_FK3" Association="Self.TBL_SITEMASTER_FK3">
+      <End Role="TBL_COMPANYMASTER" EntitySet="TBL_COMPANYMASTER" />
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SITEMASTER_FK4" Association="Self.TBL_SITEMASTER_FK4">
+      <End Role="TBL_CHANNEL" EntitySet="TBL_CHANNEL" />
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_TRANSACTIONBOOKING_FK1" Association="Self.TBL_TRANSACTIONBOOKING_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_TRANSACTIONBOOKING" EntitySet="TBL_TRANSACTIONBOOKING" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_USERBANKACCESS_FK1" Association="Self.TBL_USERBANKACCESS_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_USERBANKACCESS" EntitySet="TBL_USERBANKACCESS" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_USERROLE_FK1" Association="Self.TBL_USERROLE_FK1">
+      <End Role="TBL_BRSYSTEMS" EntitySet="TBL_BRSYSTEMS" />
+      <End Role="TBL_USERROLE" EntitySet="TBL_USERROLE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_USERROLEACCESS_FK1" Association="Self.TBL_USERROLEACCESS_FK1">
+      <End Role="TBL_BRUSERS" EntitySet="TBL_BRUSERS" />
+      <End Role="TBL_USERROLEACCESS" EntitySet="TBL_USERROLEACCESS" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_USERROLEACCESS_FK2" Association="Self.TBL_USERROLEACCESS_FK2">
+      <End Role="TBL_USERROLE" EntitySet="TBL_USERROLE" />
+      <End Role="TBL_USERROLEACCESS" EntitySet="TBL_USERROLEACCESS" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

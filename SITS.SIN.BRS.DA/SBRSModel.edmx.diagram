@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a283cb84b29c4f3791d32b44defa75ee" Name="Diagram1" ZoomLevel="85">
+        <EntityTypeShape EntityType="Model.TBL_AREAMASTER" Width="1.5" PointX="1.5" PointY="60.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_BANKCONTACTPERSON" Width="2.125" PointX="3" PointY="26.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_BANKMASTER" Width="2.125" PointX="0.5" PointY="36.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_BANKSLIPMASTER" Width="1.5" PointX="3.375" PointY="37" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_COMPANYMASTER" Width="1.75" PointX="0.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_DISTRICTMASTER" Width="1.5" PointX="1.625" PointY="65.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_HOLIDAYMASTER" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_MERCHANTMACHINETYPE" Width="2.25" PointX="0.5" PointY="31.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_PAYMENTMODE" Width="1.5" PointX="3.75" PointY="21.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_PHYSICALYEARMASTER" Width="1.5" PointX="1.5" PointY="16.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_RECONCILEGLHISTORY" Width="2.5" PointX="11.25" PointY="33.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_RECONCILEGLSUMMARY" Width="2" PointX="6" PointY="30.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_RSLPERIODMASTER" Width="2.625" PointX="3.75" PointY="16" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_SITEMASTER" Width="1.5" PointX="0.75" PointY="44.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_UNDERREMITANCEREASON" Width="1.5" PointX="4.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.TBL_USERBANKACCESS" Width="1.5" PointX="2.625" PointY="68.375" IsExpanded="true" />
+        <AssociationConnector Association="Model.TBL_SITEMASTER_FK1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_BANKCONTACTPERSON_FK1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_BANKSLIPMASTER_FK1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLHISTORY_FK2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLSUMMARY_FK1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_USERBANKACCESS_FK1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_BANKSLIPMASTER_FK2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_SITEMASTER_FK2" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLSUMMARY_FK3" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_RSLPERIODMASTER_FK1" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLSUMMARY_FK2" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="Model.TBL_MODULEACCESS" Width="1.5" PointX="3" PointY="6" />
+        <EntityTypeShape EntityType="Model.TBL_SYSTEMMODULE" Width="2.375" PointX="0.75" PointY="10.125" />
+        <EntityTypeShape EntityType="Model.TBL_USERROLE" Width="1.5" PointX="0.75" PointY="6.125" />
+        <AssociationConnector Association="Model.TBL_MODULEACCESS_FK1" />
+        <AssociationConnector Association="Model.TBL_MODULEACCESS_FK2" />
+        <EntityTypeShape EntityType="Model.TBL_APPEVENTLOG" Width="1.5" PointX="5.375" PointY="5.75" />
+        <EntityTypeShape EntityType="Model.TBL_SERIALSEQUENCE" Width="1.5" PointX="7.375" PointY="0.75" />
+        <EntityTypeShape EntityType="Model.TBL_STATUSMASTER" Width="1.5" PointX="7.375" PointY="3.75" />
+        <EntityTypeShape EntityType="Model.TBL_CCSUPLOADDETAIL" Width="1.5" PointX="3.625" PointY="41.75" />
+        <AssociationConnector Association="Model.TBL_CCSUPLOADDETAIL_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_MSUPLOADDETAIL" Width="1.5" PointX="3.375" PointY="48.75" />
+        <AssociationConnector Association="Model.TBL_MSUPLOADDETAIL_FK1" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLHISTORY_FK3" ManuallyRouted="true" >
+          <ConnectorPoint PointX="6.25" PointY="2.4285918572885805" />
+          <ConnectorPoint PointX="7.125" PointY="2.787985026041667" />
+          <ConnectorPoint PointX="7.229166666666667" PointY="2.7879850260416665" />
+          <ConnectorPoint PointX="7.395833333333333" PointY="2.787985026041667" />
+          <ConnectorPoint PointX="9.25" PointY="2.787985026041667" />
+          <ConnectorPoint PointX="9.679694375" PointY="6.3408608742862551" />
+          <ConnectorPoint PointX="10.104166666666666" PointY="6.3408608742862542" />
+          <ConnectorPoint PointX="10.270833333333334" PointY="6.3408608742862551" />
+          <ConnectorPoint PointX="12.179688624999999" PointY="6.3408608742862551" />
+          <ConnectorPoint PointX="12.179688624999999" PointY="33.25" />
+        </AssociationConnector>
+        <EntityTypeShape EntityType="Model.TBL_RECONCILEGLDETAIL" Width="2.75" PointX="12" PointY="41.25" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLDETAIL_FK2" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLDETAIL_FK1" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLDETAIL_FK4" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLHISTORY_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_TRANSACTIONBOOKING" Width="2.875" PointX="6.75" PointY="11.5" />
+        <AssociationConnector Association="Model.TBL_TRANSACTIONBOOKING_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_SYSTEMFREEZINGDETAIL" Width="2.5" PointX="7.5" PointY="7.75" />
+        <EntityTypeShape EntityType="Model.TBL_CASHBOOK_DETAILS" Width="1.5" PointX="12.75" PointY="24.625" />
+        <EntityTypeShape EntityType="Model.TBL_CASHBOOK_SUMMERY" Width="1.5" PointX="9.125" PointY="26" />
+        <AssociationConnector Association="Model.TBL_CASHBOOK_SUMMERY_FK1" />
+        <AssociationConnector Association="Model.FK_CASHBOOK_DTL" />
+        <AssociationConnector Association="Model.TBL_CASHBOOK_SUMMERY_FK2" />
+        <EntityTypeShape EntityType="Model.TBL_BSUPLOAD_SUMMERY" Width="1.5" PointX="3.5" PointY="56.625" />
+        <AssociationConnector Association="Model.FK_BS_SUMMERY_BANK_SUMMERY" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLDETAIL_FK3" />
+        <EntityTypeShape EntityType="Model.TBL_CCUPLOAD_SUMMERY" Width="2.125" PointX="3.375" PointY="76.375" />
+        <EntityTypeShape EntityType="Model.TBL_MSUPLOAD_SUMMERY" Width="1.5" PointX="3.375" PointY="72.625" />
+        <AssociationConnector Association="Model.TBL_CCUPLOAD_SUMMERY_FK1" />
+        <AssociationConnector Association="Model.TBL_MSUPLOAD_SUMMERY_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_RECONCILEGLVALUECHANGE" Width="2.875" PointX="15.5" PointY="44" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLVALUECHANG_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_BANKMERCHANTSTATEMENT" Width="1.5" PointX="8.375" PointY="19.5" />
+        <EntityTypeShape EntityType="Model.TBL_BANKMERCHANTSTMT_HISTORY" Width="3.5" PointX="9.625" PointY="0.75" />
+        <AssociationConnector Association="Model.TBL_BANKMERCHANTSTMT_HIST_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_MERCHANTCCSTATEMENT" Width="3.25" PointX="5.875" PointY="48.25" />
+        <AssociationConnector Association="Model.TBL_MERCHANTCCSTATEMENT_FK2" />
+        <AssociationConnector Association="Model.TBL_MERCHANTCCSTATEMENT_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_ENFORCEMATCHDETAIL" Width="1.5" PointX="11.375" PointY="6.75" />
+        <EntityTypeShape EntityType="Model.TBL_CASHBOOK_BALANCE" Width="3.375" PointX="3.625" PointY="80.875" />
+        <AssociationConnector Association="Model.TBL_CASHBOOK_BALANCE_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_BS_OPENNINGBALANCE" Width="1.5" PointX="3.375" PointY="86.25" />
+        <AssociationConnector Association="Model.TBL_BS_OPENNINGBALANCE_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_BSUPLOADDETAIL" Width="1.5" PointX="11.375" PointY="16.75" />
+        <AssociationConnector Association="Model.TBL_BSUPLOADDETAIL_FK1" />
+        <AssociationConnector Association="Model.TBL_BSUPLOADDETAIL_FK2" />
+        <EntityTypeShape EntityType="Model.VIEW_MATCH_BS_EF" Width="1.5" PointX="10.375" PointY="11.75" />
+        <EntityTypeShape EntityType="Model.VIEW_MATCH_MS_EF" Width="1.5" PointX="12.375" PointY="11.75" />
+        <EntityTypeShape EntityType="Model.VIEW_MATCH_REC_EF" Width="1.5" PointX="13.375" PointY="6.75" />
+        <EntityTypeShape EntityType="Model.VIEW_EF_MM" Width="1.5" PointX="14.375" PointY="0.75" />
+        <EntityTypeShape EntityType="Model.VIEW_EFMMDIST" Width="1.5" PointX="14.375" PointY="3.75" />
+        <EntityTypeShape EntityType="Model.TBL_BATCHENTRYDETAIL" Width="1.5" PointX="16.625" PointY="11.25" />
+        <EntityTypeShape EntityType="Model.TBL_BATCHENTRYMASTER" Width="1.5" PointX="14.375" PointY="11" />
+        <AssociationConnector Association="Model.TBL_BATCHENTRYDETAIL_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_BALANCETALLY" Width="1.5" PointX="3.375" PointY="90.625" />
+        <AssociationConnector Association="Model.TBL_BALANCETALLY_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_BANKBINMASTER" Width="1.5" PointX="3.625" PointY="96" />
+        <AssociationConnector Association="Model.TBL_BANKBINMASTER_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_INTERESTMONTHS" Width="1.5" PointX="15.625" PointY="6.75" />
+        <EntityTypeShape EntityType="Model.TBL_BANKINFREEMONDET" Width="1.5" PointX="16.375" PointY="0.75" />
+        <AssociationConnector Association="Model.TBL_BANKINFREEMONDET_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_RECONCILEGLBANKCHANGE" Width="2.625" PointX="16.25" PointY="37.875" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLBANKCHANGE_FK2" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLBANKCHANGE_FK3" />
+        <AssociationConnector Association="Model.TBL_RECONCILEGLBANKCHANGE_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_MERCHANTIDMASTER" Width="1.5" PointX="6.5" PointY="37.875" />
+        <AssociationConnector Association="Model.TBL_MERCHANTIDMASTER_FK2" />
+        <AssociationConnector Association="Model.TBL_MERCHANTIDMASTER_FK1" />
+        <AssociationConnector Association="Model.TBL_MERCHANTIDMASTER_FK3" />
+        <EntityTypeShape EntityType="Model.TBL_BMS_AREA" Width="1.5" PointX="17.75" PointY="20.75" />
+        <EntityTypeShape EntityType="Model.TBL_BMS_BRANCH" Width="1.5" PointX="20" PointY="19.625" />
+        <EntityTypeShape EntityType="Model.TBL_BMS_CHANNEL" Width="1.5" PointX="15.5" PointY="20.875" />
+        <EntityTypeShape EntityType="Model.TBL_BMS_COMPANY" Width="1.5" PointX="17.75" PointY="26" />
+        <EntityTypeShape EntityType="Model.TBL_BMS_DISTRICT" Width="1.5" PointX="23" PointY="20.625" />
+        <AssociationConnector Association="Model.TBL_BMS_AREA_FK1" />
+        <AssociationConnector Association="Model.TBL_BMS_BRANCH_FK2" />
+        <AssociationConnector Association="Model.TBL_BMS_DISTRICT_FK2" />
+        <AssociationConnector Association="Model.TBL_BMS_BRANCH_FK1" />
+        <AssociationConnector Association="Model.TBL_BMS_BRANCH_FK3" />
+        <AssociationConnector Association="Model.TBL_BMS_BRANCH_FK4" />
+        <AssociationConnector Association="Model.TBL_BMS_DISTRICT_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_TRANSREMAPPROVAL" Width="1.5" PointX="18.375" PointY="0.75" />
+        <EntityTypeShape EntityType="Model.TBL_APPROVER" Width="1.5" PointX="18.375" PointY="6.75" />
+        <EntityTypeShape EntityType="Model.TBL_CHANNEL" Width="1.5" PointX="0.75" PointY="54.5" />
+        <AssociationConnector Association="Model.TBL_AREAMASTER_FK1" />
+        <AssociationConnector Association="Model.TBL_DISTRICTMASTER_FK1" />
+        <AssociationConnector Association="Model.TBL_SITEMASTER_FK4" />
+        <AssociationConnector Association="Model.TBL_SITEMASTER_FK3" />
+        <AssociationConnector Association="Model.TBL_DISTRICTMASTER_FK2" />
+        <EntityTypeShape EntityType="Model.TBL_HPBAL" Width="1.5" PointX="15.5" PointY="25.125" />
+        <AssociationConnector Association="Model.TBL_HPBAL_FK1" />
+        <AssociationConnector Association="Model.TBL_HPBAL_FK2" />
+        <EntityTypeShape EntityType="Model.TBL_HPBOOKING" Width="1.5" PointX="3.5" PointY="100.75" />
+        <AssociationConnector Association="Model.TBL_HPBOOKING_FK1" />
+        <EntityTypeShape EntityType="Model.TBL_RECSUMMERYDATA" Width="1.5" PointX="19.375" PointY="11.75" />
+        <EntityTypeShape EntityType="Model.TBL_DNRCCDETAIL" Width="1.5" PointX="20.75" PointY="0.75" />
+        <EntityTypeShape EntityType="Model.TBL_DNRDETAIL" Width="1.5" PointX="0.75" PointY="20.75" />
+        <EntityTypeShape EntityType="Model.TBL_URCCDETAIL" Width="1.5" PointX="21.75" PointY="6.75" />
+        <EntityTypeShape EntityType="Model.TBL_AUTOPROCESSDETAIL" Width="1.5" PointX="13.375" PointY="16.75" />
+        <EntityTypeShape EntityType="Model.TBL_RETURNCHEQUEDETAIL" Width="1.5" PointX="22.375" PointY="12.75" />
+        <EntityTypeShape EntityType="Model.TBL_RETURNCHEQUESUMMERY" Width="1.5" PointX="15.375" PointY="16.75" />
+        <EntityTypeShape EntityType="Model.TBL_BRANCHUSERALLOCATION" Width="1.75" PointX="23.375" PointY="0.75" />
+        <EntityTypeShape EntityType="Model.TBL_BRSYSTEMS" Width="1.5" PointX="0.75" PointY="26.375" />
+        <EntityTypeShape EntityType="Model.TBL_BRUSERS" Width="1.5" PointX="1.75" PointY="105.625" />
+        <EntityTypeShape EntityType="Model.TBL_USERROLEACCESS" Width="1.875" PointX="4" PointY="11.25" />
+        <AssociationConnector Association="Model.TBL_USERROLE_FK1" />
+        <AssociationConnector Association="Model.TBL_USERROLEACCESS_FK1" />
+        <AssociationConnector Association="Model.TBL_USERROLEACCESS_FK2" />
+        <EntityTypeShape EntityType="Model.TBL_FINANCESITE" Width="1.5" PointX="24.625" PointY="6.75" />
+        <EntityTypeShape EntityType="Model.TBL_BOOKINGREF" Width="1.5" PointX="24.375" PointY="10.75" />
+        <EntityTypeShape EntityType="Model.TBL_DEPOSIT_CONFIRM" Width="2.25" PointX="25.375" PointY="0.75" />
+        <EntityTypeShape EntityType="Model.TBL_PASSWORD_CONFIG" Width="1.5" PointX="24.375" PointY="16.75" />
+        <EntityTypeShape EntityType="Model.TBL_APIREQUESTRECORDS" Width="1.5" PointX="6.5" PointY="25.75" />
+        <EntityTypeShape EntityType="Model.TBL_PASSWORDHISTORY" Width="1.5" PointX="25.5" PointY="20.75" />
+        <EntityTypeShape EntityType="Model.TBL_BOOKINGBALLANCE" Width="1.5" PointX="25.375" PointY="23.75" />
+        <EntityTypeShape EntityType="Model.TBL_CBSYNCALL" Width="1.5" PointX="26.375" PointY="10.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

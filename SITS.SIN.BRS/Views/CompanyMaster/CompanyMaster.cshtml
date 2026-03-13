@@ -1,0 +1,72 @@
+﻿
+@{
+    ViewBag.Title = "CompanyMaster";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Company Master </strong> </h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" ng-controller="CompanyMasterCtrl" name="CompanyMasterForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Company Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="CompanyNameTextBox" ng-model="CompanyName" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">BR Number :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="BRNumberTextBox" ng-model="BRNumber" class="form-control" id="input-text">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Telephone No :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="TelephoneNoTextBox" ng-model="TelephoneNo" class="form-control" ng-pattern="/^[\s()+-]*([0-9][\s()+-]*){6,20}$/" id="input-text" >
+                    <span class="error" ng-show="CompanyMasterForm.TelephoneNoTextBox.$error.pattern">* Please enter valid contact no</span>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Email :</label>
+                <div class="col-sm-4">
+                    <input type="email" name="EmailTextBox" ng-model="Email" class="form-control" id="input-text" >
+                    <span class="error" ng-show="!CompanyMasterForm.EmailTextBox.$valid">* Please enter valid Email address</span>
+                </div>
+            </div>
+            <div class="row form-group">
+                <label for="input-text" class="col-sm-2 control-label">Address :</label>
+                <div class="col-sm-10"><textarea name="AddressTextBox" ng-model="Address" maxlength="450" cols="40" rows="5" class="form-control"></textarea></div>
+
+            </div>
+            @*<div class="row form-group">
+                <label for="input-text" class="col-sm-2 control-label">Active :</label>
+                <div class="col-sm-4">
+                    <input type="checkbox" ng-model="ISACTIVE" name="IsActiveCheckBox">
+                </div>
+
+            </div>*@
+
+
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidatAndSaveCompany()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+
+
+            </div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/CompanyMaster/CompanyMasterCtrl.js"></script>
+

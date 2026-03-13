@@ -1,0 +1,86 @@
+﻿
+@{
+    ViewBag.Title = "InquiryPage";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Balance Tally Page</strong> </h2>
+    </div>
+    <form class="form-horizontal" ng-controller="BalanceTallyCtrl" name="BalanceTallyForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Source :<label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <select name="selectSource" ng-model="SelectedSource" ng-options="x.type for x in SourceList" class="form-control" ng-change="SourceChange()" required>
+                        <option value="">-- Select --</option>
+                    </select>
+                </div>
+
+                <label for="input-text" class="col-sm-2 control-label">Bank : <label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <select name="selectbank" ng-model="SelectedAccount" ng-options="(x.NAME+' - '+x.GLCODE) for x in ActiveBankList track by x.ID" class="form-control" ng-change="BankChange()" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Year :<label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <select name="selectSource" ng-model="SelectedYear" ng-options="x.year for x in YearList" class="form-control">
+                        <option value="">Select</option>
+                    </select>
+                </div>
+
+                <label for="input-text" class="col-sm-2 control-label">Month : <label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <select name="selectbank" ng-model="SelectedMonth" ng-options="x.month for x in MonthList" class="form-control" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+            </div>
+
+
+            <div class="form-group">
+               
+                <label class="col-sm-2 control-label">Amount : <label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="RunningBalance" ng-model="Amount" class="form-control" id="RunningBalance" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BalanceTallyForm.RunningBalance.$valid">Please enter valid amount</span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="col-sm-2 control-label">Last Tallied Year : <label style="color:red"></label></label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="RunningBalance" ng-model="Lyear" class="form-control" ng-readonly="true" id="RunningBalance" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    
+                </div>
+                <label class="col-sm-2 control-label">Last Tallied Month  : <label style="color:red"></label></label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="RunningBalance" ng-model="Lmonth" ng-readonly="true" class="form-control" id="RunningBalance" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                   
+                </div>
+
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label"></label>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="Submitted">Data processing. Please Wait....</span>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-2 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-1" href="#" ng-click="ValidateAndProcess()" ng-disabled="Submitted">process</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearButtonClicked()" ng-disabled="Submitted">Clear</a>
+                </div>
+            </div>
+
+
+        </div>
+       
+    </form>
+</div>
+<script src="~/Scripts/Component/BalanceTally/BalanceTallyCtrl.js"></script>

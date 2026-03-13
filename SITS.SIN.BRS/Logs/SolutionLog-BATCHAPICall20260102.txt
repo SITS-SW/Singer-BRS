@@ -1,0 +1,295 @@
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateBatchIfs
+Message :JWTOK
+DateTime: 02/01/2026 9:47:53 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BATCHAPIRequest
+Method:UpdateBatchIfs
+Message :{
+  "transactionsId": 2260,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2025-12-16T14:39:59",
+  "brsReferenceNo": "BC202512192",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": null,
+  "voucherType": "",
+  "voucherNo": "0",
+  "amountInTransCurr": 0.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 0.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": null,
+  "cashAccount": "HAA01RDB01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": "1002001",
+  "codeB": "HAA01",
+  "codeC": "",
+  "text": "BC202512192",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": null,
+  "ErrorMessage": ""
+}
+DateTime: 02/01/2026 9:47:53 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BatchAPIResponseFail
+Method:UpdateBatchIfs
+Message :StatusCode: 200, ReasonPhrase: 'OK', Version: 1.1, Content: System.Net.Http.StreamContent, Headers:
+{
+  Transfer-Encoding: chunked
+  Date: Fri, 02 Jan 2026 04:18:10 GMT
+  Server: 
+  X-Powered-By: ASP.NET
+  Content-Type: application/json; charset=utf-8
+}
+DateTime: 02/01/2026 9:48:10 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateBatchIfs
+Message :JWTOK
+DateTime: 02/01/2026 9:50:29 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BATCHAPIRequest
+Method:UpdateBatchIfs
+Message :{
+  "transactionsId": 2261,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2025-12-31T13:21:16",
+  "brsReferenceNo": "BC202512202",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": null,
+  "voucherType": "",
+  "voucherNo": "0",
+  "amountInTransCurr": 997123.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 997123.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": null,
+  "cashAccount": "HAA01AMN01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": "1002001",
+  "codeB": "HAA01",
+  "codeC": "",
+  "text": "BC202512202",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": null,
+  "ErrorMessage": ""
+}
+DateTime: 02/01/2026 9:50:29 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BatchAPIResponseFail
+Method:UpdateBatchIfs
+Message :StatusCode: 200, ReasonPhrase: 'OK', Version: 1.1, Content: System.Net.Http.StreamContent, Headers:
+{
+  Transfer-Encoding: chunked
+  Date: Fri, 02 Jan 2026 04:20:43 GMT
+  Server: 
+  X-Powered-By: ASP.NET
+  Content-Type: application/json; charset=utf-8
+}
+DateTime: 02/01/2026 9:50:44 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateBatchIfs
+Message :JWTOK
+DateTime: 02/01/2026 9:56:27 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BATCHAPIRequest
+Method:UpdateBatchIfs
+Message :{
+  "transactionsId": 2262,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2025-12-31T13:21:16",
+  "brsReferenceNo": "BC202512202",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": null,
+  "voucherType": "",
+  "voucherNo": "0",
+  "amountInTransCurr": 997123.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 997123.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": null,
+  "cashAccount": "HAA01AMN01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": "1002001",
+  "codeB": "HAA01",
+  "codeC": "",
+  "text": "BC202512202",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": null,
+  "ErrorMessage": ""
+}
+DateTime: 02/01/2026 9:56:57 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BatchAPIResponseFail
+Method:UpdateBatchIfs
+Message :StatusCode: 200, ReasonPhrase: 'OK', Version: 1.1, Content: System.Net.Http.StreamContent, Headers:
+{
+  Transfer-Encoding: chunked
+  Date: Fri, 02 Jan 2026 04:27:14 GMT
+  Server: 
+  X-Powered-By: ASP.NET
+  Content-Type: application/json; charset=utf-8
+}
+DateTime: 02/01/2026 9:58:23 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateBatchIfs
+Message :JWTOK
+DateTime: 02/01/2026 10:08:38 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BATCHAPIRequest
+Method:UpdateBatchIfs
+Message :{
+  "transactionsId": 2263,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2025-12-31T13:21:16",
+  "brsReferenceNo": "BC202512202",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": null,
+  "voucherType": "",
+  "voucherNo": "0",
+  "amountInTransCurr": 997123.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 997123.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": null,
+  "cashAccount": "HAA01AMN01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": "1002001",
+  "codeB": "HAA01",
+  "codeC": "",
+  "text": "BC202512202",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": null,
+  "ErrorMessage": ""
+}
+DateTime: 02/01/2026 10:09:01 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BatchAPIResponseFail
+Method:UpdateBatchIfs
+Message :StatusCode: 200, ReasonPhrase: 'OK', Version: 1.1, Content: System.Net.Http.StreamContent, Headers:
+{
+  Transfer-Encoding: chunked
+  Date: Fri, 02 Jan 2026 04:39:17 GMT
+  Server: 
+  X-Powered-By: ASP.NET
+  Content-Type: application/json; charset=utf-8
+}
+DateTime: 02/01/2026 10:10:14 AM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateBatchIfs
+Message :JWTOK
+DateTime: 02/01/2026 12:48:01 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BATCHAPIRequest
+Method:UpdateBatchIfs
+Message :{
+  "transactionsId": 2265,
+  "company": "SSL",
+  "transType": "DC",
+  "transactionDate": "2025-12-31T13:21:16",
+  "brsReferenceNo": "BC202512202",
+  "identity": "",
+  "documentType": "CHECK",
+  "checkNo": null,
+  "voucherType": "",
+  "voucherNo": "0",
+  "amountInTransCurr": 997123.0,
+  "currencyRate": 1,
+  "currencyCode": "LKR",
+  "amountInAccCurr": 997123.0,
+  "bcdSequenceNo": "",
+  "bankId": null,
+  "bankSlipNo": null,
+  "urReason": null,
+  "cashAccount": "HAA01AMN01",
+  "invoiceSeries": "",
+  "invoiceNo": "",
+  "installmentId": null,
+  "newItem": "",
+  "payTerm": "",
+  "codeA": "1002001",
+  "codeB": "HAA01",
+  "codeC": "",
+  "text": "BC202512202",
+  "userId": "admin",
+  "status": "Planned",
+  "ifsPostedVouType": "0",
+  "ifsPostedVouNo": null,
+  "ErrorMessage": ""
+}
+DateTime: 02/01/2026 12:48:42 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:BatchAPIResponseFail
+Method:UpdateBatchIfs
+Message :StatusCode: 200, ReasonPhrase: 'OK', Version: 1.1, Content: System.Net.Http.StreamContent, Headers:
+{
+  Transfer-Encoding: chunked
+  Date: Fri, 02 Jan 2026 07:18:45 GMT
+  Server: 
+  X-Powered-By: ASP.NET
+  Content-Type: application/json; charset=utf-8
+}
+DateTime: 02/01/2026 12:49:00 PM
+-------------------------------------------------------------------------------------

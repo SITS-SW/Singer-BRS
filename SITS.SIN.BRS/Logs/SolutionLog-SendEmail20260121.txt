@@ -1,0 +1,36 @@
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 21/01/2026 2:52:32 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 21/01/2026 2:58:01 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 21/01/2026 3:16:52 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 21/01/2026 3:22:49 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 21/01/2026 3:50:31 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:SendEmail
+Method:SendEmailStart
+Message :Tets
+DateTime: 21/01/2026 4:02:09 PM
+-------------------------------------------------------------------------------------

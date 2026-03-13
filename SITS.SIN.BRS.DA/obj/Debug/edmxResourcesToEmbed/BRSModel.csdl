@@ -1,0 +1,997 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="TBL_AREAMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="AREACODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <NavigationProperty Name="TBL_SITEMASTER" Relationship="Self.TBL_SITEMASTER_FK1" FromRole="TBL_AREAMASTER" ToRole="TBL_SITEMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_BANKCONTACTPERSON">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="EMAIL" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="TELEPHONENO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="TBL_BANKMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKCODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="GLCODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="SHORTNAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="ACCOUNTNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BRANCH" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="ADDRESS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKSLIPMASTER" Relationship="Self.TBL_BANKSLIPMASTER_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_BANKSLIPMASTER" />
+    <NavigationProperty Name="TBL_BSUPLOADDETAIL" Relationship="Self.TBL_BSUPLOADDETAIL_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_BSUPLOADDETAIL" />
+    <NavigationProperty Name="TBL_CCSUPLOADDETAIL" Relationship="Self.TBL_CCSUPLOADDETAIL_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_CCSUPLOADDETAIL" />
+    <NavigationProperty Name="TBL_MSUPLOADDETAIL" Relationship="Self.TBL_MSUPLOADDETAIL_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_MSUPLOADDETAIL" />
+    <NavigationProperty Name="TBL_RECONCILEGLBANKCHANGE" Relationship="Self.TBL_RECONCILEGLBANKCHANGE_FK2" FromRole="TBL_BANKMASTER" ToRole="TBL_RECONCILEGLBANKCHANGE" />
+    <NavigationProperty Name="TBL_RECONCILEGLBANKCHANGE1" Relationship="Self.TBL_RECONCILEGLBANKCHANGE_FK3" FromRole="TBL_BANKMASTER" ToRole="TBL_RECONCILEGLBANKCHANGE" />
+    <NavigationProperty Name="TBL_RECONCILEGLDETAIL" Relationship="Self.TBL_RECONCILEGLDETAIL_FK2" FromRole="TBL_BANKMASTER" ToRole="TBL_RECONCILEGLDETAIL" />
+    <NavigationProperty Name="TBL_RECONCILEGLHISTORY" Relationship="Self.TBL_RECONCILEGLHISTORY_FK2" FromRole="TBL_BANKMASTER" ToRole="TBL_RECONCILEGLHISTORY" />
+    <NavigationProperty Name="TBL_RECONCILEGLSUMMARY" Relationship="Self.TBL_RECONCILEGLSUMMARY_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_RECONCILEGLSUMMARY" />
+    <NavigationProperty Name="TBL_RECONSILATIONRESERVEDETAIL" Relationship="Self.TBL_RECONSILATIONRESERVED_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_RECONSILATIONRESERVEDETAIL" />
+    <NavigationProperty Name="TBL_SYSTEMFREEZINGDETAIL" Relationship="Self.TBL_SYSTEMFREEZINGDETAIL_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_SYSTEMFREEZINGDETAIL" />
+    <NavigationProperty Name="TBL_TRANSACTIONBOOKING" Relationship="Self.TBL_TRANSACTIONBOOKING_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_TRANSACTIONBOOKING" />
+    <NavigationProperty Name="TBL_USERBANKACCESS" Relationship="Self.TBL_USERBANKACCESS_FK1" FromRole="TBL_BANKMASTER" ToRole="TBL_USERBANKACCESS" />
+  </EntityType>
+  <EntityType Name="TBL_BANKSLIPMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="STARTNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ENDNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="SITEMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_BANKSLIPMASTER_FK1" FromRole="TBL_BANKSLIPMASTER" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_SITEMASTER" Relationship="Self.TBL_BANKSLIPMASTER_FK2" FromRole="TBL_BANKSLIPMASTER" ToRole="TBL_SITEMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_BSUPLOADDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="UPLOADDATE" Type="DateTime" />
+    <Property Name="TRANSACTIONDATE" Type="DateTime" />
+    <Property Name="DOCUMENTNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BRANCH" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="DESCRIPTION" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="DEBITAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREDITAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RUNNINGBALANCE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="REMARKS01" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="REMARKS02" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="REMARKS03" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="STATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="MERCHANTMATCHSTATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_BSUPLOADDETAIL_FK1" FromRole="TBL_BSUPLOADDETAIL" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_RSLPERIODMASTER" Relationship="Self.TBL_BSUPLOADDETAIL_FK2" FromRole="TBL_BSUPLOADDETAIL" ToRole="TBL_RSLPERIODMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_CCSUPLOADDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="FROMDATE" Type="DateTime" />
+    <Property Name="TODATE" Type="DateTime" />
+    <Property Name="POSTDATE" Type="DateTime" />
+    <Property Name="TRANSACTIONDATE" Type="DateTime" />
+    <Property Name="MERCHANTID" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MERCHANTNAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="CARDNUMBERSUFFIX" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CARDNUMBER" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="AUTHENTICATECODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="EXPIREDATE" Type="DateTime" />
+    <Property Name="GROSSAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="COMMISSIONAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NETAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_CCSUPLOADDETAIL_FK1" FromRole="TBL_CCSUPLOADDETAIL" ToRole="TBL_BANKMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_COMPANYMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BRN" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="ADDRESS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="EMAIL" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="TBL_DISTRICTMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="DISTRICTCODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <NavigationProperty Name="TBL_SITEMASTER" Relationship="Self.TBL_SITEMASTER_FK2" FromRole="TBL_DISTRICTMASTER" ToRole="TBL_SITEMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_HOLIDAYMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="DATE" Type="DateTime" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="TBL_MERCHANTIDMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="MERCHANTID" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="BANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="MACHINETYPEID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="COMMISSIONRATE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_MERCHANTMACHINETYPE" Relationship="Self.TBL_MERCHANTIDMASTER_FK1" FromRole="TBL_MERCHANTIDMASTER" ToRole="TBL_MERCHANTMACHINETYPE" />
+  </EntityType>
+  <EntityType Name="TBL_MERCHANTMACHINETYPE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="TYPENAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_MERCHANTIDMASTER" Relationship="Self.TBL_MERCHANTIDMASTER_FK1" FromRole="TBL_MERCHANTMACHINETYPE" ToRole="TBL_MERCHANTIDMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_MSUPLOADDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="FROMDATE" Type="DateTime" />
+    <Property Name="TODATE" Type="DateTime" />
+    <Property Name="POSTDATE" Type="DateTime" />
+    <Property Name="MERCHANTID" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BRANCH" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="DESCRIPTION" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="DEBITAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREDITAMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RUNNINGBALANCE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="REMARKS01" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="REMARKS02" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="STATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREDITCARDMATCHSTATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_MSUPLOADDETAIL_FK1" FromRole="TBL_MSUPLOADDETAIL" ToRole="TBL_BANKMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_PAYMENTMODE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="SHORTNAME" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+  </EntityType>
+  <EntityType Name="TBL_PHYSICALYEARMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="STARTDATE" Type="DateTime" />
+    <Property Name="ENDDATE" Type="DateTime" />
+    <Property Name="STATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_RSLPERIODMASTER" Relationship="Self.TBL_RSLPERIODMASTER_FK1" FromRole="TBL_PHYSICALYEARMASTER" ToRole="TBL_RSLPERIODMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLBANKCHANGE">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="RECONCILEGLDETAILID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="PREVBANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CURRENTBANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="AMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ACCOUNTTYPE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_RECONCILEGLBANKCHANGE_FK2" FromRole="TBL_RECONCILEGLBANKCHANGE" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_BANKMASTER1" Relationship="Self.TBL_RECONCILEGLBANKCHANGE_FK3" FromRole="TBL_RECONCILEGLBANKCHANGE" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_RECONCILEGLDETAIL" Relationship="Self.TBL_RECONCILEGLBANKCHANGE_FK1" FromRole="TBL_RECONCILEGLBANKCHANGE" ToRole="TBL_RECONCILEGLDETAIL" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="RECONCILEGLSUMMARYID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="AMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="MATCHEDSTATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="UNDERREMITANCESTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONBANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="REASONID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONPAYMENTMODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MNUALPUNCHSTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CCOFFLINESTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ACCOUNTTYPE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISSUEDCHEQUESTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="HEADOFFICEDEPOSITSTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="TRANSACTIONMATCHEDDATE" Type="DateTime" />
+    <Property Name="STATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_RECONCILEGLDETAIL_FK2" FromRole="TBL_RECONCILEGLDETAIL" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_RECONCILEGLBANKCHANGE" Relationship="Self.TBL_RECONCILEGLBANKCHANGE_FK1" FromRole="TBL_RECONCILEGLDETAIL" ToRole="TBL_RECONCILEGLBANKCHANGE" />
+    <NavigationProperty Name="TBL_RECONCILEGLSUMMARY" Relationship="Self.TBL_RECONCILEGLDETAIL_FK1" FromRole="TBL_RECONCILEGLDETAIL" ToRole="TBL_RECONCILEGLSUMMARY" />
+    <NavigationProperty Name="TBL_RECONCILEGLHISTORY" Relationship="Self.TBL_RECONCILEGLHISTORY_FK1" FromRole="TBL_RECONCILEGLDETAIL" ToRole="TBL_RECONCILEGLHISTORY" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLHISTORY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="RECONCILEGLDETAILID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="AMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="MATCHEDSTATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="UNDERREMITANCESTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONBANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="REASONID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="TRANSACTIONPAYMENTMODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MANUALPUNCHSTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CCOFFLINESTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ACCOUNTTYPE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISSUEDCHEQUESTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="HEADOFFICEDEPOSITSTATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="STATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_RECONCILEGLHISTORY_FK2" FromRole="TBL_RECONCILEGLHISTORY" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_RECONCILEGLDETAIL" Relationship="Self.TBL_RECONCILEGLHISTORY_FK1" FromRole="TBL_RECONCILEGLHISTORY" ToRole="TBL_RECONCILEGLDETAIL" />
+  </EntityType>
+  <EntityType Name="TBL_RECONCILEGLSUMMARY">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="PAYMENTMODEID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="BANKBALANCE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RECONCILATIONDATE" Type="DateTime" />
+    <Property Name="STATUS" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_RECONCILEGLSUMMARY_FK1" FromRole="TBL_RECONCILEGLSUMMARY" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_RECONCILEGLDETAIL" Relationship="Self.TBL_RECONCILEGLDETAIL_FK1" FromRole="TBL_RECONCILEGLSUMMARY" ToRole="TBL_RECONCILEGLDETAIL" />
+    <NavigationProperty Name="TBL_RSLPERIODMASTER" Relationship="Self.TBL_RECONCILEGLSUMMARY_FK2" FromRole="TBL_RECONCILEGLSUMMARY" ToRole="TBL_RSLPERIODMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_RECONSILATIONRESERVEDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="SITEID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="MODEID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="STATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_RECONSILATIONRESERVED_FK1" FromRole="TBL_RECONSILATIONRESERVEDETAIL" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_SITEMASTER" Relationship="Self.TBL_RECONSILATIONRESERVED_FK2" FromRole="TBL_RECONSILATIONRESERVEDETAIL" ToRole="TBL_SITEMASTER" />
+    <NavigationProperty Name="TBL_RSLPERIODMASTER" Relationship="Self.TBL_RECONSILATIONRESERVED_FK3" FromRole="TBL_RECONSILATIONRESERVEDETAIL" ToRole="TBL_RSLPERIODMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_RSLPERIODMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="PHYSICALYEARID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="STARTDATE" Type="DateTime" />
+    <Property Name="ENDDATE" Type="DateTime" />
+    <Property Name="STATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BSUPLOADDETAIL" Relationship="Self.TBL_BSUPLOADDETAIL_FK2" FromRole="TBL_RSLPERIODMASTER" ToRole="TBL_BSUPLOADDETAIL" />
+    <NavigationProperty Name="TBL_PHYSICALYEARMASTER" Relationship="Self.TBL_RSLPERIODMASTER_FK1" FromRole="TBL_RSLPERIODMASTER" ToRole="TBL_PHYSICALYEARMASTER" />
+    <NavigationProperty Name="TBL_RECONCILEGLSUMMARY" Relationship="Self.TBL_RECONCILEGLSUMMARY_FK2" FromRole="TBL_RSLPERIODMASTER" ToRole="TBL_RECONCILEGLSUMMARY" />
+    <NavigationProperty Name="TBL_RECONSILATIONRESERVEDETAIL" Relationship="Self.TBL_RECONSILATIONRESERVED_FK3" FromRole="TBL_RSLPERIODMASTER" ToRole="TBL_RECONSILATIONRESERVEDETAIL" />
+    <NavigationProperty Name="TBL_SYSTEMFREEZINGDETAIL" Relationship="Self.TBL_SYSTEMFREEZINGDETAIL_FK2" FromRole="TBL_RSLPERIODMASTER" ToRole="TBL_SYSTEMFREEZINGDETAIL" />
+  </EntityType>
+  <EntityType Name="TBL_SITEMASTER">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="SITECODE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="AREAID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="DISTRICTID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="BRANCHMEMAIL" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="DISTRICTMEMAIL" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="AREAMEMAIL" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <NavigationProperty Name="TBL_AREAMASTER" Relationship="Self.TBL_SITEMASTER_FK1" FromRole="TBL_SITEMASTER" ToRole="TBL_AREAMASTER" />
+    <NavigationProperty Name="TBL_BANKSLIPMASTER" Relationship="Self.TBL_BANKSLIPMASTER_FK2" FromRole="TBL_SITEMASTER" ToRole="TBL_BANKSLIPMASTER" />
+    <NavigationProperty Name="TBL_DISTRICTMASTER" Relationship="Self.TBL_SITEMASTER_FK2" FromRole="TBL_SITEMASTER" ToRole="TBL_DISTRICTMASTER" />
+    <NavigationProperty Name="TBL_RECONSILATIONRESERVEDETAIL" Relationship="Self.TBL_RECONSILATIONRESERVED_FK2" FromRole="TBL_SITEMASTER" ToRole="TBL_RECONSILATIONRESERVEDETAIL" />
+  </EntityType>
+  <EntityType Name="TBL_SYSTEMFREEZINGDETAIL">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="BANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="MODEID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="RSLPERIODID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="FREEZDATE" Type="DateTime" />
+    <Property Name="DEPARTMENT" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="POINO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="STATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_SYSTEMFREEZINGDETAIL_FK1" FromRole="TBL_SYSTEMFREEZINGDETAIL" ToRole="TBL_BANKMASTER" />
+    <NavigationProperty Name="TBL_RSLPERIODMASTER" Relationship="Self.TBL_SYSTEMFREEZINGDETAIL_FK2" FromRole="TBL_SYSTEMFREEZINGDETAIL" ToRole="TBL_RSLPERIODMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_TRANSACTIONBOOKING">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="TRANSACTIONDATE" Type="DateTime" />
+    <Property Name="BANKID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="DOCUMENTNO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="REMARK" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="AMOUNT" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="POINO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="STATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_TRANSACTIONBOOKING_FK1" FromRole="TBL_TRANSACTIONBOOKING" ToRole="TBL_BANKMASTER" />
+  </EntityType>
+  <EntityType Name="TBL_UNDERREMITANCEREASON">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="REASONID" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="REASON" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISEMAIL" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="TBL_USERBANKACCESS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Decimal" Precision="38" Scale="0" Nullable="false" />
+    <Property Name="NAME" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="DEPARTMENT" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="BANKMASTERID" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="NOTE" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="ISACTIVE" Type="Decimal" Precision="38" Scale="0" />
+    <Property Name="CREATEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CREATEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="CREATEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDBY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MODIFIEDDATETIME" Type="DateTime" Precision="6" />
+    <Property Name="MODIFIEDLOCATION" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="TBL_BANKMASTER" Relationship="Self.TBL_USERBANKACCESS_FK1" FromRole="TBL_USERBANKACCESS" ToRole="TBL_BANKMASTER" />
+  </EntityType>
+  <Association Name="TBL_SITEMASTER_FK1">
+    <End Role="TBL_AREAMASTER" Type="Self.TBL_AREAMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_AREAMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SITEMASTER">
+        <PropertyRef Name="AREAID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKSLIPMASTER_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKSLIPMASTER" Type="Self.TBL_BANKSLIPMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKSLIPMASTER">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BSUPLOADDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BSUPLOADDETAIL" Type="Self.TBL_BSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BSUPLOADDETAIL">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_CCSUPLOADDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_CCSUPLOADDETAIL" Type="Self.TBL_CCSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_CCSUPLOADDETAIL">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MSUPLOADDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_MSUPLOADDETAIL" Type="Self.TBL_MSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MSUPLOADDETAIL">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLBANKCHANGE_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLBANKCHANGE" Type="Self.TBL_RECONCILEGLBANKCHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLBANKCHANGE">
+        <PropertyRef Name="PREVBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLBANKCHANGE_FK3">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLBANKCHANGE" Type="Self.TBL_RECONCILEGLBANKCHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLBANKCHANGE">
+        <PropertyRef Name="CURRENTBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLDETAIL_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="TRANSACTIONBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLHISTORY_FK2">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLHISTORY" Type="Self.TBL_RECONCILEGLHISTORY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLHISTORY">
+        <PropertyRef Name="TRANSACTIONBANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLSUMMARY_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLSUMMARY" Type="Self.TBL_RECONCILEGLSUMMARY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLSUMMARY">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONSILATIONRESERVED_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONSILATIONRESERVEDETAIL" Type="Self.TBL_RECONSILATIONRESERVEDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONSILATIONRESERVEDETAIL">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SYSTEMFREEZINGDETAIL_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SYSTEMFREEZINGDETAIL" Type="Self.TBL_SYSTEMFREEZINGDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SYSTEMFREEZINGDETAIL">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_TRANSACTIONBOOKING_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_TRANSACTIONBOOKING" Type="Self.TBL_TRANSACTIONBOOKING" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_TRANSACTIONBOOKING">
+        <PropertyRef Name="BANKID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_USERBANKACCESS_FK1">
+    <End Role="TBL_BANKMASTER" Type="Self.TBL_BANKMASTER" Multiplicity="0..1" />
+    <End Role="TBL_USERBANKACCESS" Type="Self.TBL_USERBANKACCESS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_BANKMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_USERBANKACCESS">
+        <PropertyRef Name="BANKMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BANKSLIPMASTER_FK2">
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BANKSLIPMASTER" Type="Self.TBL_BANKSLIPMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_SITEMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BANKSLIPMASTER">
+        <PropertyRef Name="SITEMASTERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_BSUPLOADDETAIL_FK2">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_BSUPLOADDETAIL" Type="Self.TBL_BSUPLOADDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_BSUPLOADDETAIL">
+        <PropertyRef Name="RSLPERIODID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SITEMASTER_FK2">
+    <End Role="TBL_DISTRICTMASTER" Type="Self.TBL_DISTRICTMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_DISTRICTMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SITEMASTER">
+        <PropertyRef Name="DISTRICTID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_MERCHANTIDMASTER_FK1">
+    <End Role="TBL_MERCHANTMACHINETYPE" Type="Self.TBL_MERCHANTMACHINETYPE" Multiplicity="0..1" />
+    <End Role="TBL_MERCHANTIDMASTER" Type="Self.TBL_MERCHANTIDMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_MERCHANTMACHINETYPE">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_MERCHANTIDMASTER">
+        <PropertyRef Name="MACHINETYPEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RSLPERIODMASTER_FK1">
+    <End Role="TBL_PHYSICALYEARMASTER" Type="Self.TBL_PHYSICALYEARMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_PHYSICALYEARMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="PHYSICALYEARID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLBANKCHANGE_FK1">
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLBANKCHANGE" Type="Self.TBL_RECONCILEGLBANKCHANGE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLBANKCHANGE">
+        <PropertyRef Name="RECONCILEGLDETAILID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLDETAIL_FK1">
+    <End Role="TBL_RECONCILEGLSUMMARY" Type="Self.TBL_RECONCILEGLSUMMARY" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLSUMMARY">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="RECONCILEGLSUMMARYID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLHISTORY_FK1">
+    <End Role="TBL_RECONCILEGLDETAIL" Type="Self.TBL_RECONCILEGLDETAIL" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLHISTORY" Type="Self.TBL_RECONCILEGLHISTORY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RECONCILEGLDETAIL">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLHISTORY">
+        <PropertyRef Name="RECONCILEGLDETAILID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONCILEGLSUMMARY_FK2">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONCILEGLSUMMARY" Type="Self.TBL_RECONCILEGLSUMMARY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONCILEGLSUMMARY">
+        <PropertyRef Name="RSLPERIODID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONSILATIONRESERVED_FK2">
+    <End Role="TBL_SITEMASTER" Type="Self.TBL_SITEMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONSILATIONRESERVEDETAIL" Type="Self.TBL_RECONSILATIONRESERVEDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_SITEMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONSILATIONRESERVEDETAIL">
+        <PropertyRef Name="SITEID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_RECONSILATIONRESERVED_FK3">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_RECONSILATIONRESERVEDETAIL" Type="Self.TBL_RECONSILATIONRESERVEDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_RECONSILATIONRESERVEDETAIL">
+        <PropertyRef Name="RSLPERIODID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="TBL_SYSTEMFREEZINGDETAIL_FK2">
+    <End Role="TBL_RSLPERIODMASTER" Type="Self.TBL_RSLPERIODMASTER" Multiplicity="0..1" />
+    <End Role="TBL_SYSTEMFREEZINGDETAIL" Type="Self.TBL_SYSTEMFREEZINGDETAIL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBL_RSLPERIODMASTER">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="TBL_SYSTEMFREEZINGDETAIL">
+        <PropertyRef Name="RSLPERIODID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="BRSEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="TBL_AREAMASTER" EntityType="Self.TBL_AREAMASTER" />
+    <EntitySet Name="TBL_BANKCONTACTPERSON" EntityType="Self.TBL_BANKCONTACTPERSON" />
+    <EntitySet Name="TBL_BANKMASTER" EntityType="Self.TBL_BANKMASTER" />
+    <EntitySet Name="TBL_BANKSLIPMASTER" EntityType="Self.TBL_BANKSLIPMASTER" />
+    <EntitySet Name="TBL_BSUPLOADDETAIL" EntityType="Self.TBL_BSUPLOADDETAIL" />
+    <EntitySet Name="TBL_CCSUPLOADDETAIL" EntityType="Self.TBL_CCSUPLOADDETAIL" />
+    <EntitySet Name="TBL_COMPANYMASTER" EntityType="Self.TBL_COMPANYMASTER" />
+    <EntitySet Name="TBL_DISTRICTMASTER" EntityType="Self.TBL_DISTRICTMASTER" />
+    <EntitySet Name="TBL_HOLIDAYMASTER" EntityType="Self.TBL_HOLIDAYMASTER" />
+    <EntitySet Name="TBL_MERCHANTIDMASTER" EntityType="Self.TBL_MERCHANTIDMASTER" />
+    <EntitySet Name="TBL_MERCHANTMACHINETYPE" EntityType="Self.TBL_MERCHANTMACHINETYPE" />
+    <EntitySet Name="TBL_MSUPLOADDETAIL" EntityType="Self.TBL_MSUPLOADDETAIL" />
+    <EntitySet Name="TBL_PAYMENTMODE" EntityType="Self.TBL_PAYMENTMODE" />
+    <EntitySet Name="TBL_PHYSICALYEARMASTER" EntityType="Self.TBL_PHYSICALYEARMASTER" />
+    <EntitySet Name="TBL_RECONCILEGLBANKCHANGE" EntityType="Self.TBL_RECONCILEGLBANKCHANGE" />
+    <EntitySet Name="TBL_RECONCILEGLDETAIL" EntityType="Self.TBL_RECONCILEGLDETAIL" />
+    <EntitySet Name="TBL_RECONCILEGLHISTORY" EntityType="Self.TBL_RECONCILEGLHISTORY" />
+    <EntitySet Name="TBL_RECONCILEGLSUMMARY" EntityType="Self.TBL_RECONCILEGLSUMMARY" />
+    <EntitySet Name="TBL_RECONSILATIONRESERVEDETAIL" EntityType="Self.TBL_RECONSILATIONRESERVEDETAIL" />
+    <EntitySet Name="TBL_RSLPERIODMASTER" EntityType="Self.TBL_RSLPERIODMASTER" />
+    <EntitySet Name="TBL_SITEMASTER" EntityType="Self.TBL_SITEMASTER" />
+    <EntitySet Name="TBL_SYSTEMFREEZINGDETAIL" EntityType="Self.TBL_SYSTEMFREEZINGDETAIL" />
+    <EntitySet Name="TBL_TRANSACTIONBOOKING" EntityType="Self.TBL_TRANSACTIONBOOKING" />
+    <EntitySet Name="TBL_UNDERREMITANCEREASON" EntityType="Self.TBL_UNDERREMITANCEREASON" />
+    <EntitySet Name="TBL_USERBANKACCESS" EntityType="Self.TBL_USERBANKACCESS" />
+    <AssociationSet Name="TBL_SITEMASTER_FK1" Association="Self.TBL_SITEMASTER_FK1">
+      <End Role="TBL_AREAMASTER" EntitySet="TBL_AREAMASTER" />
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKSLIPMASTER_FK1" Association="Self.TBL_BANKSLIPMASTER_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BANKSLIPMASTER" EntitySet="TBL_BANKSLIPMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BSUPLOADDETAIL_FK1" Association="Self.TBL_BSUPLOADDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_BSUPLOADDETAIL" EntitySet="TBL_BSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_CCSUPLOADDETAIL_FK1" Association="Self.TBL_CCSUPLOADDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_CCSUPLOADDETAIL" EntitySet="TBL_CCSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MSUPLOADDETAIL_FK1" Association="Self.TBL_MSUPLOADDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_MSUPLOADDETAIL" EntitySet="TBL_MSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLBANKCHANGE_FK2" Association="Self.TBL_RECONCILEGLBANKCHANGE_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLBANKCHANGE" EntitySet="TBL_RECONCILEGLBANKCHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLBANKCHANGE_FK3" Association="Self.TBL_RECONCILEGLBANKCHANGE_FK3">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLBANKCHANGE" EntitySet="TBL_RECONCILEGLBANKCHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLDETAIL_FK2" Association="Self.TBL_RECONCILEGLDETAIL_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLHISTORY_FK2" Association="Self.TBL_RECONCILEGLHISTORY_FK2">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLHISTORY" EntitySet="TBL_RECONCILEGLHISTORY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLSUMMARY_FK1" Association="Self.TBL_RECONCILEGLSUMMARY_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONCILEGLSUMMARY" EntitySet="TBL_RECONCILEGLSUMMARY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONSILATIONRESERVED_FK1" Association="Self.TBL_RECONSILATIONRESERVED_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_RECONSILATIONRESERVEDETAIL" EntitySet="TBL_RECONSILATIONRESERVEDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SYSTEMFREEZINGDETAIL_FK1" Association="Self.TBL_SYSTEMFREEZINGDETAIL_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_SYSTEMFREEZINGDETAIL" EntitySet="TBL_SYSTEMFREEZINGDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_TRANSACTIONBOOKING_FK1" Association="Self.TBL_TRANSACTIONBOOKING_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_TRANSACTIONBOOKING" EntitySet="TBL_TRANSACTIONBOOKING" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_USERBANKACCESS_FK1" Association="Self.TBL_USERBANKACCESS_FK1">
+      <End Role="TBL_BANKMASTER" EntitySet="TBL_BANKMASTER" />
+      <End Role="TBL_USERBANKACCESS" EntitySet="TBL_USERBANKACCESS" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BANKSLIPMASTER_FK2" Association="Self.TBL_BANKSLIPMASTER_FK2">
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+      <End Role="TBL_BANKSLIPMASTER" EntitySet="TBL_BANKSLIPMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_BSUPLOADDETAIL_FK2" Association="Self.TBL_BSUPLOADDETAIL_FK2">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_BSUPLOADDETAIL" EntitySet="TBL_BSUPLOADDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SITEMASTER_FK2" Association="Self.TBL_SITEMASTER_FK2">
+      <End Role="TBL_DISTRICTMASTER" EntitySet="TBL_DISTRICTMASTER" />
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_MERCHANTIDMASTER_FK1" Association="Self.TBL_MERCHANTIDMASTER_FK1">
+      <End Role="TBL_MERCHANTMACHINETYPE" EntitySet="TBL_MERCHANTMACHINETYPE" />
+      <End Role="TBL_MERCHANTIDMASTER" EntitySet="TBL_MERCHANTIDMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RSLPERIODMASTER_FK1" Association="Self.TBL_RSLPERIODMASTER_FK1">
+      <End Role="TBL_PHYSICALYEARMASTER" EntitySet="TBL_PHYSICALYEARMASTER" />
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLBANKCHANGE_FK1" Association="Self.TBL_RECONCILEGLBANKCHANGE_FK1">
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+      <End Role="TBL_RECONCILEGLBANKCHANGE" EntitySet="TBL_RECONCILEGLBANKCHANGE" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLDETAIL_FK1" Association="Self.TBL_RECONCILEGLDETAIL_FK1">
+      <End Role="TBL_RECONCILEGLSUMMARY" EntitySet="TBL_RECONCILEGLSUMMARY" />
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLHISTORY_FK1" Association="Self.TBL_RECONCILEGLHISTORY_FK1">
+      <End Role="TBL_RECONCILEGLDETAIL" EntitySet="TBL_RECONCILEGLDETAIL" />
+      <End Role="TBL_RECONCILEGLHISTORY" EntitySet="TBL_RECONCILEGLHISTORY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONCILEGLSUMMARY_FK2" Association="Self.TBL_RECONCILEGLSUMMARY_FK2">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_RECONCILEGLSUMMARY" EntitySet="TBL_RECONCILEGLSUMMARY" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONSILATIONRESERVED_FK2" Association="Self.TBL_RECONSILATIONRESERVED_FK2">
+      <End Role="TBL_SITEMASTER" EntitySet="TBL_SITEMASTER" />
+      <End Role="TBL_RECONSILATIONRESERVEDETAIL" EntitySet="TBL_RECONSILATIONRESERVEDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_RECONSILATIONRESERVED_FK3" Association="Self.TBL_RECONSILATIONRESERVED_FK3">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_RECONSILATIONRESERVEDETAIL" EntitySet="TBL_RECONSILATIONRESERVEDETAIL" />
+    </AssociationSet>
+    <AssociationSet Name="TBL_SYSTEMFREEZINGDETAIL_FK2" Association="Self.TBL_SYSTEMFREEZINGDETAIL_FK2">
+      <End Role="TBL_RSLPERIODMASTER" EntitySet="TBL_RSLPERIODMASTER" />
+      <End Role="TBL_SYSTEMFREEZINGDETAIL" EntitySet="TBL_SYSTEMFREEZINGDETAIL" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

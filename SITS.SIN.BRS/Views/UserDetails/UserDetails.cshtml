@@ -1,0 +1,114 @@
+﻿
+@{
+    ViewBag.Title = "UserDetails";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>User Creation </strong> </h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" ng-controller="UserDetailsCtrl" name="UserDetailsForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label"></label>
+                <div class="col-sm-4">
+                    <input type="text" name="getUserIdTextBox" ng-model="getUserId" class="form-control" id="input-text" placeholder="Enter User Id...">
+                </div>
+                <div class="col-sm-1">
+                    <a class="btn btn-blue-2" href="#" ng-click="getUserData()" ng-disabled="Submitted">Search</a>
+                </div>
+
+
+            </div>
+            <hr />
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">User Id :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="UserIdTextBox" ng-model="UserId" ng-change="UserId = UserId.toUpperCase()" class="form-control" id="input-text" ng-disabled="isFetchingUserData">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">IFS User Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="IfsUserNameTextBox" ng-model="IfsUserName" class="form-control" id="input-text">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">First Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="FirstNameTextBox" ng-model="FirstName" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Last Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="LastNameTextBox" ng-model="LastName" class="form-control" id="input-text">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Contact No :</label>
+                <div class="col-sm-4">
+                    @*<input type="text" name="ContactNoTextBox" ng-model="ContactNo" class="form-control" ng-pattern="/^[\s()+-]*([0-9][\s()+-]*){6,20}$/" id="input-text" maxlength="10">*@
+                    <input type="text" name="ContactNoTextBox" ng-model="ContactNo" class="form-control" ng-pattern="/^[0-9]{10}$/" id="input-text" maxlength="10" numeric-only>
+
+                    <span class="error" style="color:red" ng-show="UserDetailsForm.ContactNoTextBox.$error.pattern">* Please enter valid contact no</span>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Email :</label>
+                <div class="col-sm-4">
+                    <input type="email" name="EmailTextBox" ng-model="Email" class="form-control" id="input-text">
+                    <span class="error" style="color:red" ng-show="!UserDetailsForm.EmailTextBox.$valid">* Please enter valid Email address</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Department :</label>
+                <div class="col-sm-4">
+                    <select name="selectSource" ng-model="SelectedEmpType" ng-options="x.Value for x in EmployeeType" class="form-control" required>
+                        <option value="">-- Select --</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Designation :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="DesignationTextBox" ng-model="Designation" class="form-control" id="input-text">
+                </div>
+            </div>
+
+            <div class="row form-group">
+                <label for="input-text" class="col-sm-2 control-label">Is Active :</label>
+                <div class="col-sm-4">
+                    <input type="checkbox" ng-model="ISACTIVE" name="IsActiveCheckBox">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="datetime" class="col-sm-2 control-label">Expiration Date:</label>
+                <div class="col-sm-4">
+                    <input type="date" class="form-control" ng-model="ExpirationDate">
+                </div>
+            </div>
+
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidatAndSaveUser()" ng-disabled="Submitted">{{buttonText}}</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+
+
+            </div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/UserDetails/UserDetailsCtrl.js"></script>
+

@@ -1,0 +1,34 @@
+﻿
+@{
+    ViewBag.Title = "DataMigrationUpload";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Data Migration Upload</strong></h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" name="DataMigrationUploadForm" role="form" ng-controller="DataMigrationUploadCtrl" data-ng-init="init()">
+        <div class="widget-content padding">
+
+            <div class="form-group">
+                <label class="col-sm-2 control-label">File Upload Rec</label>
+                <div class="col-sm-4">
+                    <input type="file" id="dataFile" name="upload" />
+                </div>
+                <div class="col-sm-4">
+                    <input type="submit" value="Upload" ng-disabled="submitted" class="btn btn-blue-2" ng-click="UploadFile()" />
+                </div>
+            </div>
+            <div class="clearfix">&nbsp;</div>
+
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/DataMigrationUpload/DataMigrationCtrl.js"></script>

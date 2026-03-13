@@ -1,0 +1,60 @@
+﻿
+@{
+    ViewBag.Title = "CamTest";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Cam Test</strong> </h2>
+        
+    </div>
+    <form class="form-horizontal" ng-controller="CamTestControl" name="CompanyMasterForm" data-ng-init="init()" role="form">
+        
+            <div class="alert alert-error ng-scope" ng-show="webcamError" style="">
+                <span>Webcam could not be started. Did you give access to it?</span>
+            </div>
+            <webcam channel="channel"
+                    on-streaming="onSuccess()"
+                    on-error="onError(err)"
+                    on-stream="onStream(stream)"></webcam>
+            <button ng-click="makeSnapshot()">take picture</button>
+            <canvas id="snapshot" width="300" height="300"></canvas>
+
+
+            <div class="container">
+                <h2>Modal Example</h2>
+                <!-- Trigger the modal with a button -->
+                <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal">Open Modal</button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="myModal" role="dialog">
+                    <div class="modal-dialog">
+
+                        <!-- Modal content-->
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                <h4 class="modal-title">Modal Header</h4>
+                            </div>
+                            <div class="modal-body">
+                                <p>Some text in the modal.</p>
+                                <webcam channel="channel"
+                                        on-streaming="onSuccess()"
+                                        on-error="onError(err)"
+                                        on-stream="onStream(stream)"></webcam>
+                                <button ng-click="makeSnapshot()">take picture</button>
+                                <canvas id="snapshot" width="300" height="300"></canvas>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/CamTestControl.js"></script>

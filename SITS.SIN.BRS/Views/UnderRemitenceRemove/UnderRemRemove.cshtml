@@ -1,0 +1,134 @@
+﻿
+@{
+    ViewBag.Title = "UnderRemRemove";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Under Remittence Remove</strong> </h2>
+    </div>
+    <form class="form-horizontal" ng-controller="UnderRemitenceRemoveCtrl" name="EnforceMatchingForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Start Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input ng-model="StartDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" ng-change="StartDateChange()" />
+                    </datepicker>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">End Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input ng-model="EndDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" ng-change="EndDateChange()" />
+                    </datepicker>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                <div class="col-sm-4">
+                    <select name="selectbank" ng-model="SelectedAccount" ng-options="(x.NAME+' - '+x.GLCODE) for x in ActiveBankList track by x.ID" class="form-control" ng-change="BankChange()" ng-disabled="disableParam" required>
+                        <option value="">{{ddDefault}}</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Payment Mode :</label>
+                <div class="col-sm-4">
+                    <select name="selectFiscalYear" ng-model="SelectedMode" ng-options="x.NAME for x in PaymentTypeList" class="form-control" ng-change="PaymentModeChange()" ng-disabled="disableParam" required>
+                        <option value="">{{ddDefault}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label"></label>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="Submitted">Data Retrieving. Please Wait....</span>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-2 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-1" href="#" ng-click="ReserveTransActions()" ng-disabled="Submitted">Search</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearButtonClicked()" ng-disabled="Submitted">Clear</a>
+                </div>
+            </div>
+
+            <div class="row form-group">
+                <div class="col-sm-12">
+                    <div class="panel panel-success" style="margin-top: 10px;">
+                        <div class="panel-heading">Transactions</div>
+                        <div class="panel-body">
+                            <div class="row  form-group">
+                                <div class="col-md-12">
+                                    <table id="SiteDetailsTable" style="font-size:small" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                        <thead>
+                                            <tr>
+
+                                                <th ng-hide="IsCheckDisabled"><input type="checkbox" ng-model="selectAll" ng-disabled="IsCheckDisabled" ng-change="ChangIsSelected(selectAll)" /></th>
+                                                <th>Date</th>
+                                                <th>Doc No</th>
+                                                <th>Mode</th>
+                                                <th>Voucher No</th>
+                                                <th>Amount</th>
+                                                <th>SIte</th>
+                                                <th>Bank</th>
+                                                <th>Under Remit By</th>
+
+                                            </tr>
+                                        </thead>
+                                        <tfoot>
+                                            <tr>
+                                                <th></th>
+                                                <th>Date</th>
+                                                <th>Doc No</th>
+                                                <th>Mode</th>
+                                                <th>Voucher No</th>
+                                                <th>Amount</th>
+                                                <th>SIte</th>
+                                                <th>Bank</th>
+                                                <th>Under Remit By</th>
+                                            </tr>
+                                        </tfoot>
+                                        <tbody>
+                                            <tr ng-repeat="x in TransactionGLList">
+                                                <td><input type="checkbox" ng-model="x.IsSelected" ng-change="ChangeGLIsSelected(selectGl)" /></td>
+                                                <td>{{x.TransactionDate.slice(0,-11) | date:'yyyy-MM-dd'}}</td>
+                                                <td>{{x.DocumentNo}}</td>
+                                                <td>{{x.Mode.NAME}}</td>
+                                                <td>{{x.VoucherNo}}</td>
+                                                <td>{{x.Amount}}</td>
+                                                <td>{{x.SIte.NAME}}</td>
+                                                <td>{{x.Bank.NAME}}</td>
+                                                <td>{{x.UrType}}</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+          
+            <div class="form-group">
+
+                <label for="input-text" class="col-sm-2 control-label">Note:</label>
+                <div class="col-sm-10">
+                    <textarea name="NoteTextBox" ng-model="Remarks" maxlength="450" cols="40" rows="5" class="form-control"></textarea>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-2 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-1" href="#" ng-click="ValidateAndSave()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearAllButtonClicked()" ng-disabled="Submitted">Clear</a>
+                </div>
+            </div>
+        </div>
+
+    </form>
+</div>
+
+<script src="~/Scripts/Component/UnderRemitenceRemove/UnderRemitenceRemoveCtrl.js"></script>

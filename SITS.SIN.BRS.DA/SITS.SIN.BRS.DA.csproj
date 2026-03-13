@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{28932218-98B3-46FF-A466-CE4CB5A69110}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SITS.SIN.BRS.DA</RootNamespace>
+    <AssemblyName>SITS.SIN.BRS.DA</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.0.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.0.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess, Version=4.122.1.0, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <HintPath>..\packages\Oracle.ManagedDataAccess.12.2.1100\lib\net40\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess.EntityFramework, Version=6.122.1.0, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <HintPath>..\packages\Oracle.ManagedDataAccess.EntityFramework.12.2.1100\lib\net45\Oracle.ManagedDataAccess.EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IFSViewDbContext.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SBRSModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SBRSModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SBRSModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SBRSModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SBRSModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_APIREQUESTRECORDS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_APPEVENTLOG.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_APPROVER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_AREAMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_AUTOPROCESSDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BALANCETALLY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKBINMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKCONTACTPERSON.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKINFREEMONDET.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKMERCHANTSTATEMENT.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKMERCHANTSTMT_HISTORY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BANKSLIPMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BATCHENTRYDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BATCHENTRYMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BMS_AREA.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BMS_BRANCH.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BMS_CHANNEL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BMS_COMPANY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BMS_DISTRICT.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BOOKINGBALLANCE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BOOKINGREF.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BRANCHUSERALLOCATION.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BRSYSTEMS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BRUSERS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BSUPLOADDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BSUPLOAD_SUMMERY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_BS_OPENNINGBALANCE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CASHBOOK_BALANCE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CASHBOOK_DETAILS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CASHBOOK_SUMMERY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CBSYNCALL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CCSUPLOADDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CCUPLOAD_SUMMERY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_CHANNEL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_COMPANYMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_DEPOSIT_CONFIRM.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_DISTRICTMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_DNRCCDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_DNRDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_ENFORCEMATCHDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_FINANCESITE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_HOLIDAYMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_HPBAL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_HPBOOKING.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_INTERESTMONTHS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_MERCHANTCCSTATEMENT.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_MERCHANTIDMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_MERCHANTMACHINETYPE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_MODULEACCESS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_MSUPLOADDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_MSUPLOAD_SUMMERY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_PASSWORDHISTORY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_PASSWORD_CONFIG.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_PAYMENTMODE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_PHYSICALYEARMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RECONCILEGLBANKCHANGE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RECONCILEGLDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RECONCILEGLHISTORY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RECONCILEGLSUMMARY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RECONCILEGLVALUECHANGE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RECSUMMERYDATA.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RETURNCHEQUEDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RETURNCHEQUESUMMERY.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_RSLPERIODMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_SERIALSEQUENCE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_SITEMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_STATUSMASTER.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_SYSTEMFREEZINGDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_SYSTEMMODULE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_TRANSACTIONBOOKING.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_TRANSREMAPPROVAL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_UNDERREMITANCEREASON.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_URCCDETAIL.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_USERBANKACCESS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_USERROLE.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TBL_USERROLEACCESS.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="VIEW_EFMMDIST.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="VIEW_EF_MM.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="VIEW_MATCH_BS_EF.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="VIEW_MATCH_MS_EF.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="VIEW_MATCH_REC_EF.cs">
+      <DependentUpon>SBRSModel.tt</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SITS.SIN.BRS.Utility\SITS.SIN.BRS.Utility.csproj">
+      <Project>{b72fa715-19c9-4891-81b4-d2228ed923e3}</Project>
+      <Name>SITS.SIN.BRS.Utility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <EntityDeploy Include="SBRSModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>SBRSModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="packages.config" />
+    <None Include="SBRSModel.edmx.diagram">
+      <DependentUpon>SBRSModel.edmx</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="SBRSModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>SBRSModel.edmx</DependentUpon>
+      <LastGenOutput>SBRSModel.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="SBRSModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>SBRSModel.edmx</DependentUpon>
+      <LastGenOutput>SBRSModel.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

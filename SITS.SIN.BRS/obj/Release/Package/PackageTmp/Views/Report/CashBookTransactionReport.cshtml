@@ -1,0 +1,110 @@
+﻿@using ReportViewerForMvc
+@model SITS.SIN.BRS.Models.MatchedTranModel
+@{
+    ViewBag.Title = "Cash Book Transactions Report";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Cash Book Transactions Report</strong></h2>
+    </div>
+
+    <div class="form-horizontal" ng-controller="report" name="" data-ng-init="init(@Model.bank)" role="form">
+        <div class="widget-content padding">
+
+            @using (Html.BeginForm("CashBookTransactionReport", "Report", FormMethod.Post, new { role = "form" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Date From :</label>
+
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+
+                            <input class="form-control" value="@string.Format("{0:yyyy-MM-dd}", Model.fromDate)" name="fromDate" id="fromDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                        </datepicker>
+                    </div>
+                    <label for="input-text" class="col-sm-2 control-label">Date To :</label>
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+
+                            <input class="form-control" value="@string.Format("{0:yyyy-MM-dd}", Model.toDate)" name="toDate" id="toDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                        </datepicker>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Payment Mode :</label>
+                    <div class="col-sm-4">
+
+                        <select data-ng-init="loadPaymentModeForAdjSum(@Model.document)" ng-model="SelectPaymentMode" name="document" id="searchText" ng-options="x.Value for x in PaymentMode track by x.Id" class="form-control" required>
+                            <option value="">-- Select Payment Mode --</option>
+
+                        </select>
+                    </div>
+
+                    <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                    <div class="col-sm-4">
+
+                        <select ng-model="SelectedBank" name="bank" ng-options="x.NAME + ' - ' + x.GLCODE for x in listbankAccount track by x.ID" class="form-control">
+                            <option value="">All</option>
+
+
+                        </select>
+                    </div>                    
+
+                </div>
+
+              
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Type :</label>
+                    <div class="col-sm-4">
+
+                        <select ng-model="SelectedCBTranType" name="type" ng-options="x.Value for x in CBTranTypes track by x.Id" class="form-control" required>
+                            <option value="">-- Select Type --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                  
+                    <div class="col-sm-10 pull-right">
+
+                        <input class="btn btn-blue-2" value="Get Report" type="submit" name="Search" />
+                    </div>
+                </div>
+
+
+
+                <div class="form-group">
+                    <div class="col-sm-12">
+                        @Html.ReportViewer(ViewBag.ReportViewer as Microsoft.Reporting.WebForms.ReportViewer)
+                    </div>
+                </div>
+                
+                <br /><br /><br />
+                <div class="clearfix" />
+            }
+        </div>
+    </div>
+
+</div>
+
+<script src="~/Scripts/Component/Report/Report.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

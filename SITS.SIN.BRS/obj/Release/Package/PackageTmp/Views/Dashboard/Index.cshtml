@@ -1,0 +1,1099 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+        /* width */
+        /*::-webkit-scrollbar {
+        width: 10px;
+    }*/
+        li {
+            color: #5b5b5b;
+        }
+        
+</style>
+
+<link href="~/Content/Dashboard/_all-skins.min.css" rel="stylesheet" />
+<link href="~/Content/Dashboard/jquery-jvectormap.css" rel="stylesheet" />
+<link href="~/Content/Dashboard/ionicons.min.css" rel="stylesheet" />
+<link href="~/Content/Dashboard/AdminLTE.min.css" rel="stylesheet" />
+<!-- Google Font -->
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic">
+
+<div class="content" ng-controller="dashboardCtrl" data-ng-init="init()">
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Action Center</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="table-responsive">
+                        <table id="example5" class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Transactions</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                                <tr>
+                                    <td>Under Remittance</td>
+                                    <td><button type="button" ng-click="GetUnderremitanceList()" class="btn btn-info btn-sm" data-toggle="modal" href="#underremitance">View</button></td>
+
+                                </tr>
+                                <tr>
+                                    <td>Send to Bank</td>
+                                    <td><button type="button" ng-click="GetCCOfflineList()" class="btn btn-info btn-sm" data-toggle="modal" href="#ccOffline">View</button></td>
+
+                                </tr>
+                                <tr>
+                                    <td>Transaction Booking</td>
+                                    <td><button type="button" ng-click="GetTransactionBookingList()" class="btn btn-info btn-sm" data-toggle="modal" href="#transBooking">View</button></td>
+
+                                </tr>
+                                <tr>
+                                    <td>Transaction Reserve</td>
+                                    <td><button type="button" ng-click="GetTransactionReserveList()" class="btn btn-info btn-sm" data-toggle="modal" href="#transReserve">View</button></td>
+
+                                </tr>
+                                <tr>
+                                    <td>Treasury Freeze</td>
+                                    <td><button type="button" ng-click="GetTreasuryLastFreezeList()" class="btn btn-info btn-sm" data-toggle="modal" href="#freeze">View</button></td>
+
+                                </tr>
+                                <tr>
+                                    <td>Finance Freeze</td>
+                                    <td><button type="button" ng-click="GetFinanceLastFreezeList()" class="btn btn-info btn-sm" data-toggle="modal" href="#freezeFinance">View</button></td>
+
+                                </tr>
+
+                            </tbody>
+                            @*<tfoot>
+                                    <tr>
+                                        <th>Transactions</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </tfoot>*@
+                        </table>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="widget" style="height: 417px;">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Last Bank Statement Update Date</b></h4>
+
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box bg-yellow" style="height: 320px; overflow-x:auto;">
+
+                        <div class="inner">
+                            <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loading" class="loadingCuz" />
+
+                            <div ng-repeat="x in lastBankStatementList">
+                                <span class="info-box-number">{{x["Bank"].Bank}}</span>
+                                <span class="info-box-text">{{x["Bank"].UploadDate.substring(6,19) | date:'yyyy-MM-dd'}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{x["Bank"].Amount | number : 2}}</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="widget" style="height: 417px;">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Last Credit Card Statement Update Date</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box bg-green" style="height: 320px; overflow-x:auto;">
+                        <div class="inner">
+                            <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loading2" class="loadingCuz" />
+
+                            <div ng-repeat="x in lastMechStatementList">
+                                <span class="info-box-number">{{x.Bank}}</span>
+                                <span class="info-box-text">{{x.PostDate.substring(6,19) | date:'yyyy-MM-dd'}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{x.Amount | number : 2}}</span>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="row">
+        <div class="col-md-8">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Transaction Aging</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box" style="overflow-x:auto; height:312px;background-color:#2E4053;color:white;">
+
+                        <div class="inner">
+
+                            <div class="pull-left">
+                                <span class="info-box-number">Over 1 Year</span>
+
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.OVER1YEARBSCOUNT}}</div>
+                                    <div class="col-md-6">Bank Slips</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.OVER1YEARBSAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.OVER1YEARCCCOUNT}}</div>
+                                    <div class="col-md-6">Credit Cards</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.OVER1YEARCCAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.OVER1YEARCHCOUNT}}</div>
+                                    <div class="col-md-6">Cheq Customer</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.OVER1YEARCHAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.OVER1YEARCHCOUNT_DEBIT}}</div>
+                                    <div class="col-md-6">Cheq Supplier</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.OVER1YEARCHAMOUNT_DEBIT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.OVER1YEARWUCOUNT}}</div>
+                                    <div class="col-md-6">Western Union</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.OVER1YEARWUAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                                <hr style="background-color:#fff !important;">
+
+                                <span class="info-box-number">3 - 6 Month</span>
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.SIXMONTHBSCOUNT}}</div>
+                                    <div class="col-md-6">Bank Slips</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.SIXMONTHBSAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.SIXMONTHCCCOUNT}}</div>
+                                    <div class="col-md-6">Credit Cards</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.SIXMONTHCCAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.SIXMONTHCHCOUNT}}</div>
+                                    <div class="col-md-6">Cheq Customer</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.SIXMONTHCHAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.SIXMONTHCHCOUNT_DEBIT}}</div>
+                                    <div class="col-md-6">Cheq Supplier</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.SIXMONTHCHAMOUNT_DEBIT/1000 | number : 0}}k</div>
+                                </div>
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.SIXMONTHWUCOUNT}} </div>
+                                    <div class="col-md-6">Western Union</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.SIXMONTHWUAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                            </div>
+
+                            <div class="pull-right">
+
+                                <span class="info-box-number">6 - 12 Month</span>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.TWELVEMONTHBSCOUNT}}</div>
+                                    <div class="col-md-6">Bank Slips</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.TWELVEMONTHBSAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.TWELVEMONTHCCCOUNT}} </div>
+                                    <div class="col-md-6">Credit Cards</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.TWELVEMONTHCCAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.TWELVEMONTHCHCOUNT}}</div>
+                                    <div class="col-md-6">Cheq Customer</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.TWELVEMONTHCHAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2"> {{tranAgingList.TWELVEMONTHCHCOUNT_DEBIT}}</div>
+                                    <div class="col-md-6">Cheq Supplier</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.TWELVEMONTHCHAMOUNT_DEBIT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.TWELVEMONTHWUCOUNT}} </div>
+                                    <div class="col-md-6">Western Union</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.TWELVEMONTHWUAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                                <hr style="background-color:#fff !important;">
+
+                                <span class="info-box-number">0 - 3 Month</span>
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.THREEMONTHBSCOUNT}} </div>
+                                    <div class="col-md-6">Bank Slips</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.THREEMONTHBSAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.THREEMONTHCCCOUNT}} </div>
+                                    <div class="col-md-6">Credit Cards</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.THREEMONTHCCAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.THREEMONTHCHCOUNT}} </div>
+                                    <div class="col-md-6">Cheq Customer</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.THREEMONTHCHAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.THREEMONTHCHCOUNT_DEBIT}} </div>
+                                    <div class="col-md-6">Cheq Supplier</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.THREEMONTHCHAMOUNT_DEBIT/1000 | number : 0}}k</div>
+                                </div>
+
+                                <div class="info-box-text algVal">
+                                    <div class="col-md-2">{{tranAgingList.THREEMONTHWUCOUNT}} </div>
+                                    <div class="col-md-6"> Western Union</div>
+                                    <div style="text-align:right;" class="col-md-4">{{tranAgingList.THREEMONTHWUAMOUNT/1000 | number : 0}}k</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>DNR/DNR CC/CNP Over 60 Days</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box" style="overflow-x:auto; height:312px;background-color:#6C3483;color:white;">
+
+                        <div class="inner">
+                            <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingDnrUrCnp" class="loadingCuz" />
+
+                            <div>
+                                <span class="info-box-number">DNR</span>
+                                <span class="info-box-text">{{dnrDnrCcUpList.DNRCOUNT}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{dnrDnrCcUpList.DNRAmount | number : 2}}</span>
+
+
+                                <span class="info-box-number">DNR CC</span>
+                                <span class="info-box-text">{{dnrDnrCcUpList.DNRCCCOUNT}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{dnrDnrCcUpList.DNRCCAmount | number : 2}}</span>
+
+                                <span class="info-box-number">CNP</span>
+                                <span class="info-box-text">{{dnrDnrCcUpList.CNPCOUNT}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{dnrDnrCcUpList.CNPAmount | number : 2}}</span>
+
+                                <span class="info-box-number">UP</span>
+                                <span class="info-box-text">{{dnrDnrCcUpList.UPCOUNT}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{dnrDnrCcUpList.UPAmount | number : 2}}</span>
+
+                                <span class="info-box-number">UR</span>
+                                <span class="info-box-text">{{dnrDnrCcUpList.URCOUNT}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{dnrDnrCcUpList.URAmount | number : 2}}</span>
+
+                                <span class="info-box-number">UR CC</span>
+                                <span class="info-box-text">{{dnrDnrCcUpList.URCCCOUNT}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{dnrDnrCcUpList.URCCAmount | number : 2}}</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <!--Treasury Freeze Modal -->
+    <div class="modal fade" id="freeze" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Last Freeze List - ({{lastFreezeList.length}})</h4>
+                </div>
+                <div class="modal-body">
+
+                    <form role="form" class="form-horizontal">
+
+                        <div class="table-responsive">
+                            <table id="example5" class="table table-striped table-bordered" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Freezed By</th>
+                                        <th>Freezed Date</th>
+                                        <th>RSL Period</th>
+                                        <th>Mode</th>
+                                        <th>No of Transactions</th>
+
+
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr ng-repeat="x in lastFreezeList">
+                                        <td>{{x.CREATEDBY}}</td>
+                                        <td>{{x.FREEZEDATE.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.STARTDATE.substring(6,19) | date:'yyyy-MM-dd'}} - {{x.ENDDATE.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.NAME}}</td>
+                                        <td>{{x.NoOfTransaction}}</td>
+
+                                    </tr>
+
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <th>Freezed By</th>
+                                        <th>Freezed Date</th>
+                                        <th>RSL Period</th>
+                                        <th>Mode</th>
+                                        <th>No of Transactions</th>
+                                    </tr>
+                                </tfoot>
+                            </table>
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Finance Freeze Modal -->
+    <div class="modal fade" id="freezeFinance" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Last Freeze List - ({{lastFreezeList2.length}})</h4>
+                </div>
+                <div class="modal-body">
+
+                    <form role="form" class="form-horizontal">
+
+                        <div class="table-responsive">
+                            <table id="example5" class="table table-striped table-bordered" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Freezed By</th>
+                                        <th>Freezed Date</th>
+                                        <th>RSL Period</th>
+                                        <th>Mode</th>
+                                        <th>No of Transactions</th>
+
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr ng-repeat="x in lastFreezeList2">
+                                        <td>{{x.CREATEDBY}}</td>
+                                        <td>{{x.FREEZEDATE.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.STARTDATE.substring(6,19) | date:'yyyy-MM-dd'}} - {{x.ENDDATE.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.NAME}}</td>
+                                        <td>{{x.NoOfTransaction}}</td>
+
+                                    </tr>
+
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <th>Freezed By</th>
+                                        <th>Freezed Date</th>
+                                        <th>RSL Period</th>
+                                        <th>Mode</th>
+                                        <th>No of Transactions</th>
+                                    </tr>
+                                </tfoot>
+                            </table>
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Underremitance Modal -->
+    <div class="modal fade" id="underremitance" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Under Remittance List - ({{underremitanceList.length}})</h4>
+                </div>
+                <div class="modal-body">
+
+                    <form role="form" class="form-horizontal">
+
+                        <div class="table-responsive">
+                            <table id="example5" class="table table-striped table-bordered" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Bank</th>
+                                        <th>Amount</th>
+                                        <th>Document No</th>
+                                        <th>Reason</th>
+                                        <th>Under Remitted By</th>
+                                        <th>Under Remitted Date</th>
+                                        <th>Under Remitted Location</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr ng-repeat="x in underremitanceList">
+                                        <td>{{x.Bank}}</td>
+                                        <td style="text-align:right;">{{x.Amount | number : 2}}</td>
+                                        <td>{{x.DocumentNo}}</td>
+                                        <td>{{x.Reason}}</td>
+                                        <td>{{x.CreatedBy}}</td>
+                                        <td>{{x.CreatedDate.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.CreatedLocation}}</td>
+
+                                    </tr>
+
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <th>Bank</th>
+                                        <th>Amount</th>
+                                        <th>Document No</th>
+                                        <th>Reason</th>
+                                        <th>Under Remitted By</th>
+                                        <th>Under Remitted Date</th>
+                                        <th>Under Remitted Location</th>
+                                    </tr>
+                                </tfoot>
+                            </table>
+
+                        </div>
+
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--CC Offline Modal -->
+    <div class="modal fade" id="ccOffline" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Send to Bank List - ({{ccOfflineList.length}})</h4>
+                </div>
+                <div class="modal-body">
+
+                    <form role="form" class="form-horizontal">
+
+                        <div class="table-responsive">
+                            <table id="example5" class="table table-striped table-bordered" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Bank</th>
+                                        <th>Amount</th>
+                                        <th>Document No</th>
+                                        <th>Transaction Date</th>
+                                        <th>Created By</th>
+                                        <th>Created DateTime</th>
+                                        <th>Created Location</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr ng-repeat="x in ccOfflineList">
+                                        <td>{{x.Bank}}</td>
+                                        <td style="text-align:right;">{{x.Amount | number : 2}}</td>
+                                        <td>{{x.DocumentNo}}</td>
+                                        <td>{{x.TransactionDate.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.CreatedBy}}</td>
+                                        <td>{{x.CreatedDate.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.CreatedLocation}}</td>
+
+                                    </tr>
+
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <th>Bank</th>
+                                        <th>Amount</th>
+                                        <th>Document No</th>
+                                        <th>Transaction Date</th>
+                                        <th>Created By</th>
+                                        <th>Created DateTime</th>
+                                        <th>Created Location</th>
+                                    </tr>
+                                </tfoot>
+                            </table>
+
+                        </div>
+
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Transaction Booking Modal -->
+    <div class="modal fade" id="transBooking" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Transation Booking List - ({{transactionBookingList.length}})</h4>
+                </div>
+                <div class="modal-body">
+
+                    <form role="form" class="form-horizontal">
+
+                        <div class="table-responsive">
+                            <table id="example5" class="table table-striped table-bordered" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Bank</th>
+                                        <th style="text-align:right;">Amount</th>
+                                        <th>Document No</th>
+                                        <th>POI No</th>
+                                        <th>Created By</th>
+                                        <th>Created DateTime</th>
+                                        <th>Created Location</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr ng-repeat="x in transactionBookingList">
+                                        <td>{{x.Bank}}</td>
+                                        <td>{{x.Amount | number : 2}}</td>
+                                        <td>{{x.DocumentNo}}</td>
+                                        <td>{{x.POI}}</td>
+                                        <td>{{x.CreatedBy}}</td>
+                                        <td>{{x.CreatedDate.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.CreatedLocation}}</td>
+                                    </tr>
+
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <th>Bank</th>
+                                        <th>Amount</th>
+                                        <th>Document No</th>
+                                        <th>POI No</th>
+                                        <th>Created By</th>
+                                        <th>Created DateTime</th>
+                                        <th>Created Location</th>
+                                    </tr>
+                                </tfoot>
+                            </table>
+
+                        </div>
+
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Transaction Reserve Modal -->
+    <div class="modal fade" id="transReserve" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Transaction Reserve List - ({{transactionReserveList.length}})</h4>
+                </div>
+                <div class="modal-body">
+
+                    <form role="form" class="form-horizontal">
+
+                        <div class="table-responsive">
+                            <table id="example5" class="table table-striped table-bordered" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Reserved By</th>
+                                        <th>RSL Period</th>
+                                        <th>Mode</th>
+                                        <th>Site Id</th>
+                                        <th>Site Name</th>
+                                        <th>Reserved Location</th>
+                                        <th>Transaction Count</th>
+
+                                    </tr>
+                                </thead>
+                                <tbody>
+
+                                    <tr ng-repeat="x in transactionReserveList">
+                                        <td>{{x.ReservedBy}}</td>
+                                        <td>{{x.StartDate.substring(6,19) | date:'yyyy-MM-dd'}} - {{x.EndDate.substring(6,19) | date:'yyyy-MM-dd'}}</td>
+                                        <td>{{x.Mode}}</td>
+                                        <td>{{x.SiteId}}</td>
+                                        <td>{{x.SiteName}}</td>
+                                        <td>{{x.ReservedLocation}}</td>
+                                        <td>{{x.TCount}}</td>
+                                    </tr>
+
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <th>Reserved By</th>
+                                        <th>RSL Period</th>
+                                        <th>Mode</th>
+                                        <th>Site Id</th>
+                                        <th>Site Name</th>
+                                        <th>Reserved Location</th>
+                                        <th>Transaction Count</th>
+
+                                    </tr>
+                                </tfoot>
+                            </table>
+
+                        </div>
+
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-3">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Mode Wise Transaction Details (YTD)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="form-group" style="">
+                        <div class="small-box bg-red" style="overflow-x:auto; height:166px;">
+                            <div class="inner">
+                                <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loading3" class="loadingCuz" />
+
+                                <div ng-repeat="x in modeWiseTranDetailList">
+                                    <span class="info-box-number">{{x.PaymentMode}}</span>
+                                    <span class="info-box-text">{{x.Count}}</span>
+                                    <span style="text-align:right;" class="info-box-text">{{x.Amount | number : 2}}</span>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Mode Wise Un-reconciled Transactions (YTD)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+
+                    <div class="small-box bg-aqua" style="overflow-x:auto; height:166px;">
+                        <div class="inner">
+                            <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loading4" class="loadingCuz" />
+
+                            <div ng-repeat="x in modeWiseUnreconciledTranDetailList">
+                                <span class="info-box-number">{{x.PaymentMode}}</span>
+                                <span class="info-box-text">{{x.Count}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{x.Amount | number : 2}}</span>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Aging (Bank Statement Vs Merchant Statement)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box bg-white">
+                        <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingAgingBarChart" class="loadingCuz" />
+
+                        <div class="row">
+
+                            <div class="chart-responsive pull-left">
+                                <canvas id="barChart" style="height:160px"></canvas>
+                            </div>
+
+                            <div class="col-md-3">
+                                <ul class="chart-legend pull-right">
+                                    <li><i class="fa fa-bar-chart text-gray"></i> Bank Statement</li>
+                                    <li><i class="fa fa-bar-chart text-green"></i> Merchant Statement</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <div class="row">
+
+
+
+        <div class="col-md-6">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>No of Transactions Matched (YTD)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+                    <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingPieChart" class="loadingCuz" />
+
+                    <div class="small-box bg-white">
+                        <div class="row">
+
+                            <div class="chart-responsive pull-left">
+                                <canvas id="pieChart" height="150"></canvas>
+                            </div>
+
+                            <!-- ./chart-responsive -->
+
+                            <div class="col-md-3">
+                                <ul class="chart-legend pull-right">
+                                    <li><i class="fa fa-pie-chart text-red"></i> TREASURY-MANUAL</li>
+                                    <li><i class="fa fa-pie-chart text-green"></i> FINANCE-MANUAL</li>
+                                    <li><i class="fa fa-pie-chart text-yellow"></i> AUTO</li>
+                                    <li><i class="fa fa-pie-chart" style="color:#4286f4"></i> NOT MATCHED</li>
+
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+        <div class="col-md-6">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>No of Transactions Matched (2 Months)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+                    <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingPieChart1" class="loadingCuz" />
+
+                    <div class="small-box bg-white">
+                        <div class="row">
+
+                            <div class="chart-responsive pull-left">
+                                <canvas id="pieChart1" height="150"></canvas>
+                            </div>
+
+                            <!-- ./chart-responsive -->
+
+                            <div class="col-md-3">
+                                <ul class="chart-legend pull-right">
+                                    <li><i class="fa fa-pie-chart text-red"></i> TREASURY-MANUAL</li>
+                                    <li><i class="fa fa-pie-chart text-green"></i> FINANCE-MANUAL</li>
+                                    <li><i class="fa fa-pie-chart text-yellow"></i> AUTO</li>
+                                    <li><i class="fa fa-pie-chart" style="color:#4286f4"></i> NOT MATCHED</li>
+
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <div class="row">
+
+
+        <div class="col-md-6">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>No of Transactions Bank Wise (YTD)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box" style="overflow-x:auto; height:160px;background-color:#B7950B;color:white;">
+                        <div class="inner">
+                            <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingNoOfTrnBanWise" class="loadingCuz" />
+
+                            <div ng-repeat="x in bankWiseTransactions">
+                                <span class="info-box-number">{{x.Bank}}</span>
+                                <span class="info-box-text">{{x.Count}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{x.Amount | number : 2}}</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>No of Transactions Pending to Reconcile (YTD)</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box" style="overflow-x:auto; height:160px;background-color:#880E4F ;color:white;">
+                        <div class="inner">
+                            <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingNoOfTrnPenToRec" class="loadingCuz" />
+
+                            <div ng-repeat="x in pendingToReconcileList">
+                                <span class="info-box-number">{{x.Bank}}</span>
+                                <span class="info-box-text">{{x.Count}}</span>
+                                <span style="text-align:right;" class="info-box-text">{{x.Amount | number : 2}}</span>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-12">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Bank Wise Monthly Un-Reconciled Transactions Graph</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box bg-white">
+                        <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingLineChart1" class="loadingCuz" />
+
+                        <div class="row">
+
+                            <div class="chart-responsive pull-left">
+
+                                <canvas id="lineChart" style="height:200px;width:500px;"></canvas>
+                            </div>
+                            <!-- ./chart-responsive -->
+
+                            <div class="col-md-6">
+                                <div class="col-md-6">
+                                    <ul class="chart-legend pull-right">
+                                        <li><i class="fa fa-line-chart text-red"></i> Sampath Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#c66607"></i> BOC</li>
+                                        <li><i class="fa fa-line-chart" style="color:#30c607"></i> NTB</li>
+                                        <li><i class="fa fa-line-chart" style="color:#bc07c6"></i> Western Union</li>
+                                        <li><i class="fa fa-line-chart" style="color:#070ac6"></i> HNB</li>
+                                        <li><i class="fa fa-line-chart" style="color:#f2ff00"></i> Commercial Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#663300"></i> Cargills Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#ff0066"></i> Amana Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#99d6ff"></i> Deutsche Bank</li>
+
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="chart-legend pull-right">
+                                        <li><i class="fa fa-line-chart" style="color:#ff3399"></i> HSBC</li>
+                                        <li><i class="fa fa-line-chart" style="color:#1a0000"></i> NDB</li>
+                                        <li><i class="fa fa-line-chart" style="color:#936c6c"></i> NSB</li>
+                                        <li><i class="fa fa-line-chart" style="color:#00ffff"></i> Peoples Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#ff4000"></i> Pan Asia Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#000000"></i> Seylan Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#4d6600"></i> Union Bank</li>
+                                        <li><i class="fa fa-line-chart" style="color:#666699"></i> RDB</li>
+                                        <li><i class="fa fa-line-chart" style="color:#ffd452"></i> Public Bank</li>
+
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+
+        @*<div class="col-md-6">
+
+                <div class="widget">
+                    <div class="widget-header transparent">
+                        <h4 class="box-title" style="text-align:center"><b>Total Un-Reconcile Transactions to Total Transactions Ratio Graph (YTD)</b></h4>
+                    </div>
+
+                    <div class="widget-content padding">
+
+                        <div class="small-box bg-white">
+                            <div class="row">
+
+                                <div class="chart">
+                                    <canvas id="lineChart2" style="height:160px"></canvas>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>*@
+
+    </div>
+
+    <div class="row">
+        <div class="col-md-12">
+
+            <div class="widget">
+                <div class="widget-header transparent">
+                    <h4 class="box-title" style="text-align:center"><b>Total Un-Reconcile Transactions to Total Transactions Ratio Graph</b></h4>
+                </div>
+
+                <div class="widget-content padding">
+
+                    <div class="small-box bg-white">
+                        <img src="~/Content/assets/img/lg-text-entering-comment-loader.gif" id="loadingLineChart2" class="loadingCuz" />
+
+                        <div class="row">
+
+                            <div class="chart">
+                                <canvas id="lineChart2" style="height:160px"></canvas>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+<script src="~/Scripts/Dashboard/adminlte.min.js"></script>
+<script src="~/Scripts/Dashboard/jquery-jvectormap-1.2.2.min.js"></script>
+<script src="~/Scripts/Dashboard/jquery-jvectormap-world-mill-en.js"></script>
+<script src="~/Scripts/Dashboard/Chart.js"></script>
+<script src="~/Scripts/Component/Dashboard/dashboard.js"></script>
+
+
+
+
+
+
+
+
+
+
+

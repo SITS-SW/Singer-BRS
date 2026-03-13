@@ -1,0 +1,976 @@
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+F:\Development\Singer_Working\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-11-09\2018-11-09\Singer\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-11-14\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-11-30\2018-11-30\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+F:\Development\Singer_Working\New folder\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2018-12-04\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ApplicationInsights.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.exe.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csc.rsp
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.exe
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\csi.rsp
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.AppContext.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Collections.Immutable.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Diagnostics.StackTrace.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\System.Reflection.Metadata.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.exe.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\vbc.rsp
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\roslyn\VBCSCompiler.exe.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\UnitTestProject1.pdb
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Novell.Directory.Ldap.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Owin.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Oracle.DataAccess.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.pdb
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.dll.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Optimization.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Mvc.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.pdb
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.BL.dll.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.pdb
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.DA.dll.config
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ExcelDataReader.DataSet.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Newtonsoft.Json.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.Cookies.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Security.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\EntityFramework.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.Razor.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Razor.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\System.Web.WebPages.Deployment.xml
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.dll
+E:\SITS WORKING\2019-01-03\Singer\Singer\SITS.SIN.BRS\UnitTestProject1\obj\Debug\UnitTestProject1.pdb

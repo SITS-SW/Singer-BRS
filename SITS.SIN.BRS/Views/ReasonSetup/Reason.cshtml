@@ -1,0 +1,71 @@
+﻿
+@{
+    ViewBag.Title = "Reason";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Reason Setup</strong> </h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" ng-controller="ReasonSetupCtrl" name="ReasonMasterForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Select Reason :</label>
+                <div class="col-sm-4">
+                    <select name="SelectReason" ng-model="SelectedReasonID" ng-options="(x.REASONID+' - '+x.REASON) for x in AllReasonList track by x.ID" class="form-control" ng-change="ReasonIdChange(SelectedReasonID.ID)" required>
+                        <option value="">-- New --</option>
+                    </select>
+                </div>
+
+
+                <label for="input-text" class="col-sm-2 control-label">Reason :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="ReasonTextBox" ng-model="Reason" class="form-control" id="input-text">
+                </div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Email :</label>
+                <div class="col-sm-4">
+                    <input type="checkbox" ng-model="ISEMAIL" name="IsEmailCheckBox">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Active :</label>
+                <div class="col-sm-4">
+                    <input type="checkbox" ng-model="ISACTIVE" name="IsActiveCheckBox">
+                </div>
+            </div>
+
+            <div class="row form-group">
+
+                <label for="input-text" class="col-sm-2 control-label">Note :</label>
+                <div class="col-sm-10">
+                    <textarea name="NoteTextBox" ng-model="Note" maxlength="450" cols="40" rows="5" class="form-control"></textarea>
+                </div>
+            </div>
+
+
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidatAndSavReasonMaster()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+
+
+            </div>
+
+        </div>
+        
+    </form>
+</div>
+<script src="~/Scripts/Component/ReasonSetUp/ReasonSetupCtrl.js"></script>

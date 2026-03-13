@@ -1,0 +1,529 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="ModelStoreContainer" CdmEntityContainer="BRSEntities">
+    <EntitySetMapping Name="TBL_AREAMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_AREAMASTER">
+        <MappingFragment StoreEntitySet="TBL_AREAMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="AREACODE" ColumnName="AREACODE" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_BANKCONTACTPERSON">
+      <EntityTypeMapping TypeName="Model.TBL_BANKCONTACTPERSON">
+        <MappingFragment StoreEntitySet="TBL_BANKCONTACTPERSON">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="TELEPHONENO" ColumnName="TELEPHONENO" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_BANKMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_BANKMASTER">
+        <MappingFragment StoreEntitySet="TBL_BANKMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKCODE" ColumnName="BANKCODE" />
+          <ScalarProperty Name="GLCODE" ColumnName="GLCODE" />
+          <ScalarProperty Name="SHORTNAME" ColumnName="SHORTNAME" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="ACCOUNTNO" ColumnName="ACCOUNTNO" />
+          <ScalarProperty Name="BRANCH" ColumnName="BRANCH" />
+          <ScalarProperty Name="ADDRESS" ColumnName="ADDRESS" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_BANKSLIPMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_BANKSLIPMASTER">
+        <MappingFragment StoreEntitySet="TBL_BANKSLIPMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="STARTNO" ColumnName="STARTNO" />
+          <ScalarProperty Name="ENDNO" ColumnName="ENDNO" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="SITEMASTERID" ColumnName="SITEMASTERID" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_BSUPLOADDETAIL">
+      <EntityTypeMapping TypeName="Model.TBL_BSUPLOADDETAIL">
+        <MappingFragment StoreEntitySet="TBL_BSUPLOADDETAIL">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="RSLPERIODID" ColumnName="RSLPERIODID" />
+          <ScalarProperty Name="UPLOADDATE" ColumnName="UPLOADDATE" />
+          <ScalarProperty Name="TRANSACTIONDATE" ColumnName="TRANSACTIONDATE" />
+          <ScalarProperty Name="DOCUMENTNO" ColumnName="DOCUMENTNO" />
+          <ScalarProperty Name="BRANCH" ColumnName="BRANCH" />
+          <ScalarProperty Name="DESCRIPTION" ColumnName="DESCRIPTION" />
+          <ScalarProperty Name="DEBITAMOUNT" ColumnName="DEBITAMOUNT" />
+          <ScalarProperty Name="CREDITAMOUNT" ColumnName="CREDITAMOUNT" />
+          <ScalarProperty Name="RUNNINGBALANCE" ColumnName="RUNNINGBALANCE" />
+          <ScalarProperty Name="REMARKS01" ColumnName="REMARKS01" />
+          <ScalarProperty Name="REMARKS02" ColumnName="REMARKS02" />
+          <ScalarProperty Name="REMARKS03" ColumnName="REMARKS03" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="MERCHANTMATCHSTATUS" ColumnName="MERCHANTMATCHSTATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_CCSUPLOADDETAIL">
+      <EntityTypeMapping TypeName="Model.TBL_CCSUPLOADDETAIL">
+        <MappingFragment StoreEntitySet="TBL_CCSUPLOADDETAIL">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="FROMDATE" ColumnName="FROMDATE" />
+          <ScalarProperty Name="TODATE" ColumnName="TODATE" />
+          <ScalarProperty Name="POSTDATE" ColumnName="POSTDATE" />
+          <ScalarProperty Name="TRANSACTIONDATE" ColumnName="TRANSACTIONDATE" />
+          <ScalarProperty Name="MERCHANTID" ColumnName="MERCHANTID" />
+          <ScalarProperty Name="MERCHANTNAME" ColumnName="MERCHANTNAME" />
+          <ScalarProperty Name="CARDNUMBERSUFFIX" ColumnName="CARDNUMBERSUFFIX" />
+          <ScalarProperty Name="CARDNUMBER" ColumnName="CARDNUMBER" />
+          <ScalarProperty Name="AUTHENTICATECODE" ColumnName="AUTHENTICATECODE" />
+          <ScalarProperty Name="EXPIREDATE" ColumnName="EXPIREDATE" />
+          <ScalarProperty Name="GROSSAMOUNT" ColumnName="GROSSAMOUNT" />
+          <ScalarProperty Name="COMMISSIONAMOUNT" ColumnName="COMMISSIONAMOUNT" />
+          <ScalarProperty Name="NETAMOUNT" ColumnName="NETAMOUNT" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_COMPANYMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_COMPANYMASTER">
+        <MappingFragment StoreEntitySet="TBL_COMPANYMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BRN" ColumnName="BRN" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="ADDRESS" ColumnName="ADDRESS" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_DISTRICTMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_DISTRICTMASTER">
+        <MappingFragment StoreEntitySet="TBL_DISTRICTMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="DISTRICTCODE" ColumnName="DISTRICTCODE" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_HOLIDAYMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_HOLIDAYMASTER">
+        <MappingFragment StoreEntitySet="TBL_HOLIDAYMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="DATE" ColumnName="DATE" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_MERCHANTIDMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_MERCHANTIDMASTER">
+        <MappingFragment StoreEntitySet="TBL_MERCHANTIDMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="MERCHANTID" ColumnName="MERCHANTID" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="BANKID" ColumnName="BANKID" />
+          <ScalarProperty Name="MACHINETYPEID" ColumnName="MACHINETYPEID" />
+          <ScalarProperty Name="COMMISSIONRATE" ColumnName="COMMISSIONRATE" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_MERCHANTMACHINETYPE">
+      <EntityTypeMapping TypeName="Model.TBL_MERCHANTMACHINETYPE">
+        <MappingFragment StoreEntitySet="TBL_MERCHANTMACHINETYPE">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="TYPENAME" ColumnName="TYPENAME" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_MSUPLOADDETAIL">
+      <EntityTypeMapping TypeName="Model.TBL_MSUPLOADDETAIL">
+        <MappingFragment StoreEntitySet="TBL_MSUPLOADDETAIL">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="FROMDATE" ColumnName="FROMDATE" />
+          <ScalarProperty Name="TODATE" ColumnName="TODATE" />
+          <ScalarProperty Name="POSTDATE" ColumnName="POSTDATE" />
+          <ScalarProperty Name="MERCHANTID" ColumnName="MERCHANTID" />
+          <ScalarProperty Name="BRANCH" ColumnName="BRANCH" />
+          <ScalarProperty Name="DESCRIPTION" ColumnName="DESCRIPTION" />
+          <ScalarProperty Name="DEBITAMOUNT" ColumnName="DEBITAMOUNT" />
+          <ScalarProperty Name="CREDITAMOUNT" ColumnName="CREDITAMOUNT" />
+          <ScalarProperty Name="RUNNINGBALANCE" ColumnName="RUNNINGBALANCE" />
+          <ScalarProperty Name="REMARKS01" ColumnName="REMARKS01" />
+          <ScalarProperty Name="REMARKS02" ColumnName="REMARKS02" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="CREDITCARDMATCHSTATUS" ColumnName="CREDITCARDMATCHSTATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_PAYMENTMODE">
+      <EntityTypeMapping TypeName="Model.TBL_PAYMENTMODE">
+        <MappingFragment StoreEntitySet="TBL_PAYMENTMODE">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="SHORTNAME" ColumnName="SHORTNAME" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_PHYSICALYEARMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_PHYSICALYEARMASTER">
+        <MappingFragment StoreEntitySet="TBL_PHYSICALYEARMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="STARTDATE" ColumnName="STARTDATE" />
+          <ScalarProperty Name="ENDDATE" ColumnName="ENDDATE" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_RECONCILEGLBANKCHANGE">
+      <EntityTypeMapping TypeName="Model.TBL_RECONCILEGLBANKCHANGE">
+        <MappingFragment StoreEntitySet="TBL_RECONCILEGLBANKCHANGE">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="RECONCILEGLDETAILID" ColumnName="RECONCILEGLDETAILID" />
+          <ScalarProperty Name="PREVBANKID" ColumnName="PREVBANKID" />
+          <ScalarProperty Name="CURRENTBANKID" ColumnName="CURRENTBANKID" />
+          <ScalarProperty Name="AMOUNT" ColumnName="AMOUNT" />
+          <ScalarProperty Name="ACCOUNTTYPE" ColumnName="ACCOUNTTYPE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_RECONCILEGLDETAIL">
+      <EntityTypeMapping TypeName="Model.TBL_RECONCILEGLDETAIL">
+        <MappingFragment StoreEntitySet="TBL_RECONCILEGLDETAIL">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="RECONCILEGLSUMMARYID" ColumnName="RECONCILEGLSUMMARYID" />
+          <ScalarProperty Name="DOCUMENTNO" ColumnName="DOCUMENTNO" />
+          <ScalarProperty Name="AMOUNT" ColumnName="AMOUNT" />
+          <ScalarProperty Name="MATCHEDSTATUS" ColumnName="MATCHEDSTATUS" />
+          <ScalarProperty Name="UNDERREMITANCESTATUS" ColumnName="UNDERREMITANCESTATUS" />
+          <ScalarProperty Name="TRANSACTIONBANKID" ColumnName="TRANSACTIONBANKID" />
+          <ScalarProperty Name="REASONID" ColumnName="REASONID" />
+          <ScalarProperty Name="TRANSACTIONPAYMENTMODE" ColumnName="TRANSACTIONPAYMENTMODE" />
+          <ScalarProperty Name="MNUALPUNCHSTATUS" ColumnName="MNUALPUNCHSTATUS" />
+          <ScalarProperty Name="CCOFFLINESTATUS" ColumnName="CCOFFLINESTATUS" />
+          <ScalarProperty Name="ACCOUNTTYPE" ColumnName="ACCOUNTTYPE" />
+          <ScalarProperty Name="ISSUEDCHEQUESTATUS" ColumnName="ISSUEDCHEQUESTATUS" />
+          <ScalarProperty Name="HEADOFFICEDEPOSITSTATUS" ColumnName="HEADOFFICEDEPOSITSTATUS" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="TRANSACTIONMATCHEDDATE" ColumnName="TRANSACTIONMATCHEDDATE" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_RECONCILEGLHISTORY">
+      <EntityTypeMapping TypeName="Model.TBL_RECONCILEGLHISTORY">
+        <MappingFragment StoreEntitySet="TBL_RECONCILEGLHISTORY">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="RECONCILEGLDETAILID" ColumnName="RECONCILEGLDETAILID" />
+          <ScalarProperty Name="DOCUMENTNO" ColumnName="DOCUMENTNO" />
+          <ScalarProperty Name="AMOUNT" ColumnName="AMOUNT" />
+          <ScalarProperty Name="MATCHEDSTATUS" ColumnName="MATCHEDSTATUS" />
+          <ScalarProperty Name="UNDERREMITANCESTATUS" ColumnName="UNDERREMITANCESTATUS" />
+          <ScalarProperty Name="TRANSACTIONBANKID" ColumnName="TRANSACTIONBANKID" />
+          <ScalarProperty Name="REASONID" ColumnName="REASONID" />
+          <ScalarProperty Name="TRANSACTIONPAYMENTMODE" ColumnName="TRANSACTIONPAYMENTMODE" />
+          <ScalarProperty Name="MANUALPUNCHSTATUS" ColumnName="MANUALPUNCHSTATUS" />
+          <ScalarProperty Name="CCOFFLINESTATUS" ColumnName="CCOFFLINESTATUS" />
+          <ScalarProperty Name="ACCOUNTTYPE" ColumnName="ACCOUNTTYPE" />
+          <ScalarProperty Name="ISSUEDCHEQUESTATUS" ColumnName="ISSUEDCHEQUESTATUS" />
+          <ScalarProperty Name="HEADOFFICEDEPOSITSTATUS" ColumnName="HEADOFFICEDEPOSITSTATUS" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_RECONCILEGLSUMMARY">
+      <EntityTypeMapping TypeName="Model.TBL_RECONCILEGLSUMMARY">
+        <MappingFragment StoreEntitySet="TBL_RECONCILEGLSUMMARY">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="RSLPERIODID" ColumnName="RSLPERIODID" />
+          <ScalarProperty Name="PAYMENTMODEID" ColumnName="PAYMENTMODEID" />
+          <ScalarProperty Name="BANKBALANCE" ColumnName="BANKBALANCE" />
+          <ScalarProperty Name="RECONCILATIONDATE" ColumnName="RECONCILATIONDATE" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_RECONSILATIONRESERVEDETAIL">
+      <EntityTypeMapping TypeName="Model.TBL_RECONSILATIONRESERVEDETAIL">
+        <MappingFragment StoreEntitySet="TBL_RECONSILATIONRESERVEDETAIL">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKID" ColumnName="BANKID" />
+          <ScalarProperty Name="SITEID" ColumnName="SITEID" />
+          <ScalarProperty Name="MODEID" ColumnName="MODEID" />
+          <ScalarProperty Name="RSLPERIODID" ColumnName="RSLPERIODID" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_RSLPERIODMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_RSLPERIODMASTER">
+        <MappingFragment StoreEntitySet="TBL_RSLPERIODMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="PHYSICALYEARID" ColumnName="PHYSICALYEARID" />
+          <ScalarProperty Name="STARTDATE" ColumnName="STARTDATE" />
+          <ScalarProperty Name="ENDDATE" ColumnName="ENDDATE" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_SITEMASTER">
+      <EntityTypeMapping TypeName="Model.TBL_SITEMASTER">
+        <MappingFragment StoreEntitySet="TBL_SITEMASTER">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="SITECODE" ColumnName="SITECODE" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="AREAID" ColumnName="AREAID" />
+          <ScalarProperty Name="DISTRICTID" ColumnName="DISTRICTID" />
+          <ScalarProperty Name="BRANCHMEMAIL" ColumnName="BRANCHMEMAIL" />
+          <ScalarProperty Name="DISTRICTMEMAIL" ColumnName="DISTRICTMEMAIL" />
+          <ScalarProperty Name="AREAMEMAIL" ColumnName="AREAMEMAIL" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_SYSTEMFREEZINGDETAIL">
+      <EntityTypeMapping TypeName="Model.TBL_SYSTEMFREEZINGDETAIL">
+        <MappingFragment StoreEntitySet="TBL_SYSTEMFREEZINGDETAIL">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="BANKID" ColumnName="BANKID" />
+          <ScalarProperty Name="MODEID" ColumnName="MODEID" />
+          <ScalarProperty Name="RSLPERIODID" ColumnName="RSLPERIODID" />
+          <ScalarProperty Name="FREEZDATE" ColumnName="FREEZDATE" />
+          <ScalarProperty Name="DEPARTMENT" ColumnName="DEPARTMENT" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="POINO" ColumnName="POINO" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_TRANSACTIONBOOKING">
+      <EntityTypeMapping TypeName="Model.TBL_TRANSACTIONBOOKING">
+        <MappingFragment StoreEntitySet="TBL_TRANSACTIONBOOKING">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="TRANSACTIONDATE" ColumnName="TRANSACTIONDATE" />
+          <ScalarProperty Name="BANKID" ColumnName="BANKID" />
+          <ScalarProperty Name="DOCUMENTNO" ColumnName="DOCUMENTNO" />
+          <ScalarProperty Name="REMARK" ColumnName="REMARK" />
+          <ScalarProperty Name="AMOUNT" ColumnName="AMOUNT" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="POINO" ColumnName="POINO" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_UNDERREMITANCEREASON">
+      <EntityTypeMapping TypeName="Model.TBL_UNDERREMITANCEREASON">
+        <MappingFragment StoreEntitySet="TBL_UNDERREMITANCEREASON">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="REASONID" ColumnName="REASONID" />
+          <ScalarProperty Name="REASON" ColumnName="REASON" />
+          <ScalarProperty Name="ISEMAIL" ColumnName="ISEMAIL" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBL_USERBANKACCESS">
+      <EntityTypeMapping TypeName="Model.TBL_USERBANKACCESS">
+        <MappingFragment StoreEntitySet="TBL_USERBANKACCESS">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="DEPARTMENT" ColumnName="DEPARTMENT" />
+          <ScalarProperty Name="BANKMASTERID" ColumnName="BANKMASTERID" />
+          <ScalarProperty Name="NOTE" ColumnName="NOTE" />
+          <ScalarProperty Name="ISACTIVE" ColumnName="ISACTIVE" />
+          <ScalarProperty Name="CREATEDBY" ColumnName="CREATEDBY" />
+          <ScalarProperty Name="CREATEDDATETIME" ColumnName="CREATEDDATETIME" />
+          <ScalarProperty Name="CREATEDLOCATION" ColumnName="CREATEDLOCATION" />
+          <ScalarProperty Name="MODIFIEDBY" ColumnName="MODIFIEDBY" />
+          <ScalarProperty Name="MODIFIEDDATETIME" ColumnName="MODIFIEDDATETIME" />
+          <ScalarProperty Name="MODIFIEDLOCATION" ColumnName="MODIFIEDLOCATION" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

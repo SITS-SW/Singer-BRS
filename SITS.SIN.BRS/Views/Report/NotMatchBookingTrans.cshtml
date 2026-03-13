@@ -1,0 +1,103 @@
+﻿@using ReportViewerForMvc
+@model SITS.SIN.BRS.Models.NotMatchedBookingTrans
+@{
+    ViewBag.Title = "NotMatchBookingTrans";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+ 
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Not Matched Booking Transactions Report</strong></h2>
+    </div>
+
+    <div class="form-horizontal" ng-controller="report" name="" data-ng-init="init(@Model.bank)" role="form">
+        <div class="widget-content padding">
+
+            @using (Html.BeginForm("NotMatchBookingTrans", "Report", FormMethod.Post, new { role = "form" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Date From :</label>
+
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+
+                            <input class="form-control" value="@string.Format("{0:yyyy-MM-dd}", Model.fromDate)" name="fromDate" id="fromDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                        </datepicker>
+                    </div>
+                    <label for="input-text" class="col-sm-2 control-label">Date To :</label>
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+
+                            <input class="form-control" value="@string.Format("{0:yyyy-MM-dd}", Model.toDate)" name="toDate" id="toDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                        </datepicker>
+                    </div>
+                </div>
+
+                <div class="form-group"> 
+                    <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                    <div class="col-sm-4">
+
+                        <select ng-model="SelectedBank" name="bank" ng-options="x.NAME + ' - ' + x.GLCODE for x in listbankAccount track by x.ID" class="form-control">
+                            <option value="">All</option>
+
+
+                        </select>
+                    </div>
+                    <label for="input-text" class="col-sm-2 control-label">Statement :</label>
+
+                    <div class="col-sm-4">
+                        <select data-ng-init="loadType(@Model.Statement)" ng-model="StatementDropDown" name="Statement" ng-options="x.Value for x in Statements track by x.Id" class="form-control" required>
+                            <option value="">--Select Statement--</option>
+                        </select>
+                    </div>
+                </div>
+                 
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Booked Location :</label>
+
+                    <div class="col-sm-4">
+                        
+                        <select data-ng-init="loadType(@Model.BookedLocation)" ng-model="BookedLocationDropDown" name="BookedLocation" ng-options="x.Value for x in BookedLocations track by x.Id" class="form-control" required>
+                            <option value="">--Booked Location--</option>
+                        </select>
+                    </div>
+                    <label for="input-text" class="col-sm-2 control-label">Booked User</label>
+                    <div class="col-sm-4">
+                        <select name="SelectedUser" ng-model="SelectedUser" ng-options="(x.UID) for x in listUserList track by x.UID" class="form-control" ng-change="GetBankAccesDetByUser(SelectedUser.UID)">
+                            <option value="">All</option>
+                        </select>
+                    </div> 
+                </div>
+                 
+                <div class="form-group"> 
+                    <div class="col-sm-4 pull-right">
+
+                        <input class="btn btn-blue-2" value="Get Report" type="submit" name="Search" />
+                    </div>
+                </div>
+
+
+
+
+
+
+                <div class="form-group">
+                    <div class="col-sm-12">
+                        @Html.ReportViewer(ViewBag.ReportViewer as Microsoft.Reporting.WebForms.ReportViewer)
+                    </div>
+                </div>
+                <div class="clearfix" />
+
+            }
+
+        </div>
+    </div>
+
+</div>
+
+
+
+<script src="~/Scripts/Component/Report/Report.js"></script>

@@ -1,0 +1,306 @@
+﻿
+@{
+    ViewBag.Title = "BankMaster";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Bank Master </strong> </h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" ng-controller="BankMasterCtrl" name="BankMasterForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank Code :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="bankCodeTextBox" ng-model="BankCode" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="bankNameTextBox" ng-model="BankName" class="form-control" id="input-text">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">GL Code :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="bShortCodeTextBox" ng-model="BShortCode" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Short Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="bShortNameTextBox" ng-model="BShortName" class="form-control" id="input-text">
+                </div>
+
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Cash Book Code :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="GlCodeTextBox" ng-model="GLCode" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Account No :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="AccountNoTextBox" ng-model="AccountNo" class="form-control" id="input-text">
+                </div>
+            </div>
+            <div class="row form-group">
+                <label for="input-text" class="col-sm-2 control-label">Branch :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="branchTextBox" ng-model="Branch" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Address :</label>
+                <div class="col-sm-4"><textarea name="AddressTextBox" ng-model="Address" maxlength="450" cols="40" rows="5" class="form-control"></textarea></div>
+
+            </div>
+            <div class="row form-group">
+                <label for="input-text" class="col-sm-2 control-label">Is HP Account :</label>
+                <div class="col-sm-4">
+                    <input type="checkbox" ng-model="ISHPACC" name="IsActiveCheckBox">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Active :</label>
+                <div class="col-sm-4">
+                    <input type="checkbox" ng-model="ISACTIVE" name="IsActiveCheckBox">
+                </div>
+            </div>
+            <div class="row form-group">
+                <label for="input-text" class="col-sm-2 control-label">Note :</label>
+                <div class="col-sm-4"><textarea name="noteTextBox" ng-model="Note" maxlength="450" cols="40" rows="5" class="form-control"></textarea></div>
+               
+            </div>
+
+            <div class="widget-header transparent">
+                <h2>Contact Person Details </h2>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Purpose :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="purposeTextBox" ng-model="Purpose" class="form-control" id="input-text">
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Name :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="cpNameTextBox" ng-model="CPName" class="form-control" id="input-text">
+                </div>
+
+            </div>
+
+            @*"/^[\s()+-]*([0-9][\s()+-]*){6,20}$/"*@
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Contact No :</label>
+                <div class="col-sm-4">
+                    <input type="text" name="CPTelephoneTextBox" ng-model="CPTelephoneNo" class="form-control" ng-pattern="/^[ ()+]*([0-9][ ()+]*){10}$/" id="input-text">
+                    <span class="error" style="color:red" ng-show="BankMasterForm.CPTelephoneTextBox.$error.pattern">* Please enter valid contact no</span>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Email :</label>
+                <div class="col-sm-4">
+                    <input type="email" name="cpEmailTextBox" ng-model="cpEmail" class="form-control" id="input-text">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.cpEmailTextBox.$valid">* Please enter valid Email address</span>
+                </div>
+
+            </div>
+            <div class="row form-group" ng-show="EmployeeType == 'Admin'">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidateAndAddCP()" ng-disabled="Submitted">Add</a>
+                </div>
+            </div>
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Contact Persons List</div>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table id="ContactPersonsTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th ng-show="EmployeeType == 'Admin'"></th>
+                                        <th>Purpose</th>
+                                        <th>Name</th>
+                                        <th>Contact No</th>
+                                        <th>Email</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr ng-repeat="x in ContactPersonList">
+                                        <td ng-show="EmployeeType == 'Admin'"><a href="" ng-click="RemoveContactPerson($index)">Remove</a></td>
+                                        <td>{{x.NOTE}}</td>
+                                        <td>{{x.NAME}}</td>
+                                        <td>{{ x.TELEPHONENO}}</td>
+                                        <td>{{x.EMAIL}}</td>
+
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget-header transparent">
+                <h2>Interest Free Details </h2>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Interest Free Months : <label style="color:red">*</label></label>
+                <div class="col-sm-4">
+                    <select name="selectbank" ng-model="SelectedMonth" ng-options="x.MONTHS for x in MonthList track by x.ID" class="form-control" ng-change="BankChange()" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Singer Plus Own Card Rate :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="SPOCRate" ng-model="SPOCRate" class="form-control" id="SPOCRate" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.SPOCRate.$valid">Please enter valid amount</span>
+                </div>
+
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Singer Mega Other Card Rate :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="SMOTCRate" ng-model="SMOTCRate" class="form-control" id="SMOTCRate" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.SMOTCRate.$valid">Please enter valid amount</span>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Singer Plus Other Card Rate :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="SPOTCRate" ng-model="SPOTCRate" class="form-control" id="SPOTCRate" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.SPOTCRate.$valid">Please enter valid amount</span>
+                </div>
+
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Singer Homes Own Card Rate :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="SHOCRate" ng-model="SHOCRate" class="form-control" id="   " maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.SHOCRate.$valid">Please enter valid amount</span>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Singer Homes Other Card Rate :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="SHOTCRate" ng-model="SHOTCRate" class="form-control" id="SHOTCRate" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.SHOTCRate.$valid">Please enter valid amount</span>
+                </div>
+
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Singer Mega Own Card Rate :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="SMOCRate" ng-model="SMOCRate" class="form-control" id="SMOCRate" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" style="color:red" ng-show="!BankMasterForm.SMOCRate.$valid">Please enter valid amount</span>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Start Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input ng-model="StartDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                    </datepicker>
+                </div>
+            </div>
+
+
+
+            <div class="row form-group" ng-show="EmployeeType == 'Admin'">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidateAndAddInterest()" ng-disabled="Submitted">Add</a>
+                </div>
+            </div>
+
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Interest Free Detail List</div>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table id="ContactPersonsTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th>Interest Free Months</th>
+                                        <th>Singer Plus Own Card Rate</th>
+                                        <th>Singer Mega Other Card Rate</th>
+                                        <th>Singer Plus Other Card Rate</th>
+                                        <th>Singer Homes Own Card Rate</th>
+                                        <th>Singer Homes Other Card Rate</th>
+                                        <th>Singer Mega Own Card Rate</th>
+                                        <th>From Date</th>
+                                        <th>TO Date</th>
+                                        <th></th>
+
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr ng-repeat="x in InterestFreeList">
+                                        <td>{{x.INFREEMONTHS}}</td>
+                                        <td>{{x.SPOCRATE}}</td>
+                                        <td>{{x.SMOTCRATE}}</td>
+                                        <td>{{x.SPOTCRATE}}</td>
+                                        <td>{{x.SHOCRATE}}</td>
+                                        <td>{{x.SHOTCRATE}}</td>
+                                        <td>{{x.SMOCRATE}}</td>
+                                        <td>{{x.STARTDATE}}</td>
+                                        <td>{{x.ENDDATE}}</td>
+                                        <td><a href="" ng-click="RemoveInFeeMonth($index)" ng-show="x.ENDDATE=='9999-12-31'">Remove</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row form-group" ng-show="EmployeeType == 'Admin'">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ValidateAndSaveBankMaster()" ng-disabled="Submitted">Save</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+
+
+            </div>
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Bank Master List</div>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table id="BankMasterTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>Bank Code</th>
+                                        <th>Name</th>
+                                        <th>Branch</th>
+                                        <th>Cash Book Code</th>
+                                        <th>Account No</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tfoot>
+                                    <tr>
+                                        <th></th>
+                                        <th>Bank Code</th>
+                                        <th>Name</th>
+                                        <th>Branch</th>
+                                        <th>Cash Book Code</th>
+                                        <th>Account No</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </tfoot>
+                                <tbody>
+                                    <tr ng-repeat="x in AllBankMasterList">
+                                        <td><a href="" ng-click="GetBankDetailById(x.ID)">Select</a></td>
+                                        <td>{{x.BANKCODE}}</td>
+                                        <td>{{ x.NAME}}</td>
+                                        <td>{{x.BRANCH}}</td>
+                                        <td>{{x.GLCODE}}</td>
+                                        <td>{{x.ACCOUNTNO}}</td>
+                                        <td>{{x.ISACTIVE === 1 ? "Active" : "Inactive"}}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+<script src="~/Scripts/Component/BankMaster/BankMasterCtrl.js"></script>

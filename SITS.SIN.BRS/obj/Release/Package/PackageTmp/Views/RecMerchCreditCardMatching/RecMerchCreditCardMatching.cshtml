@@ -1,0 +1,214 @@
+﻿
+@{
+    ViewBag.Title = "RecMerchCreditCardMatching";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Reconcile StartUp - Merchant/CreditCard Statement Matching</strong></h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" name="BankMerchantMatchForm" role="form" ng-controller="RecMerchantCCMatchingCtrl" data-ng-init="init()">
+        <div class="widget-content padding">
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading"></div>
+                <div class="panel-body">
+                    <div class="form-group">
+                        <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                        <div class="col-sm-4">
+                            <select name="SelectBank" ng-model="SelectedBank" ng-disabled="disableParam" ng-options="(x.NAME+' - '+x.GLCODE) for x in listbankAccount track by x.ID" class="form-control" id="bankID">
+                                <option value="">-- Select Bank --</option>
+                            </select>
+                        </div>
+                        <label for="input-text" class="col-sm-2 control-label"> Transaction Type</label>
+                        <div class="col-sm-4">
+                            <select name="SelectMatchUnMatch" ng-model="SelectedMatchStatus" ng-disabled="disableParam" ng-options="x.StatusDesc for x in listMatchStatus track by x.ID" class="form-control" id="MatchUnMatch" ng-change="TnxTypeChange(SelectedMatchStatus.ID)">
+                                <option value="">-- Select Status --</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="input-text" class="col-sm-2 control-label">Reconcile FromDate :</label>
+                        <div class="col-sm-4" ng-disabled="disableParam">
+                            <datepicker date-format="yyyy-MM-dd" ng-disabled="disableParam">
+                                <input type="text" ng-model="RecFromDate" name="RecFromDate" ng-disabled="disableParam" id="RecFromDate" readonly="readonly" placeholder="YYYY-MM-DD">
+                            </datepicker>
+                        </div>
+                        <label class="col-sm-2 control-label">Reconcile ToDate</label>
+                        <div class="col-sm-4" ng-disabled="disableParam">
+                            <datepicker date-format="yyyy-MM-dd" ng-disabled="disableParam">
+                                <input type="text" ng-model="RecToDate" name="RecToDate" id="RecToDate" readonly="readonly" ng-disabled="disableParam" placeholder="YYYY-MM-DD">
+                            </datepicker>
+
+                        </div>
+                    </div>
+                    <div class="clearfix">&nbsp;</div>
+                    <div class="form-group">
+                        <label for="input-text" class="col-sm-2 control-label"></label>
+                        <div class="col-sm-6">
+                            <span class="alert alert-danger alert-dismissible" ng-show="submitted">Data Processing. Please Wait....</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="col-sm-1 pull-right" ng-swipe-left="">
+                            <a class="btn btn-blue-2" href="#" ng-click="ClearButtonClicked()" ng-disabled="submitted">Clear</a>
+                        </div>
+                        <div class="col-sm-1 pull-right">
+                            <a class="btn btn-blue-1" href="#" ng-click="ValidateAndProcess()"ng-disabled="DisableProcess || submitted ">Process</a>
+                        </div>
+                        <div class="col-sm-1 pull-right">
+                            <a class="btn btn-blue-2" href="#" ng-click="ValidatAndGetMatchUnmatchData()" ng-disabled="submitted">Reserve</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading"></div>
+                <div class="panel-body">
+                    <div class="row form-group">
+                        <div class="col-lg-12">
+                            <table id="TransactionMatchingTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>Transaction Date</th>
+                                        <th>Merchant ID</th>
+                                        <th>Amount</th>
+                                        <th>Action</th>
+                                        <th>Credit Card Details</th>
+
+                                    </tr>
+                                </thead>
+                                <tfoot>
+                                    <tr>
+                                        <th></th>
+                                        <th>Transaction Date</th>
+                                        <th>Merchant ID</th>
+                                        <th>Amount</th>
+                                        <th>Action</th>
+                                        <th>Credit Card Details</th>
+                                    </tr>
+                                </tfoot>
+                                <tbody>
+                                    <tr ng-repeat="x in RecMatchUnmatchTnxList ">
+                                        <td>
+                                            <div ng-show="x.TblMerchantCCStatement.DisplayStatus == 1">
+                                                <input type="checkbox" ng-model="x.IsSelected" />
+                                            </div>
+                                            <div ng-show="x.TblMerchantCCStatement.DisplayStatus == 0">
+                                                <span></span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div ng-show="x.TblMerchantCCStatement.DisplayStatus == 1">
+                                                {{x.TblMerchantCCStatement.CCTnxDate.slice(6,-2) | date:'dd-MMM-yyyy'}}
+                                            </div>
+                                            <div ng-show="x.TblMerchantCCStatement.DisplayStatus == 0">
+                                                <span></span>
+                                            </div>
+                                        </td>
+                                        <td>{{x.TblMerchantCCStatement.CCMerchantID}}</td>
+                                        <td>{{x.TblMerchantCCStatement.CCAmountStr}}</td>
+                                        <td>
+                                            <div ng-show="x.TblMerchantCCStatement.DisplayStatus == 1">
+                                                <a class="btn btn-blue-1" href="#" ng-show="x.TblMerchantCCStatement.MatchStatus == 1015 || x.TblMerchantCCStatement.MatchStatus == 1030" ng-click="UnmatchClick($index)">Unmatch</a>
+                                                <a class="btn btn-red-1" href="#" data-toggle="modal" data-target="#TransactionModel" ng-show="x.TblMerchantCCStatement.MatchStatus == 1020 || x.TblMerchantCCStatement.MatchStatus == 1025 " ng-click="FindClick($index)">Find   </a>
+                                            </div>
+                                            <div ng-show="x.TblMerchantCCStatement.DisplayStatus == 0">
+                                                <span></span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <table>
+                                                <tr ng-repeat="y in x.TblMerchantStatement">
+                                                    <td width="">
+                                                        {{y.MerchantTnxDate.slice(6,-2) | date:'dd-MMM-yyyy'}}
+                                                    </td>
+                                                    <td>{{y.MerchantID}}</td>
+                                                    <td>{{y.MerchantAmount}}</td>
+                                                </tr>
+                                            </table>
+                                        </td>
+
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="clearfix">&nbsp;</div>
+                </div>
+            </div>
+        </div>
+        <div id="TransactionModel" class="modal fade" ng-init="status = true" role="dialog">
+            <div class="modal-dialog">
+                <!-- Modal content-->
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Transaction List</h4>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row form-group">
+                            <div class="col-md-12">
+                                <table id="TransactionDataTable" class="zui-table" cellspacing="0" width="100%" datatable="ng" dt-options="options">
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th>Document No</th>
+                                            <th>Value</th>
+                                            <th>Transaction Date</th>
+                                        </tr>
+                                    </thead>
+                                    <tfoot>
+                                        <tr>
+                                            <th></th>
+                                            <th>Document No</th>
+                                            <th>Value</th>
+                                            <th>Transaction Date</th>
+                                        </tr>
+                                    </tfoot>
+                                    <tbody>
+                                        <tr ng-repeat="x in listFinalUnmatchTnx">
+                                            <td><input type="checkbox" ng-model="x.IsSuggestSelected" ng-change="ChangeIsSelected()" /></td>
+                                            <td> {{x.MerchantID}}</td>
+                                            <td>{{x.MerchantAmount}}</td>
+                                            <td>{{x.MerchantTnxDate.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="modal-footer">
+                        <div class="row form-group">
+                            <label for="input-text" class="col-md-3 control-label">Total Amount :</label>
+                            <div class="col-md-4">
+                                <input type="text" name="totalAmount" ng-model='SelectedTotalAmount | number' class="form-control" id="input-text" ng-readonly="true">
+                            </div>
+                            <div class="col-md-2">
+                                <a class="btn btn-blue-1" href="#" ng-click="ValidateAndProcessManualMatch()">Match</a>
+                            </div>
+                            <div class="col-md-2">
+                                <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+                            </div>
+                            <div class="col-md-1">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </form>
+</div>
+
+<script src="~/Scripts/Component/RecMerchantCCMatching/RecMerchantCCMatchingCtrl.js?111"></script>

@@ -1,0 +1,216 @@
+﻿
+@{
+    ViewBag.Title = "HPIFSSent";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>HP Report Generation for IFS</strong> </h2>
+    </div>
+    <form class="form-horizontal" ng-controller="HPIFSSentCtrl" name="OverSixMonthBatchForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                <div class="col-sm-4">
+                    <select name="SelectBank" ng-model="SelectedAccount" ng-options="(x.NAME+' - '+x.GLCODE) for x in ActiveBankList track by x.ID" class="form-control">
+                        <option value="">-- Select Bank --</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">From Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input type="text" ng-model="StartDate" name="fromdate" id="fromdate" readonly="readonly" placeholder="YYYY-MM-DD">
+                    </datepicker>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">To Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input type="text" ng-model="EndDate" name="toDate" id="toDate" readonly="readonly" placeholder="YYYY-MM-DD">
+                    </datepicker>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label"></label>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="ProcessShow">Data Retrieving. Please Wait....</span>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-2 pull-right" ng-swipe-right="">
+                    <a class="btn btn-blue-1" href="#" ng-click="ValidateAndResreve()" ng-disabled="Submitted">Search</a>
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearButtonClicked()" ng-disabled="Submitted">Clear</a>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-12">
+                    <div class="panel panel-success" style="margin-top: 10px;">
+                        <div class="panel-heading">Transactions</div>
+                        <div class="panel-body">
+                            <div class="row  form-group">
+                                <div class="col-md-12">
+                                    <table id="SiteDetailsTable" style="font-size:small" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                        <thead>
+                                            <tr>
+                                                <th></th>
+                                                <th>Booking No</th>
+                                                <th>Booking Date</th>
+                                                <th>Amount</th>
+                                                <th>Booked User</th>
+                                                <th>Remark</th>
+                                                <th>Status</th>
+                                                <th>Details</th>
+                                            </tr>
+                                        </thead>
+                                        <tfoot>
+                                            <tr>
+                                                <th></th>
+                                                <th>Booking No</th>
+                                                <th>Booking Date</th>
+                                                <th>Amount</th>
+                                                <th>Booked User</th>
+                                                <th>Remark</th>
+                                                <th>Status</th>
+                                                <th>Details</th>
+                                            </tr>
+                                        </tfoot>
+                                        <tbody>
+                                            <tr ng-repeat="x in TransactionMatchingEntityList">
+                                                <td><input type="checkbox" ng-model="x.IsSelected" /></td>
+                                                <td>{{x.BOOKINGNO}}</td>
+                                                <td>{{x.BOOKEDDATE.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+                                                <td>{{x.TOTALAMOUNT}}</td>
+                                                <td>{{x.CREATEDBY}}</td>
+                                                <td>{{x.REMARK}}</td>
+                                                <td>{{x.STATUS}}</td>
+                                                <td><a class="btn btn-red-1" href="#" ng-click="ViewClick($index)" data-toggle="modal" data-target="#TransactionModel">View</a></td>
+
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row form-group">
+                <div class="col-sm-9 " ng-swipe-right="true">
+                   
+                </div>
+                <div class="col-2 pull-right" ng-swipe-right="true">
+                    <a class="btn btn-blue-1" href="#" ng-click="ValidateAndSent()" ng-show="visibleSend" ng-disabled="Submitted">Send to IFS</a>
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearAllButtonClicked()" ng-disabled="Submitted">Clear</a>
+                </div>
+            </div>
+
+            <div id="BatchExportModel" class="modal fade" role="dialog">
+
+                <div class="modal-dialog" style="width:1000px;">
+
+                    <!-- Modal content-->
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title">Batch Export !</h4>
+                        </div>
+                        <div class="modal-body">
+
+                            <div class="row form-group">
+                                <div class="col-md-12">
+                                    <div ui-grid="BatchExportDetailOptions" ui-grid-selection ui-grid-exporter class="grid"></div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="modal-footer">
+                            <div class="row form-group">
+                                <div class="col-md-10"></div>
+
+                                <div class="col-md-2">
+
+                                    <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div id="TransactionModel" class="modal fade" role="form">
+                <div class="modal-dialog">
+                    <!-- Modal content-->
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title">Transaction List</h4>
+                        </div>
+                        <div class="modal-body" style="width='100%'">
+                            <div class="row form-group">
+                                <div class="col-md-12">
+                                    <table id="TransactionDataTable" class="zui-table" cellspacing="0" width="100%" datatable="ng" dt-options="options">
+                                        <thead>
+                                            <tr>
+                                                <th>Acc No</th>
+                                                <th>Amount</th>
+                                                <th>Customer</th>
+                                                <th>Booking No</th>
+                                                <th>Date</th>
+                                                <th>Type</th>
+                                            </tr>
+                                        </thead>
+                                        <tfoot>
+                                            <tr>
+                                                <th>Acc No</th>
+                                                <th>Amount</th>
+                                                <th>Customer</th>
+                                                <th>Booking No</th>
+                                                <th>Date</th>
+                                                <th>Type</th>
+                                            </tr>
+                                        </tfoot>
+                                        <tbody>
+                                            <tr ng-repeat="x in PendingBatchDetailList">
+
+
+                                                <td> {{x.ORIGACCNO}}</td>
+                                                <td>{{x.AMOUNT}}</td>
+                                                <td>{{x.CUSTOMERID}}</td>
+                                                <td>{{x.BOOKINGNO}}</td>
+                                                <td>{{x.BOOKEDDATE.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+                                                <td>{{x.TYPE}}</td>
+
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="modal-footer">
+                            <div class="row form-group">
+                                <div class="col-md-10"></div>
+
+                                <div class="col-md-2">
+
+                                    <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    </form>
+</div>
+
+
+<script src="~/Scripts/Component/HPIFSSent/HPIFSSentCtrl.js"></script>

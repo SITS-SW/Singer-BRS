@@ -1,0 +1,100 @@
+﻿@using ReportViewerForMvc
+@model SITS.SIN.BRS.Models.TransWithoutProofImages
+@{
+    ViewBag.Title = "TransWithoutProfImages";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Transactions without proof images</strong></h2>
+    </div>
+
+    <div class="form-horizontal" ng-controller="report" name="" data-ng-init="init(@Model.site)" role="form">
+        <div class="widget-content padding">
+
+            @using (Html.BeginForm("TransWithoutProfImages", "Report", FormMethod.Post, new { role = "form" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Date From :</label>
+
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+
+                            <input class="form-control" value="@string.Format("{0:yyyy-MM-dd}", Model.fromDate)" name="fromDate" id="fromDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" required />
+                        </datepicker>
+                    </div>
+                    <label for="input-text" class="col-sm-2 control-label">Date To :</label>
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+
+                            <input class="form-control" value="@string.Format("{0:yyyy-MM-dd}", Model.toDate)" name="toDate" id="toDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" required />
+                        </datepicker>
+                    </div>
+                </div>
+
+
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Payment Mode :</label>
+                    <div class="col-sm-4">
+
+                        <select data-ng-init="loadPaymentMode(@Model.mode)" ng-model="SelectPaymentMode" name="mode" id="searchText" ng-options="x.NAME for x in listPaymentMode track by x.ID" class="form-control">
+                            <option value="">All</option>
+
+
+                        </select>
+                    </div>
+
+                    <label for="input-text" class="col-sm-2 control-label">Site :</label>
+                    <div class="col-sm-4">
+
+                        <select data-ng-init="loadSBSite(@Model.site)" ng-model="SelectedSite" name="site" ng-options="(x.SITECODE+' - '+x.NAME) for x in ActiveSiteList track by x.ID" class="form-control">
+                            <option value="">All</option>
+                        </select>
+                    </div>
+
+
+                </div>
+
+
+                <div class="form-group">
+                    <div class="col-sm-10 pull-right">
+
+                        <input class="btn btn-blue-2" value="Get Report" type="submit" name="Search" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="col-sm-12">
+                        @Html.ReportViewer(ViewBag.ReportViewer as Microsoft.Reporting.WebForms.ReportViewer)
+                    </div>
+                </div>
+                <br /><br /><br />
+                <div class="clearfix" />
+
+            }
+        </div>
+    </div>
+
+</div>
+
+<script src="~/Scripts/Component/Report/Report.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,79 @@
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_Working\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Projects\Singer\Singer\New Working Source\UpdatedSorce\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+D:\Development\SINGER4\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+D:\Development\SINGER4\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+D:\Development\SINGER4\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojAssemblyReference.cache
+D:\Development\SINGER4\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csproj.CoreCompileInputs.cache
+D:\Development\SINGER4\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+D:\Development\SINGER4\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojAssemblyReference.cache
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csproj.CoreCompileInputs.cache
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\test new\Singer frm 35\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojAssemblyReference.cache
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csproj.CoreCompileInputs.cache
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer Working New\Singer\SITS.SIN.BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojAssemblyReference.cache
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csproj.CoreCompileInputs.cache
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+F:\Development\Singer_working_new\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer Code\Singer Code\Singer SCD 38\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 11-23\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer 2-15\Singer new 215\Singer(16-may-2023)\Singer\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojAssemblyReference.cache
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csproj.CoreCompileInputs.cache
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+C:\Projects\BRS DEV\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\BRSNew\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\SITS WORKING\BRS10_31\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\Singer-BRS\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\BRS Latest\Singer-BRS\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.Utility\bin\Release\SITS.SIN.BRS.Utility.pdb
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.csprojResolveAssemblyReference.cache
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.dll
+E:\Kasun\BRS Latest\Singer-BRS-New\SITS.SIN.BRS.Utility\obj\Release\SITS.SIN.BRS.Utility.pdb
