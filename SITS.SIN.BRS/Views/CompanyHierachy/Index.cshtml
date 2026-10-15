@@ -1,0 +1,228 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@*<link href="~/Content/bootstrap-treeview.css" rel="stylesheet" />*@
+
+
+@*<script src="~/Scripts/bootstrap-treeview.js"></script>*@
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Company Hierachy</strong></h2>
+    </div>
+
+    <div class="form-horizontal" ng-controller="BranchHierachy" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <div class="col-md-6">
+                    <img src="~/Content/assets/img/chasing_arrow.gif" id="loading" />
+                    <div id="default-tree"></div>
+                </div>
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Branch Manager</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Branch Manager" name="manager" ng-model="manager">
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Branch Email </label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Email Address" name="email" ng-model="email">
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Branch Contact No1</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="tp1" ng-model="tp1">
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Branch Contact No2</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="tp2" ng-model="tp2">
+                            </div>
+                        </div>
+
+                        <div class="clearfix">&nbsp;</div>
+
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Branch Address</label>
+                            <div class="col-md-9">
+                                <textarea type="text" class="form-control" placeholder="Enter Branch Address" id="address" name="address" ng-model="address"></textarea>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Remarks</label>
+                            <div class="col-md-9">
+                                <textarea type="text" class="form-control" placeholder="Enter Your Remarks" name="remark" ng-model="remark" id="remark"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">DM Name</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Branch Manager" name="Dmmanager" ng-model="Dmmanager" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">DM Email </label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Email Address" name="Dmemail" ng-model="Dmemail" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">DM Contact No1</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="Dmtp1" ng-model="Dmtp1" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">DM Contact No2</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="Dmtp2" ng-model="Dmtp2" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">Area Manager</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Branch Manager" name="Ammanager" ng-model="Ammanager" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">AM Email </label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Email Address" name="Amemail" ng-model="Amemail" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">AM Contact No1</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="Amtp1" ng-model="Amtp1" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">AM Contact No2</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="Amtp2" ng-model="Amtp2" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">BDM Name</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Branch Manager" name="Bdmanager" ng-model="Bdmanager" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">BDM Email </label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Email Address" name="Bdmmail" ng-model="Bdmmail" readonly>
+                            </div>
+                        </div>
+
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">BDM Contact No1</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="Bdmtp1" ng-model="Bdmtp1" readonly>
+                            </div>
+                        </div>
+                        <div class="clearfix">&nbsp;</div>
+                        <div class="col-md-12">
+                            <label class="col-md-3 control-label" style="font-size:12px;">BDM Contact No2</label>
+                            <div class="col-md-9">
+                                <input type="text" class="form-control" placeholder="Enter Telephone No 1" name="Bdmtp2" ng-model="Bdmtp2" readonly>
+                            </div>
+                        </div>
+
+                        <div class="clearfix">&nbsp;</div>
+                        @*<div class="col-md-12">
+            <div class="col-md-12">
+                <label class="col-md-3 control-label" style="font-size:12px;">Cheque Acceptance Allowed</label>
+                <div class="col-md-9">
+                    <input type="checkbox" ng-true-value="1" ng-false-value="0" ng-model="IsChequeAcc" id="IsChequeAcc" title="Click to allow cheque acceptance !" />
+                </div>
+            </div>
+            <div class="col-md-12">
+                <label class="col-md-3 control-label">Active / Inactive</label>
+                <div class="col-md-9">
+                    <input type="checkbox" ng-true-value="1" ng-false-value="0" ng-model="IsActive" id="IsActive" title="Click to active or inactive branch !" />
+                </div>
+            </div>
+
+        </div>*@
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="clearfix">&nbsp;</div>
+            <div class="form-group">
+                <div class="col-md-12 text-center">
+                    <button id="EditBtn" type="submit" class="btn btn-blue-2" ng-click="ClearForm()">Clear</button>
+                    <button id="SaveBtn" type="submit" class="btn btn-blue-2" ng-click="ValidatAndSearch()">Save</button>
+                    <button type="button" class="btn btn-blue-2" id="visible" ng-show="false" ng-click="">Visible</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="panel panel-success" ng-hide="true" style="margin: 10px 10px;">
+            <div class="panel-heading">User List</div>
+            <div class="panel-body">
+                <div class="row">
+                    <div class="col-md-12" style="width:100%; overflow-x:scroll" ;>
+                        <table id="AssignedUsersTable" class="table table-striped table-bordered" cellspacing="0" style="width:100%; overflow-x:scroll;" datatable="ng">
+                            <thead>
+                                <tr>
+                                    <td><input ng-model="search.USER_NAME" type="text" placeholder="Search User Name" /></td>
+                                    <td><input ng-model="search.WORK_CLASS" type="text" placeholder="Search Job Role" /></td>
+                                    <td><input ng-model="search.Type" type="text" placeholder="Search Assigned To" /></td>
+
+                                </tr>
+                                <tr>
+                                    <th>User Name</th>
+                                    <th>Job Role</th>
+                                    <th>Assigned To</th>
+
+                                </tr>
+                            </thead>
+                            
+                            <tbody>
+                                <tr ng-repeat="x in UsersList | filter:search">
+                                    <td>{{ x.USER_NAME}}</td>
+                                    <td>{{ x.WORK_CLASS}}</td>
+                                    <td>{{ x.Type}}</td>
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="~/Scripts/Component/CompanyHierachy/CompanyHierachy.js"></script>
+
+
+

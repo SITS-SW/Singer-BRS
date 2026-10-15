@@ -1,0 +1,87 @@
+﻿@model SITS.SIN.BRS.BL.Models.CC_StatementUpload
+@{
+    ViewBag.Title = "Credit Card Statement";
+    //Layout = "~/Views/Shared/_Layout.cshtml";
+    Layout = null;
+}
+@using (Html.BeginForm("UploadCreditCardStatement", "CreditCardStatement", null, FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+
+    <div class="widget">
+        <div class="widget-header transparent">
+            <h2><strong>Credit Card Statement Upload</strong></h2>
+            <div class="additional-btn">
+                @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                    <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                    <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+            </div>
+        </div>
+        <form class="form-horizontal" name="CreditCardStatementUploadForm" role="form">
+            <div class="widget-content padding">
+                @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">Bank Account</label>
+                    <div class="col-sm-4">
+                        @if (Model != null)
+                        {
+                            @Html.DropDownListFor(m => m.Bank_Account_ID, new SelectList(Model.bankMasterList, "Bank_Account_ID", "Bank_Account_Name", "0"), "--Select--", new { @id = "ddlbankAcc", @class = "form-control" })
+                        }
+                        else
+                        {
+                            @Html.DropDownListFor(m => m.Bank_Account_ID, new SelectList(""), new { @class = "form-control" })
+                        }
+                        @Html.ValidationMessageFor(m => m.Bank_Account_ID, "", new { @class = "text-danger" })
+                    </div>
+                    <label class="col-sm-1 control-label">From</label>
+                    <div class="col-sm-2">
+                        <input type="date" name="FromDate" id="FromDate">
+                        @Html.ValidationMessageFor(m => m.FromDate, "", new { @class = "text-danger" })
+                    </div>
+                    <label class="col-sm-1 control-label">To</label>
+                    <div class="col-sm-2">
+                        <input type="date" name="ToDate" id="ToDate">
+                        @Html.ValidationMessageFor(m => m.ToDate, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="col-sm-2 control-label">Document Total</label>
+                    <div class="col-sm-4">
+                        <input type="text" name="DocumentTotal" class="form-control" id="DocumentTotal">
+                        @Html.ValidationMessageFor(m => m.DocumentTotal, "", new { @class = "text-danger" })
+                    </div>
+                    <div class="col-sm-6">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="col-sm-2 control-label">File Upload</label>
+                    <div class="col-sm-4">
+                        <input type="file" id="dataFile" name="upload" />
+                    </div>
+
+                </div>
+                <div class="form-group">
+                    <div class="col-sm-1">
+                        <input type="submit" value="Upload" class="btn btn-blue-2" />
+                    </div>
+                    <div class="col-sm-1">
+                        <input type="submit" value="Clear" class="btn btn-blue-2" />
+                    </div>
+
+                </div>
+
+                <div class="row form-group">
+                    <div class="col-sm-10">
+                        @if (@ViewBag.ERROR != null)
+                        {
+                            <span class="alert-danger">@ViewBag.ERROR</span>
+
+                        }
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+    </div>
+}
+

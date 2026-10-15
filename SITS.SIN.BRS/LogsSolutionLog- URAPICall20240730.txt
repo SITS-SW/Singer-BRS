@@ -1,0 +1,48 @@
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateURIfs
+Message :JWTOK
+DateTime: 30/07/2024 3:46:07 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:URAPIRequest
+Method:UpdateURIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":4205259,"company":"SSL","transType":"URBS","transactionDate":"2024-05-06T00:00:00","brsReferenceNo":"","identity":null,"documentType":"BS","checkNo":"548025","voucherType":"","voucherNo":679259,"amountInTransCurr":0,"currencyRate":0,"currencyCode":"","amountInAccCurr":1024500,"bcdSequenceNo":null,"bankId":7287,"bankSlipNo":548025,"urReason":"AGREEMENT NOT SIGNED","cashAccount":"HAA01SEY01","invoiceSeries":"","invoiceNo":"","installmentId":0,"newItem":"","payTerm":"","codeA":0,"codeB":"","text":"","userId":"tresury","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":""}}
+DateTime: 30/07/2024 3:46:16 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateURIfs
+Message :JWTOK
+DateTime: 30/07/2024 3:49:38 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:URAPIRequest
+Method:UpdateURIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":4205268,"company":"SSL","transType":"URBS","transactionDate":"2024-05-06T00:00:00","brsReferenceNo":"","identity":null,"documentType":"BS","checkNo":"548400","voucherType":"","voucherNo":676273,"amountInTransCurr":0,"currencyRate":0,"currencyCode":"","amountInAccCurr":512500,"bcdSequenceNo":null,"bankId":7287,"bankSlipNo":548400,"urReason":"BANK COPY NOT AVAILABLE","cashAccount":"HAA01SEY01","invoiceSeries":"","invoiceNo":"","installmentId":0,"newItem":"","payTerm":"","codeA":0,"codeB":"","text":"","userId":"tresury","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":""}}
+DateTime: 30/07/2024 3:50:45 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateURIfs
+Message :JWTOK
+DateTime: 30/07/2024 3:54:15 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:URAPIRequest
+Method:UpdateURIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":4205275,"company":"SSL","transType":"URBS","transactionDate":"2024-05-06T00:00:00","brsReferenceNo":"","identity":null,"documentType":"BS","checkNo":"540373","voucherType":"","voucherNo":680476,"amountInTransCurr":0,"currencyRate":0,"currencyCode":"","amountInAccCurr":1152000,"bcdSequenceNo":null,"bankId":7287,"bankSlipNo":540373,"urReason":"AGREEMENT NOT SIGNED","cashAccount":"HAA01SEY01","invoiceSeries":"","invoiceNo":"","installmentId":0,"newItem":"","payTerm":"","codeA":0,"codeB":"","text":"","userId":"tresury","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":""}}
+DateTime: 30/07/2024 3:54:15 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:JWTAUTH
+Method:UpdateURIfs
+Message :JWTOK
+DateTime: 30/07/2024 3:57:13 PM
+-------------------------------------------------------------------------------------
+Source :SITS.SIN.BRS
+Module:URAPIRequest
+Method:UpdateURIfs
+Message :{"status":"SUCCESS","message":"Transaction is Successfully","data":{"transactionsId":4205278,"company":"SSL","transType":"URBS","transactionDate":"2024-05-06T00:00:00","brsReferenceNo":"","identity":null,"documentType":"BS","checkNo":"548026","voucherType":"","voucherNo":683568,"amountInTransCurr":0,"currencyRate":0,"currencyCode":"","amountInAccCurr":264000,"bcdSequenceNo":null,"bankId":7287,"bankSlipNo":548026,"urReason":"CHEQUE ENCASHED AS BANK SLIP","cashAccount":"HAA01SEY01","invoiceSeries":"","invoiceNo":"","installmentId":0,"newItem":"","payTerm":"","codeA":0,"codeB":"","text":"","userId":"tresury","status":"Planned","ifsPostedVouType":"0","ifsPostedVouNo":0,"errorMessage":""}}
+DateTime: 30/07/2024 3:59:05 PM
+-------------------------------------------------------------------------------------

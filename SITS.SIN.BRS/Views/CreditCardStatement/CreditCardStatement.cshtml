@@ -1,0 +1,83 @@
+﻿
+@{
+    ViewBag.Title = "Credit Card Statement";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+}
+
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Merchant Statement Upload</strong></h2>
+        <div class="additional-btn">
+            @*<a href="#" class="hidden reload"><i class="icon-ccw-1"></i></a>
+                <a href="#" class="widget-toggle"><i class="icon-down-open-2"></i></a>
+                <a href="#" class="widget-close"><i class="icon-cancel-3"></i></a>*@
+        </div>
+    </div>
+    <form class="form-horizontal" name="CreditCardStatementUploadForm" role="form" ng-controller="CreditCardUpload" data-ng-init="init()">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                <div class="col-sm-3">
+                    <select name="SelectBank" ng-model="SelectedBank" ng-options="(x.NAME+' - '+x.GLCODE) for x in BankMasterList track by x.ID" class="form-control" id="bankID">
+                        <option value="">-- Select Bank --</option>
+                    </select>
+                </div>
+                <label class="col-sm-1 control-label">from</label>
+                <div class="col-sm-2">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input type="text" ng-model="fromDate" name="fromdate" id="fromdate" readonly="readonly" placeholder="YYYY-MM-DD">
+                    </datepicker>
+
+                </div>
+                <label class="col-sm-1 control-label">to</label>
+                <div class="col-sm-3">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input type="text" ng-model="toDate" name="toDate" id="toDate" readonly="readonly" placeholder="YYYY-MM-DD">
+                    </datepicker>
+
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="col-sm-2 control-label">document Total</label>
+                <div class="col-sm-3">
+                    <input type="number" name="DocumentTotal" ng-model="DocumentTotal" class="form-control" id="DocumentTotal" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" ng-show="!CreditCardStatementUploadForm.DocumentTotal.$valid">
+                        Please enter valid amount
+                    </span>
+                </div>
+                <div class="col-sm-7">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="col-sm-2 control-label">File Upload</label>
+                <div class="col-sm-10">
+                    <input type="file" id="dataFile" name="upload" class="btn"/>
+                </div>
+
+            </div>
+            <div class="form-group">
+                <div class="col-sm-1">
+                    <input type="submit" value="Upload" class="btn btn-blue-2" ng-disabled="submitted" ng-click="ValidatAndUploadCC()" />
+                </div>
+                <div class="col-sm-1">
+                    <input type="submit" value="Clear" ng-disabled="submitted" class="btn btn-blue-2" ng-click="ClearForm()" />
+                </div>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="submitted">Data Uploading in progress.Please Wait....</span>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-10">
+                </div>
+
+            </div>
+
+        </div>
+    </form>
+</div>
+
+
+
+<script src="~/Scripts/Component/CreditCardUpload/CreditCardUpload.js"></script>

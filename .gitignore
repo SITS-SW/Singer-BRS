@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# NuGet packages
+packages/
+**/packages/
+
+# Test results
+TestResults/
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+# Application logs
+**/Logs/
+
+# Accidental command output
+tatus

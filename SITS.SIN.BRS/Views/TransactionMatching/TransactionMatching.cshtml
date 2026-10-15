@@ -1,0 +1,611 @@
+﻿
+@{
+    ViewBag.Title = "TransactionMatching";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@*<script src="~/Scripts/jquery-1.4.2.js"></script>*@
+
+
+<style type="text/css">
+
+
+    .wrapper1, .wrapper2 {
+        border: none 0px RED;
+        overflow-x: scroll;
+        overflow-y: hidden;
+    }
+
+    .ScrollStyle {
+        max-height: 600px;
+        overflow-y: scroll;
+    }
+
+    .selected {
+        background-color: #cdddf7 !important;
+    }
+
+    .wrapper1 {
+        height: 20px;
+    }
+
+    .wrapper2 {
+        height: 100%;
+    }
+
+    .div1 {
+        width: 2000px;
+        height: 20px;
+    }
+
+    .div2 {
+        width: 1400px;
+        height: 100%;
+        overflow: auto;
+    }
+    /*.widget table tr td {
+         padding-left: inherit !important;
+         padding-right: inherit !important;
+    }
+
+    .table > tbody > tr > td, {
+        padding: 0 !important;
+        line-height: 1.42857143;
+        vertical-align: middle !important;
+        border-top: 1px solid #ddd;
+    }*/
+    .table > thead > tr > th, .table > tbody > tr > th, .table > tfoot > tr > th, .table > thead > tr > td, .table > tbody > tr > td, .table > tfoot > tr > td {
+        padding: 0px;
+        vertical-align: middle;
+    }
+
+    .dataTables_filter {
+        position: relative !important;
+        right: 70% !important;
+    }
+    .colored-background {
+        background-color: red;
+    }
+</style>
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Transaction Matching</strong> </h2>
+    </div>
+    <form class="form-horizontal" ng-controller="TransactionMatchingCtrl" name="TransactionMatchingForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Bank :</label>
+                <div class="col-sm-4">
+                    <select name="selectbank" ng-model="SelectedAccount" ng-options="(x.NAME+' - '+x.GLCODE) for x in ActiveBankList track by x.ID" class="form-control" ng-change="" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Transaction Type :</label>
+                <div class="col-sm-4">
+                    <select name="selectFiscalYear" ng-model="SelectedTransType" ng-options="x.type for x in TransactionTypeList" class="form-control" ng-change="" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label">Payment Mode :</label>
+                <div class="col-sm-4">
+                    <select name="selectFiscalYear" ng-model="SelectedMode" ng-options="x.NAME for x in PaymentTypeList" class="form-control" ng-change="PaymentModeChange()" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Site :</label>
+                <div class="col-sm-4">
+                    <select name="selectFiscalYear" ng-model="SelectedSite" ng-options="(x.SITECODE+' - '+x.NAME) for x in ActiveSiteList track by x.ID" class="form-control" ng-change="" ng-disabled="disableParam" required>
+                        <option value="">Select</option>
+                    </select>
+                </div>
+
+            </div>
+            <div class="form-group" ng-show="CurrentUserEmployeeType=='Finance'">
+                <label for="input-text" class="col-sm-2 control-label">Start Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input ng-model="StartDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                    </datepicker>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">End Date :</label>
+                <div class="col-sm-4">
+                    <datepicker date-format="yyyy-MM-dd">
+                        <input ng-model="EndDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                    </datepicker>
+                </div>
+            </div>
+            <div class="form-group" ng-show="CurrentUserEmployeeType=='Finance'">
+                <label class="col-sm-2 control-label">From Amount :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="FromBalance" ng-model="FromAmount" class="form-control" id="FromBalance" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" ng-show="!TransactionMatchingForm.FromBalance.$valid">Please enter a valid amount</span>
+                </div>
+                <label class="col-sm-2 control-label">To Amount :</label>
+                <div class="col-sm-4">
+                    <input type="number" decimal-places name="toBalance" ng-model="ToAmount" class="form-control" id="toBalance" maxlength="20" ng-pattern="/-?[0-9]+/" step="0.01">
+                    <span class="error" ng-show="!TransactionMatchingForm.toBalance.$valid">Please enter a valid amount</span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label" ng-show="CurrentUserEmployeeType=='Tresury'">RSL Period :</label>
+                <div class="col-sm-4" ng-show="CurrentUserEmployeeType=='Tresury'">
+                    <select name="selectFiscalYear" ng-model="selectedRslPeriod" ng-options="(x.STARTDATE.slice(6,-2) | date:'yyyy-MM-dd'+' - '+(x.ENDDATE.slice(6,-2) | date:'yyyy-MM-dd')) for x in RSLPeriodList" class="form-control" ng-change="" ng-disabled="disableParam" required>
+                        <option value="">-- Select RSL Period --</option>
+                    </select>
+                </div>
+                <label for="input-text" class="col-sm-2 control-label">Total Amount:</label>
+                <div class="col-sm-4">
+                    <input type="text" name="totAmount" ng-model='TotalAmount | number: 2' ng-readonly="true" class="form-control" id="input-text">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="input-text" class="col-sm-2 control-label"></label>
+                <div class="col-sm-6">
+                    <span class="alert alert-danger alert-dismissible" ng-show="Submitted">Data Processing. Please Wait....</span>
+                </div>
+            </div>
+            <div class="row form-group">
+                <div class="col-sm-1 pull-right" ng-swipe-left="">
+                    <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-1" href="#" ng-click="ValidateAndProcess()" ng-disabled="DisableProcess || Submitted">Process</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="#" ng-click="ResreveButtonClicked()" ng-disabled="Submitted">Reserve</a>
+                </div>
+                <div class="col-sm-1 pull-right">
+                    <a class="btn btn-blue-2" href="{{DocUrl}}" target="_blank" ng-disabled="Submitted">View Doc</a>
+                </div>
+            </div>
+            <div class="panel panel-success" style="margin-top: 10px;">
+                <div class="panel-heading">Transactions</div>
+                <div class="panel-body">
+
+                    <div class="row">
+                        <div class="col-md-12 " style="width:100%">
+                            <div class="wrapper1">
+                                <div class="div1">
+                                </div>
+                            </div>
+                            <div class="wrapper2">
+                                <div class="div2">
+                                    <table id="SiteDetailsTable" class="table table-striped table-bordered" cellspacing="0"
+                                           style="font-size:small; width:100%;" datatable="ng">
+                                        <thead>
+                                            <tr>
+                                                <th></th>
+
+                                                <th style="width: 95px !important;">Site ID & Name</th>
+                                                <th style="width: 85px !important;">Bank</th>
+                                                <th style="width: 92px !important;">Doc No</th>
+                                                <th ng-show="CurrentUserEmployeeType =='Finance'" style="width: 92px !important;">Remark</th>
+                                                <th ng-show="CurrentUserEmployeeType =='Finance'" style="width: 92px !important;">Voucher No</th>
+                                                <th style="width: 66px !important;">Amount</th>
+                                                <th style="width: 100px !important;">Value Correction</th>
+                                                <th style="width: 100px !important;">Bank Correction</th>
+                                                <th>Doc No Correction</th>
+                                                <th ng-show="CurrentUserEmployeeType=='Tresury'" style="width: 32px !important;">UR</th>
+                                                <th ng-show="CurrentUserEmployeeType=='Tresury'">Reason</th>
+                                                <th ng-show="SelectedMode.NAME=='Credit Card'">Send to Bank</th>
+                                                <th ng-show="SelectedMode.NAME=='Credit Card'">CC Offline</th>
+                                                <th ng-show="SelectedMode.NAME=='Cheque'">Issue Cheque</th>
+                                                <th ng-show="SelectedMode.NAME=='Cheque'">HO Deposit</th>
+                                                <th>Comment</th>
+                                                <th>View Doc</th>
+                                                <th>Action</th>
+                                                <th style="width: 65px !important;">CB Date</th>
+                                                <th ng-hide="SelectedTransType.type=='Not Matched'">Date</th>
+                                                <th ng-hide="SelectedTransType.type=='Not Matched'">Document No</th>
+
+                                                <th ng-hide="SelectedTransType.type=='Not Matched'" style="width:60px !important;">Amount</th>
+                                                <th>Capture</th>
+                                                <th>Documents</th>
+                                            </tr>
+                                        </thead>
+                                        <tfoot>
+                                            <tr>
+                                                <th></th>
+
+                                                <th>Site ID & Name</th>
+                                                <th>Bank</th>
+                                                <th>Doc No</th>
+                                                <th ng-show="CurrentUserEmployeeType =='Finance'" style="width: 92px !important;">Remark</th>
+                                                <th ng-show="CurrentUserEmployeeType =='Finance'" style="width: 92px !important;">Voucher No</th>
+                                                <th>Amount</th>
+                                                <th>Value Correction</th>
+                                                <th>Bank Correction</th>
+                                                <th>Doc No Correction</th>
+                                                <th ng-show="CurrentUserEmployeeType=='Tresury'">UR</th>
+                                                <th ng-show="CurrentUserEmployeeType=='Tresury'">Reason</th>
+                                                <th ng-show="SelectedMode.NAME=='Credit Card'">Send to Bank</th>
+                                                <th ng-show="SelectedMode.NAME=='Credit Card'">CC Offline</th>
+                                                <th ng-show="SelectedMode.NAME=='Cheque'">Issue Cheque</th>
+                                                <th ng-show="SelectedMode.NAME=='Cheque'">HO Deposit</th>
+                                                <th>Comment</th>
+                                                <th>View Doc</th>
+                                                <th>Action</th>
+                                                <th>CB Date</th>
+                                                <th ng-hide="SelectedTransType.type=='Not Matched'" style="width:1% !important">Date</th>
+                                                <th ng-hide="SelectedTransType.type=='Not Matched'" style="width: 65px !important;">Document No</th>
+
+                                                <th ng-hide="SelectedTransType.type=='Not Matched'">Amount</th>
+                                                <th style="width:50px !important;">Capture</th>
+                                                <th>Documents</th>
+                                            </tr>
+                                        </tfoot>
+                                        <tbody>
+                                            <tr ng-repeat="x in TransactionMatchingEntityList" ng-class="{'selected':$index == selectedRow}" ng-click="setClickedRow($index)">
+                                                <td class="abc" style="width:1% !important"><input type="checkbox" ng-model="x.IsSelected" /></td>
+                                                <td class="abc" style="width:2% !important">{{ x.SITENAME}}</td>
+                                                <td class="abc" style="width:2% !important">{{ x.BANKNAME}}</td>
+                                                <td class="abc" style="width:2% !important">{{ x.DOCUMENTNO}}</td>
+                                                <td ng-show="CurrentUserEmployeeType =='Finance'" class="abc" style="width:2% !important">{{ x.CBREMARK}}</td>
+                                                <td ng-show="CurrentUserEmployeeType =='Finance'" class="abc" style="width:2% !important">{{ x.VOUCHERNO}}</td>
+                                                <td class="abc" style="width:2% !important">{{ x.AMOUNT}}</td>
+                                                <td class="abc" style="width:2% !important;"><input type="text" class="form-control" style="width:100px !important;" name="newAmount" placeholder="" ng-model="x.NEWAMOUNT"></td>
+                                                <td class="abc" style="width:2% !important;">
+                                                    <select name="selectTransBank" style="width:160px !important;" ng-model="x.SelectedTransBank" ng-options="(y.NAME+' - '+y.GLCODE) for y in x.TRANSACTIONBANKList track by y.ID" class="form-control" ng-change="" required>
+                                                        <option value="">Select</option>
+                                                    </select>
+                                                </td>
+                                                <td class="abc" style="width: 2% !important;">
+                                                    <input type="text" style="width: 115px !important;" class="form-control" name="newDocNo" placeholder="" ng-model="x.NEWDOCUMENTNO">
+                                                </td>
+                                                <td class="abc" style="width: 1% !important;" ng-show="CurrentUserEmployeeType=='Tresury'"><input type="checkbox" ng-model="x.UNDERREMITANCESTATUS" /></td>
+                                                <td class="abc" style="width: 2% !important;" ng-show="CurrentUserEmployeeType=='Tresury'">
+                                                    <select style="width: 100px !important;" name="selectReason" ng-disabled="!x.UNDERREMITANCESTATUS" ng-model="x.SelectedReason" ng-options="y.REASON for y in x.REASONList track by y.ID" class="form-control" ng-change="" required>
+                                                        <option value="">Select</option>
+                                                    </select>
+                                                </td>
+                                                <td class="abc" style="width:1% !important;" ng-show="SelectedMode.NAME=='Credit Card'"><input type="checkbox" ng-model="x.MNUALPUNCHSTATUS " /></td>
+                                                <td class="abc" style="width:1% !important;" ng-show="SelectedMode.NAME=='Credit Card'"><input type="checkbox" ng-model="x.CCOFFLINESTATUS" /></td>
+                                                <td class="abc" style="width:1% !important;" ng-show="SelectedMode.NAME=='Cheque'"><input type="checkbox" ng-model="x.ISSUEDCHEQUESTATUS" /></td>
+                                                <td class="abc" style="width:1% !important;" ng-show="SelectedMode.NAME=='Cheque'"><input type="checkbox" ng-model="x.HEADOFFICEDEPOSITSTATUS" /></td>
+                                                <td class="abc" style="width:2% !important;"><input type="text" class="form-control" name="newRemark" placeholder="" ng-model="x.NEWREMARK"></td>
+                                                <td class="abc" style="width:2% !important;">
+
+                                                    <a class="btn btn-blue-1" href="#" ng-click="ViewDoc($index)" data-toggle="modal" data-target="#ViewDocModal">View</a>
+
+                                                </td>
+                                                <td class="abc" style="width:2% !important;">
+                                                    <a class="btn btn-green-1" href="#" ng-click="ApproveClick($index)" ng-hide="true" @*ng-show="x.STATUS == 10 || x.STATUS == 15 || x.STATUS == 30 || x.STATUS == 35 || x.STATUS == 50 || x.STATUS == 65 || x.STATUS == 70 || x.STATUS == 75 || x.STATUS == 145 || x.STATUS == 135"*@>Approve</a>
+                                                    <a class="btn btn-blue-1" href="#" ng-click="UnmatchClick($index)" ng-show="x.STATUS == 15 || x.STATUS == 10 || x.STATUS == 30 || x.STATUS == 35 || x.STATUS == 50 || x.STATUS == 65 || x.STATUS == 70 || x.STATUS == 75 || x.STATUS == 165 || x.STATUS == 170 ||  x.STATUS == 130 || x.STATUS == 175 || x.STATUS == 205 || x.STATUS == 210 || x.STATUS == 220 || x.STATUS == 225 || x.STATUS == 230 || x.STATUS == 235 || x.STATUS == 240 || x.STATUS == 245 || x.STATUS == 260 || x.STATUS == 270 || x.STATUS == 275 || x.STATUS == 280 || x.STATUS == 150 || x.STATUS == 360 || x.STATUS == 355 || x.STATUS == 350 || x.STATUS == 410 || x.STATUS == 415 || x.STATUS == 420 || x.STATUS == 425 || x.STATUS == 20 || x.STATUS == 40 || x.STATUS == 55 || x.STATUS == 80 || x.STATUS == 85 || x.STATUS == 265 || x.STATUS == 510 || x.STATUS == 140 || x.STATUS == 625 || x.STATUS == 640 || x.STATUS == 645 || x.STATUS == 650 || x.STATUS == 655 || x.STATUS == 660 || x.STATUS == 665 || x.STATUS == 670 || x.STATUS == 675 || x.STATUS == 680 || x.STATUS == 685 || x.STATUS == 690 || x.STATUS == 695 || x.STATUS == 700 || x.STATUS == 705 || x.STATUS == 710 || x.STATUS == 715 || x.STATUS == 720 || x.STATUS == 725">Unmatch</a>
+                                                    <a class="btn btn-red-1" href="#" ng-click="FindClick($index)" data-toggle="modal" data-target="#TransactionModel" ng-show="((CurrentUserEmployeeType =='Finance' && (x.STATUS == 5 || x.STATUS == 25 || x.STATUS == 45 || x.STATUS == 60 || x.STATUS == 135 || x.STATUS == 290 || x.STATUS == 305 || x.STATUS == 310 || x.STATUS == 315 || x.STATUS == 320 || x.STATUS == 325 || x.STATUS == 505 || x.STATUS == 515 || x.STATUS == 600 || x.STATUS == 605 || x.STATUS == 610 || x.STATUS == 615 || x.STATUS == 620 || x.STATUS == 630 || x.STATUS == 790))||(CurrentUserEmployeeType =='Tresury' && (x.STATUS == 5 || x.STATUS == 25 || x.STATUS == 45 || x.STATUS == 60 || x.STATUS == 135 || x.STATUS == 305 || x.STATUS == 310 || x.STATUS == 315 || x.STATUS == 320 || x.STATUS == 325 || x.STATUS == 505 || x.STATUS == 515 || x.STATUS == 600 || x.STATUS == 605 || x.STATUS == 610 || x.STATUS == 615 || x.STATUS == 620 || x.STATUS == 630)))">Find</a>
+                                                </td>
+                                                <td class="abc" style="width:2% !important">{{x.TRANSACTIONDATE}}</td>
+                                                <td class="abc" ng-hide="SelectedTransType.type=='Not Matched'">{{ x.BSTRANSACTIONDATE}}</td>
+                                                <td class="abc" ng-hide="SelectedTransType.type=='Not Matched'" style="width: 2% !important;">{{ x.BSDOCUMENTNO}}</td>
+                                                <td class="abc" ng-hide="SelectedTransType.type=='Not Matched'" style="width: 2% !important;">{{ x.BSAMOUNT}}</td>
+                                                <td class="abc" style="width:2% !important;">
+                                                    <a class="btn btn-green-1" href="#" ng-click="CaptureClick($index)" data-toggle="modal" data-target="#ScanedDocModal">Capture</a>
+                                                </td>
+                                                <td class="abc" style="width:2% !important;">
+                                                    @*<ul ng-repeat="y in  x.ImageList"><li><img ng-src={{y.Image}} /></li></ul>*@
+                                                    <table id="ImageTable" cellspacing="0" width="100%">
+                                                        <thead>
+                                                            <tr>
+                                                                <th></th>
+
+                                                            </tr>
+                                                        </thead>
+                                                        <tfoot>
+                                                            <tr>
+                                                                <th></th>
+
+                                                            </tr>
+                                                        </tfoot>
+                                                        <tbody>
+                                                            <tr ng-repeat="y in  x.ImageList">
+
+                                                                <td><a href="" ng-click="ShowImage(y.Image)" data-toggle="modal" data-target="#ImageModal">Document</a></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="TransactionModel" class="modal fade" role="dialog" style="width:100%">
+            <div class="modal-dialog" style="width:100%">
+                <!-- Modal content-->
+                <div class="modal-content" style="width:100%">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Transaction List</h4>
+                    </div>
+                    <div class="modal-body"   style="overflow-x:auto;width:100%">
+                        <div class="row form-group">
+                            <div class="col-md-12">
+                                <table id="TransactionDataTable" class="zui-table" cellspacing="0" width="100%" datatable="ng" dt-options="options">
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th>Document No</th>
+                                            <th>Value</th>
+                                            <th>Transaction Date</th>
+                                            <th>Bank</th>
+                                            <th>Branch</th>
+                                            <th>Auth Code</th>
+                                        </tr>
+                                    </thead>
+                                    <tfoot>
+                                        <tr>
+                                            <th></th>
+                                            <th>Document No</th>
+                                            <th>Value</th>
+                                            <th>Transaction Date</th>
+                                            <th>Bank</th>
+                                            <th>Branch</th>
+                                            <th>Auth Code</th>
+                                        </tr>
+                                    </tfoot>
+                                    <tbody>
+                                        <tr ng-repeat="x in MatchingTransactionList">
+
+                                            <td><a href="" ng-click="SelectTransaction($index)">Select</a></td>
+                                            <td> {{x.DOCUMENTNO}}</td>
+                                            <td>{{x.AMOUNT}}</td>
+                                            <td>{{x.TransactionDate.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+                                            <td>{{x.BankName}}</td>
+                                            <td>{{x.Branch}}</td>
+                                            <td>{{x.AuthCode}}</td>
+
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="modal-footer">
+                        <div class="row form-group">
+                            <div class="col-md-10"></div>
+
+                            <div class="col-md-2">
+
+                                <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div id="ScanedDocModal" class="modal fade" role="dialog">
+            <div class="modal-dialog">
+
+                <!-- Modal content-->
+                <div class="modal-content">
+                    <div class="modal-header">
+
+                        <h4 class="modal-title">Scaned Doc</h4>
+                    </div>
+                    <div class="modal-body">
+                        <div class="alert alert-error ng-scope" ng-show="webcamError" style="">
+                            <span>Webcam could not be started. Did you give access to it?</span>
+                        </div>
+                        <webcam channel="channel"
+                                on-streaming="onSuccess()"
+                                on-error="onError(err)"
+                                on-stream="onStream(stream)"></webcam>
+                        <a class="btn btn-blue-2" href="#" ng-click="makeSnapshot()">Take Picture</a>
+                        <canvas id="snapshot" width="300" height="300" ng-show="false"></canvas>
+                        <div class="panel panel-success" style="margin-top: 10px;">
+                            <div class="panel-heading">Images</div>
+                            <div class="panel-body">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <table id="ImageTable" class="table table-striped table-bordered" cellspacing="0" width="100%" datatable="ng">
+                                            <thead>
+                                                <tr>
+                                                    <th></th>
+                                                    <th>Image</th>
+                                                </tr>
+                                            </thead>
+                                            <tfoot>
+                                                <tr>
+                                                    <th></th>
+                                                    <th>Image</th>
+                                                </tr>
+                                            </tfoot>
+                                            <tbody>
+                                                <tr ng-repeat="x in ItemImages">
+                                                    <td><a href="" ng-click="RemoveImage($index)">Remove</a></td>
+                                                    <td><img ng-src={{x.Image}} /></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="row form-group">
+                            <div class="col-md-8"></div>
+                            <div class="col-md-2">
+
+                                <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Add</button>
+                            </div>
+
+                            <div class="col-md-2">
+
+                                <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                @*<div class="modal-header model-bg">
+                        <button type="button" class="close" data-dismiss="modal">×</button>
+                        <h4 class="modal-title">Take Picture</h4>
+                    </div>
+                    <div class="take-photo">
+                        <div style="border: 4px solid #ccc; padding: 5px">
+                            <div id="my_camera" style="height: 240px; width: 100%;"></div>
+                            <div class="col-lg-12">
+                                <center>
+                                    <button type="button" class="btn btn-default" style="color:#fff;" id="SubmitPic" name="command" value="Capture" onclick="clickCapture();">
+                                        <span class="glyphicon glyphicon-camera"></span>
+                                    </button>
+                                </center>
+                            </div>
+                        </div>
+                    </div>*@
+            </div>
+        </div>
+        <div id="ImageModal" class="modal fade" role="dialog">
+            <div class="modal-dialog">
+                <!-- Modal content-->
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Image</h4>
+                    </div>
+                    <div class="modal-body">
+                        <img ng-src={{showImage}} />
+                    </div>
+                    <div class="modal-footer">
+                        <div class="row form-group">
+                            <div class="col-md-10"></div>
+                            <div class="col-md-2">
+                                <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="ViewDocModal" class="modal fade" role="dialog">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+
+                    <!-- HEADER -->
+                    <div class="modal-header">
+                        <h4 class="modal-title">Documents</h4>
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="modal-body">
+
+                        <!-- TABLE SECTION -->
+                        <div class="table-responsive">
+                            <table id="SiteDetailsTable"
+                                   class="table table-striped table-bordered"
+                                   datatable="ng">
+
+                                <thead>
+                                    <tr>
+                                        <th>RSL Period</th>
+                                        <th>Document Type</th>
+                                        
+                                        <th></th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr ng-repeat="x in DocumentInquiryList">
+                                        <td>{{x.rslPeriod}}</td>
+                                        <td>{{x.documentType}}</td>
+                                        <td>
+                                            <table class="table table-sm">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Document No</th>
+                                                        <th>Amount</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr ng-repeat="d in x.documentLines">
+                                                        <td>{{d.documentNo}}</td>
+                                                        <td style="text-align:right;">
+                                                            {{d.documentAmount | number:2}}
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <button class="btn btn-info btn-sm"
+                                                    ng-click="ShowDocImage($index)">
+                                                View
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <hr />
+
+                        <!-- IMAGE SECTION -->
+
+
+                        <div class="text-center" ng-if="showDocImage">
+
+                            <div style="overflow:auto; max-height:500px; border:1px solid #ddd; cursor: grab;"
+                                 ng-mousedown="startDrag($event)"
+                                 ng-mousemove="dragImage($event)"
+                                 ng-mouseup="stopDrag()"
+                                 ng-mouseleave="stopDrag()">
+                                <img ng-src="{{showDocImage}}"
+                                     style="max-width:100%; height:auto; display:block; margin:auto;"
+                                     ng-style="{
+                transform: 'translate(' + posX + 'px,' + posY + 'px) scale(' + zoomLevel + ') rotate(' + rotation + 'deg)',
+                transition: dragging ? 'none' : '0.3s'
+             }" />
+                            </div>
+
+
+                           
+
+                            <br />
+
+                            <!-- CONTROLS -->
+                            <div class="btn-group">
+                                <button type="button" class="btn btn-primary btn-sm" ng-click="zoomIn()">Zoom In</button>
+                                <button type="button" class="btn btn-primary btn-sm" ng-click="zoomOut()">Zoom Out</button>
+                                <button type="button" class="btn btn-warning btn-sm" ng-click="rotateLeft()">Rotate Left</button>
+                                <button type="button" class="btn btn-warning btn-sm" ng-click="rotateRight()">Rotate Right</button>
+                                <button type="button" class="btn btn-danger btn-sm" ng-click="resetImage()">Reset</button>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FOOTER -->
+                    <div class="modal-footer">
+                        <button type="button"
+                                class="btn btn-default"
+                                data-dismiss="modal">
+                            Close
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+
+
+<script src="~/Scripts/ScrolBar.js"></script>
+
+<script src="~/Scripts/Component/TransactionMatching/TransactionMatchingCtrl.js"></script>
+

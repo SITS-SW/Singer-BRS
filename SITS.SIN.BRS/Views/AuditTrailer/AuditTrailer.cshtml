@@ -1,0 +1,113 @@
+﻿@using ReportViewerForMvc
+@model SITS.SIN.BRS.Models.AuditTrailerModel
+@{
+    ViewBag.Title = "AuditTrailer";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="widget">
+    <div class="widget-header transparent">
+        <h2><strong>Audit Trail</strong> </h2>
+    </div>
+    <div class="form-horizontal" ng-controller="AuditTrailerControl" name="AuditTrailerForm" data-ng-init="init()" role="form">
+        <div class="widget-content padding">
+            @using (Html.BeginForm("AuditTrailer", "AuditTrailer", FormMethod.Post, new { role = "form" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    <label for="input-text" class="col-sm-2 control-label">From Date :</label>
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+                            <input ng-model="fromDate" name="fromDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                        </datepicker>
+                    </div>
+                    <label for="input-text" class="col-sm-2 control-label">To Date :</label>
+                    <div class="col-sm-4">
+                        <datepicker date-format="yyyy-MM-dd">
+                            <input ng-model="toDate" name="toDate" type="text" readonly="readonly" placeholder="YYYY-MM-DD" />
+                        </datepicker>
+                    </div>
+                </div>
+
+                <div class="row form-group">
+                    <div class="col-sm-2 pull-right" ng-swipe-left="">
+                        <a class="btn btn-blue-2" href="#" ng-click="ValidateViewAudit()" ng-disabled="Submitted">View</a>
+                    </div>
+                    <div class="col-sm-1 pull-right">
+                        <a class="btn btn-blue-2" href="#" ng-click="ClearForm()" ng-disabled="Submitted">Clear</a>
+                    </div>
+                </div>
+                <div id="table1" class="panel panel-success" style="margin-top: 10px;">
+                    <div class="panel-heading">Event List</div>
+                    <div class="panel-body">
+                        <div class="row">
+                            <div class="col-md-12" style="width:100%; overflow-x:scroll;">
+                                <table id="raslPeriodTable" class="table table-striped table-bordered" cellspacing="0" style="width:100%; overflow-x:scroll;" datatable="ng">
+                                    <thead>
+                                        <tr>
+                                            <th>Event</th>
+                                            <th>Description</th>
+                                            <th>User</th>
+                                            <th>Date</th>
+                                        </tr>
+                                    </thead>
+                                    <tfoot>
+                                        <tr>
+                                            <th>Event</th>
+                                            <th>Description</th>
+                                            <th>User</th>
+                                            <th>Date</th>
+                                        </tr>
+                                    </tfoot>
+                                    <tbody>
+                                        <tr ng-repeat="x in AuditEventList">
+                                            <td>{{x.EVENT}}</td>
+                                            <td>{{x.DESCRIPTION}}</td>
+                                            <td>{{x.CREATEDBY}}</td>
+                                            <td>{{x.CREATEDDATETIME.slice(6,-2) | date:'yyyy-MM-dd'}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="row">
+                    <div class="col-sm-8 pull-left">
+                            <h5><strong>Audit Trailer RDLC Report</strong> </h5>
+                        </div>
+
+                        <div class="col-sm-2 pull-right">
+                            <input class="btn btn-blue-2" value="View Report" type="submit" name="Search" data-toggle="modal" ng-click="ShowReport()"/>
+                        </div>
+                    </div>
+
+
+                <div class="row form-group">
+                    <div class="col-sm-12" style="overflow-x:scroll;" id="report1">
+                        @Html.ReportViewer(ViewBag.ReportViewer as Microsoft.Reporting.WebForms.ReportViewer)
+                    </div>
+                </div>
+          
+
+            }
+
+
+        </div>
+
+</div>
+
+
+
+
+</div>
+<script src="~/Scripts/Component/AuditTrailer/AuditTrailerControl.js"></script>
